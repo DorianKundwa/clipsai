@@ -3,10 +3,31 @@
 # standard library imports
 from __future__ import annotations
 
-from dataclasses import dataclass, field
+from dataclasses import dataclass, field, replace
 
 ASPECT_RATIOS = ("9:16", "3:4", "4:5", "1:1", "16:9")
 SELECTION_METHODS = ("texttiling", "deepseek")
+
+#: Look settings one clip may override, keyed by clip index in
+#: ``PipelineConfig.clip_overrides`` (``{"0": {"grade": "warm"}}``). One
+#: campaign often wants a different grade or hook on its lead clip without
+#: re-running the batch.
+CLIP_OVERRIDE_FIELDS = (
+    "font",
+    "grade",
+    "caption_preset",
+    "caption_position",
+    "caption_pop",
+    "hook_style",
+    "hook_position",
+    "hook_seconds",
+    "hook_text",
+    "pad",
+    "punch_source",
+    "safe_zones",
+    "loudness",
+    "music_gain",
+)
 
 
 class PipelineConfigError(Exception):
@@ -30,6 +51,7 @@ class PipelineConfig:
 
     # clip selection
     method: str = "texttiling"
+    audio_selection: bool = False
     min_clip_duration: int = 15
     max_clip_duration: int = 60
     top_n: int = 3
@@ -54,9 +76,27 @@ class PipelineConfig:
 
     # master export
     export_profile: str = "off"
+    extra_profiles: tuple = field(default_factory=tuple)
     grade: str = "none"
     punch_ins: bool = False
+    punch_source: str = "cadence"
     source_crop: str = ""
+    pad: str = "blur"
+    auto_crop: bool = False
+    safe_zones: bool = False
+    verify_master: bool = True
+    loudness: float = 0.0
+    match_loudness: bool = False
+
+    # brand, transcript review and audio
+    brand_kit: str = ""
+    brand_lock: bool = False
+    glossary: str = ""
+    lyrics_guard: bool = False
+    drop_fillers: bool = False
+    music: str = ""
+    music_gain: float = -20.0
+    music_duck: bool = True
 
     # packaging
     package: bool = False
@@ -78,6 +118,12 @@ class PipelineConfig:
     tiktok_privacy: str = "PUBLIC_TO_EVERYONE"
     ai_generated: bool = False
     when: str = "now"
+    schedule_spacing_hours: float = 0.0
+    schedule_posts_per_day: int = 0
+    schedule_timezone: str = "UTC"
+
+    #: ``{"<clip index>": {<CLIP_OVERRIDE_FIELDS key>: value}}``
+    clip_overrides: dict = field(default_factory=dict)
 
     def normalized(self) -> "PipelineConfig":
         """Coerce UI-style values ('auto', lists) into canonical ones."""
@@ -93,8 +139,43 @@ class PipelineConfig:
         else:
             self.platforms = tuple(str(p).strip() for p in (self.platforms or ()))
         self.platforms = tuple(dict.fromkeys(p for p in self.platforms if p))
+        if isinstance(self.extra_profiles, str):
+            self.extra_profiles = tuple(
+                part.strip() for part in self.extra_profiles.split(",") if part.strip()
+            )
+        else:
+            self.extra_profiles = tuple(
+                str(p).strip() for p in (self.extra_profiles or ()) if str(p).strip()
+            )
+        self.extra_profiles = tuple(dict.fromkeys(self.extra_profiles))
         self.when = str(self.when or "now").strip() or "now"
+        self.pad = str(self.pad or "blur").strip().lower()
+        self.punch_source = str(self.punch_source or "cadence").strip().lower()
+        self.schedule_timezone = str(self.schedule_timezone or "UTC").strip() or "UTC"
+        if not isinstance(self.clip_overrides, dict):
+            self.clip_overrides = {}
+        self.clip_overrides = {
+            str(key).strip(): dict(value) if isinstance(value, dict) else value
+            for key, value in self.clip_overrides.items()
+        }
         return self
+
+    def for_clip(self, index: int) -> "PipelineConfig":
+        """This config with one clip's overrides applied.
+
+        ``hook_text`` is a per-clip value, not a config field, so it is handled
+        by :meth:`hook_text_for` instead of by ``dataclasses.replace``.
+        """
+        override = dict((self.clip_overrides or {}).get(str(index)) or {})
+        override.pop("hook_text", None)
+        if not override:
+            return self
+        return replace(self, clip_overrides={}, **override).normalized()
+
+    def hook_text_for(self, index: int) -> str:
+        """A per-clip hook card wording, if one was set."""
+        override = (self.clip_overrides or {}).get(str(index)) or {}
+        return str(override.get("hook_text") or "")
 
     def validate(self) -> "PipelineConfig":
         """Validate settings and return the normalized config."""
@@ -199,6 +280,175 @@ class PipelineConfig:
             parse_crop(self.source_crop)
         except RenderError as exc:
             errors.append(str(exc))
+
+        from clipsai.render import PAD_MODES
+
+        if self.pad not in PAD_MODES:
+            errors.append(
+                "Pad mode must be one of: {}.".format(", ".join(PAD_MODES))
+            )
+        if self.punch_source not in ("cadence", "energy"):
+            errors.append("Punch-in timing must be 'cadence' or 'energy'.")
+        unknown = [key for key in self.extra_profiles if key not in EXPORT_PROFILES]
+        if unknown:
+            errors.append(
+                "Unknown extra export profile(s): {}.".format(", ".join(unknown))
+            )
+        if self.extra_profiles and self.export_profile == "off":
+            errors.append("Extra profiles need a master export profile.")
+
+        if not isinstance(self.clip_overrides, dict):
+            errors.append("Per-clip overrides must be an object keyed by clip index.")
+        else:
+            for raw_index, override in self.clip_overrides.items():
+                try:
+                    index = int(raw_index)
+                except (TypeError, ValueError):
+                    errors.append(
+                        "Per-clip overrides use clip indexes as keys, not '{}'.".format(
+                            raw_index
+                        )
+                    )
+                    continue
+                if not isinstance(override, dict):
+                    errors.append("Overrides for clip {} must be an object.".format(index))
+                    continue
+                unknown_overrides = sorted(set(override) - set(CLIP_OVERRIDE_FIELDS))
+                if unknown_overrides:
+                    errors.append(
+                        "Clip {} has unknown override(s): {}. Allowed: {}.".format(
+                            index,
+                            ", ".join(unknown_overrides),
+                            ", ".join(CLIP_OVERRIDE_FIELDS),
+                        )
+                    )
+                    continue
+                if "font" in override and not str(override["font"] or "").strip():
+                    errors.append("Clip {} needs a caption font.".format(index))
+                if "grade" in override and override["grade"] not in GRADE_NAMES:
+                    errors.append(
+                        "Clip {} grade {!r} must be one of: {}.".format(
+                            index, override["grade"], ", ".join(GRADE_NAMES)
+                        )
+                    )
+                if "pad" in override and override["pad"] not in PAD_MODES:
+                    errors.append(
+                        "Clip {} fill mode {!r} must be one of: {}.".format(
+                            index, override["pad"], ", ".join(PAD_MODES)
+                        )
+                    )
+                if (
+                    "caption_preset" in override
+                    and override["caption_preset"] not in _caption_presets()
+                ):
+                    errors.append(
+                        "Clip {} caption preset {!r} must be one of: {}.".format(
+                            index,
+                            override["caption_preset"],
+                            ", ".join(_caption_presets()),
+                        )
+                    )
+                if (
+                    "caption_position" in override
+                    and override["caption_position"] not in CAPTION_POSITIONS
+                ):
+                    errors.append(
+                        "Clip {} caption position {!r} must be one of: {}.".format(
+                            index,
+                            override["caption_position"],
+                            ", ".join(CAPTION_POSITIONS),
+                        )
+                    )
+                if "hook_style" in override and override["hook_style"] not in HOOK_STYLES:
+                    errors.append(
+                        "Clip {} hook style {!r} must be one of: {}.".format(
+                            index, override["hook_style"], ", ".join(HOOK_STYLES)
+                        )
+                    )
+                if (
+                    "hook_position" in override
+                    and override["hook_position"] not in HOOK_POSITIONS
+                ):
+                    errors.append(
+                        "Clip {} hook position {!r} must be one of: {}.".format(
+                            index,
+                            override["hook_position"],
+                            ", ".join(HOOK_POSITIONS),
+                        )
+                    )
+                if "hook_seconds" in override:
+                    try:
+                        value = float(override["hook_seconds"])
+                        if not 0.5 <= value <= 60:
+                            errors.append(
+                                "Clip {} hook duration must be between 0.5 and 60 seconds.".format(
+                                    index
+                                )
+                            )
+                    except (TypeError, ValueError):
+                        errors.append(
+                            "Clip {} hook duration must be a number.".format(index)
+                        )
+                if (
+                    "punch_source" in override
+                    and override["punch_source"] not in ("cadence", "energy")
+                ):
+                    errors.append(
+                        "Clip {} punch-in timing must be 'cadence' or 'energy'.".format(
+                            index
+                        )
+                    )
+                if "loudness" in override:
+                    try:
+                        value = float(override["loudness"] or 0.0)
+                        if value and not -24.0 <= value <= -6.0:
+                            errors.append(
+                                "Clip {} loudness must be between -24 and -6 LUFS.".format(
+                                    index
+                                )
+                            )
+                    except (TypeError, ValueError):
+                        errors.append(
+                            "Clip {} loudness must be a number.".format(index)
+                        )
+                for flag in ("safe_zones", "caption_pop"):
+                    if flag in override and not isinstance(override[flag], bool):
+                        errors.append(
+                            "Clip {} {} must be true or false.".format(index, flag)
+                        )
+        try:
+            self.loudness = float(self.loudness or 0.0)
+            if self.loudness and not -24.0 <= self.loudness <= -6.0:
+                errors.append("Loudness target must be between -24 and -6 LUFS.")
+        except (TypeError, ValueError):
+            errors.append("Loudness target must be a number.")
+
+        try:
+            self.schedule_spacing_hours = float(self.schedule_spacing_hours or 0.0)
+            if self.schedule_spacing_hours < 0:
+                errors.append("Schedule spacing cannot be negative.")
+            self.schedule_posts_per_day = int(self.schedule_posts_per_day or 0)
+            if not 0 <= self.schedule_posts_per_day <= 24:
+                errors.append("Posts per day must be between 0 and 24.")
+        except (TypeError, ValueError):
+            errors.append("Schedule spacing and posts per day must be numbers.")
+
+        if self.brand_kit:
+            from clipsai.brand import BrandError, BrandKit
+
+            try:
+                BrandKit.load(self.brand_kit)
+            except BrandError as exc:
+                errors.append(str(exc))
+        if self.glossary:
+            from clipsai.captions.review import ReviewError, load_glossary
+
+            try:
+                load_glossary(self.glossary)
+            except ReviewError as exc:
+                errors.append(str(exc))
+        if self.music and not __import__("os").path.isfile(self.music):
+            errors.append("Music bed '{}' does not exist.".format(self.music))
 
         if self.publish:
             from clipsai.publish.models import TIKTOK_PRIVACY_LEVELS, validate_platforms

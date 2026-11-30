@@ -1,0 +1,20 @@
+{
+  "name": "8lanco — Every Little Thing",
+  "handle": "@8lanco",
+  "font": "archivo-black",
+  "hook_font": "montserrat-extrabold",
+  "caption_preset": "shorts",
+  "caption_position": "bottom",
+  "hook_style": "card",
+  "hook_kicker": "every little thing",
+  "grade": "warm",
+  "watermark": "",
+  "hashtags": ["#8lanco", "#everylittlething", "#newmusic"],
+  "banned_words": ["free", "guaranteed", "number one"],
+  "required_phrases": [],
+  "max_seconds": 60,
+  "loudness": -14,
+  "captions_required": true,
+  "safe_zones": true,
+  "brand_lock": true
+}

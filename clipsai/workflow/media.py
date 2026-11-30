@@ -224,6 +224,12 @@ def build_and_burn_captions(
 ) -> dict:
     """Build cues for a clip, write SRT/ASS and optionally burn them in."""
     from clipsai.captions import build_cues, burn_captions, write_ass, write_srt
+    from clipsai.captions.review import (
+        apply_glossary,
+        drop_fillers,
+        load_glossary,
+        review_report,
+    )
 
     cues = build_cues(
         transcription, start_time, end_time, preset=config.caption_preset
@@ -236,6 +242,19 @@ def build_and_burn_captions(
 
         cues = translate_cues(LLMClient(), cues, config.translate_to)
 
+    # The glossary and filler pass happen before translation-independent layout,
+    # so a name the model misspelled never reaches the burned file.
+    glossary = load_glossary(getattr(config, "glossary", ""))
+    changed = apply_glossary(cues, glossary) if glossary else 0
+    dropped = drop_fillers(cues) if getattr(config, "drop_fillers", False) else 0
+    cues = [cue for cue in cues if cue.words]
+    if not cues:
+        raise WorkflowError("Caption cleanup left no words in that clip.")
+
+    margin_v = None
+    if getattr(config, "safe_zones", False):
+        margin_v = _safe_margin_v(config, video_path)
+
     srt_path = out_prefix + ".srt"
     ass_path = out_prefix + ".ass"
     write_srt(cues, srt_path)
@@ -245,6 +264,7 @@ def build_and_burn_captions(
         font_size=int(getattr(config, "caption_size", 0) or 0) or None,
         position=getattr(config, "caption_position", None) or None,
         pop=getattr(config, "caption_pop", None),
+        margin_v=margin_v,
     )
 
     video_out = None
@@ -260,9 +280,48 @@ def build_and_burn_captions(
     else:
         write_ass(cues, ass_path, preset=config.caption_preset, **look)
 
+    report = review_report(
+        cues,
+        transcription if getattr(config, "lyrics_guard", False) else None,
+        float(start_time),
+        float(end_time),
+        glossary_entries=len(glossary),
+        fillers_dropped=dropped,
+    )
+    report_path = out_prefix + ".review.json"
+    with open(report_path, "w", encoding="utf-8") as handle:
+        json.dump(report, handle, indent=2, ensure_ascii=False)
+
     return {
         "video": video_out,
         "srt": srt_path,
         "ass": ass_path,
         "cues": len(cues),
+        "review": report_path,
+        "glossary_changes": changed,
+        "fillers_dropped": dropped,
+        "flagged_cues": len(report["flagged"]),
     }
+
+
+def _safe_margin_v(config, video_path: "str | None") -> "int | None":
+    """Caption distance from the edge that clears the platform's own UI."""
+    from clipsai.captions.captions import caption_preset, probe_video_size
+    from clipsai.safezones import caption_margin, platform_for_profile, safe_insets
+
+    width, height = 1080, 1920
+    if video_path:
+        try:
+            width, height = probe_video_size(str(video_path))
+        except Exception:  # noqa: BLE001 - fall back to the vertical canvas
+            pass
+    preset = caption_preset(
+        config.caption_preset,
+        position=getattr(config, "caption_position", None) or None,
+    )
+    base = int(round(preset.margin_v * height / 1920.0))
+    profile = str(getattr(config, "export_profile", "") or "")
+    insets = safe_insets(
+        platform_for_profile(profile if profile != "off" else ""), width, height
+    )
+    return caption_margin(preset.align, insets, height, base)

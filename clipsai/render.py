@@ -270,6 +270,7 @@ def build_export_filter(
     grade: str = "none",
     crop: "CropWindow | str | None" = None,
     punch_ins=(),
+    post_filters: "str | None" = None,
 ) -> str:
     """Build the filter_complex graph for one master render.
 
@@ -277,7 +278,8 @@ def build_export_filter(
     what happens to a source whose aspect does not match the profile: fill and
     crop, fill with a blurred copy of itself behind the picture (the no-black-bar
     default), or fit inside a black frame. ``punch_ins`` are clip-relative
-    seconds for the 102%→108% cadence.
+    seconds for the 102%→108% cadence. ``post_filters`` is an extra chain
+    (the AI effects) applied at delivery size, after the scale and grade.
     """
     target = _profile(profile)
     pad_key = str(pad or "blur").strip().lower()
@@ -337,6 +339,10 @@ def build_export_filter(
     follow.append("unsharp=5:5:0.25")
     segments.append("[{}]{}[graded]".format(label, ",".join(follow)))
     label = "graded"
+
+    if post_filters:
+        segments.append("[{}]{}[effects]".format(label, post_filters))
+        label = "effects"
 
     if punch_ins:
         # imported lazily: clipsai.ai.effects pulls in the LLM client module
@@ -492,8 +498,15 @@ def _hook_overlay(
     target: ExportProfile,
     hook_seconds: float,
     next_index: int,
+    *,
+    position: str = "upper",
+    insets: "dict | None" = None,
+    fade: float = 0.0,
 ) -> "tuple[str, str]":
     """Append the hook overlay to ``graph``, returning the new graph and label."""
+    from clipsai.ai.hooks import HOOK_POSITIONS
+    from clipsai.safezones import hook_y
+
     try:
         from PIL import Image
 
@@ -502,48 +515,110 @@ def _hook_overlay(
     except Exception:  # noqa: BLE001 - a broken PNG is caught by ffmpeg
         hook_height = int(target.height * 0.12)
 
-    # Center the card on the upper band anchor (17% of the frame height).
-    y = max(0, int(round(0.17 * target.height - hook_height / 2)))
+    anchor = HOOK_POSITIONS.get(str(position or "upper"), HOOK_POSITIONS["upper"])
+    y = hook_y(anchor, hook_height, target.height, insets or {})
     limit = float(hook_seconds or target.max_seconds)
+    layers = ["format=rgba", "scale={}:-2".format(target.width)]
+    if fade and fade > 0:
+        layers.append("fade=t=in:st=0:d={:.3f}:alpha=1".format(float(fade)))
+        layers.append(
+            "fade=t=out:st={:.3f}:d={:.3f}:alpha=1".format(
+                max(0.0, limit - float(fade)), float(fade)
+            )
+        )
     graph += (
-        ";[{idx}:v]format=rgba,scale={w}:-2[hook]"
+        ";[{idx}:v]{layers}[hook]"
         ";[{label}][hook]overlay=x=(W-w)/2:y={y}:"
         "enable='between(t,0,{limit:.3f})':eof_action=pass[hooked]"
-    ).format(idx=next_index, w=target.width, label=label, y=y, limit=limit)
+    ).format(
+        idx=next_index,
+        label=label,
+        y=y,
+        limit=limit,
+        layers=",".join(layers),
+    )
     return graph, "hooked"
 
 
-def finish_clip(
+def _compose_layers(
     video_file_path: str,
     output_file_path: str,
-    profile: "str | ExportProfile" = "shorts",
+    target: ExportProfile,
+    info: dict,
     *,
     pad: str = "blur",
     grade: str = "none",
-    crop: "CropWindow | str | None" = None,
+    crop=None,
     punch_ins=(),
+    effects=None,
     cues=None,
     caption_preset: str = "kinetic",
     caption_font: "str | None" = None,
     caption_position: "str | None" = None,
     caption_pop: "bool | None" = None,
+    caption_margin_v: "int | None" = None,
     hook_png: "str | None" = None,
     hook_seconds: float = 4.0,
-    loudness: "float | None" = None,
-    preset: str = "medium",
-) -> str:
-    """Encode one layer-ordered master: grade → punch-ins → hook → captions.
+    hook_position: str = "upper",
+    hook_fade: float = 0.0,
+    watermark_png: "str | None" = None,
+    safe_insets: "dict | None" = None,
+) -> "tuple[str, str, list[str], int]":
+    """Build the layer graph: grade -> effects -> punch-ins -> hook -> mark -> captions.
 
-    Doing every layer in one pass is both faster and visibly cleaner than
-    burning the hook and the captions onto an already-compressed file. Returns
-    the output path; raises :class:`RenderError` on failure.
+    Returns ``(graph, output_label, inputs, next_input_index)``.
     """
-    if not os.path.isfile(video_file_path):
-        raise RenderError("Video file '{}' does not exist.".format(video_file_path))
-    target = _profile(profile)
-    info = _probe(video_file_path)
+    post_filters = None
+    if effects:
+        from clipsai.ai.effects import build_filter_string
 
-    ass_path = None
+        post_filters, _applied = build_filter_string(
+            effects,
+            info.get("duration") or target.max_seconds,
+            target.fps,
+            target.width,
+            target.height,
+            has_captions=False,
+        )
+
+    graph = build_export_filter(
+        target,
+        pad=pad,
+        grade=grade,
+        crop=crop,
+        punch_ins=punch_ins,
+        post_filters=post_filters,
+    )
+    label = "v"
+    inputs = ["-i", video_file_path]
+    next_index = 1
+
+    if hook_png and os.path.isfile(hook_png):
+        inputs += ["-loop", "1", "-i", hook_png]
+        graph, label = _hook_overlay(
+            graph,
+            label,
+            hook_png,
+            target,
+            hook_seconds,
+            next_index,
+            position=hook_position,
+            insets=safe_insets,
+            fade=hook_fade,
+        )
+        next_index += 1
+
+    if watermark_png and os.path.isfile(watermark_png):
+        inputs += ["-loop", "1", "-i", watermark_png]
+        margin_x = max(24, int(target.width * 0.04))
+        margin_y = max(24, int(target.height * 0.03))
+        graph += (
+            ";[{idx}:v]format=rgba,colorchannelmixer=aa=0.72[mark]"
+            ";[{label}][mark]overlay=x=W-w-{x}:y=H-h-{y}:eof_action=pass[marked]"
+        ).format(idx=next_index, label=label, x=margin_x, y=margin_y)
+        label = "marked"
+        next_index += 1
+
     if cues:
         from clipsai.captions.captions import write_ass
 
@@ -557,21 +632,8 @@ def finish_clip(
             font=caption_font,
             position=caption_position,
             pop=caption_pop,
+            margin_v=caption_margin_v,
         )
-
-    graph = build_export_filter(target, pad=pad, grade=grade, crop=crop, punch_ins=punch_ins)
-    label = "v"
-    inputs = ["-i", video_file_path]
-    next_index = 1
-
-    if hook_png and os.path.isfile(hook_png):
-        inputs += ["-loop", "1", "-i", hook_png]
-        graph, label = _hook_overlay(
-            graph, label, hook_png, target, hook_seconds, next_index
-        )
-        next_index += 1
-
-    if ass_path:
         graph += ";[{}]subtitles=filename='{}':fontsdir='{}'[captioned]".format(
             label,
             escape_filter_path(ass_path),
@@ -579,9 +641,118 @@ def finish_clip(
         )
         label = "captioned"
 
-    argv = ["ffmpeg", "-y", "-v", "error", *inputs, "-filter_complex", graph,
-            "-map", "[{}]".format(label)]
-    argv += _audio_args(target, loudness, info["has_audio"])
+    return graph, label, inputs, next_index
+
+
+def finish_clip(
+    video_file_path: str,
+    output_file_path: str,
+    profile: "str | ExportProfile" = "shorts",
+    *,
+    pad: str = "blur",
+    grade: str = "none",
+    crop: "CropWindow | str | None" = None,
+    punch_ins=(),
+    effects=None,
+    cues=None,
+    caption_preset: str = "kinetic",
+    caption_font: "str | None" = None,
+    caption_position: "str | None" = None,
+    caption_pop: "bool | None" = None,
+    caption_margin_v: "int | None" = None,
+    hook_png: "str | None" = None,
+    hook_seconds: float = 4.0,
+    hook_position: str = "upper",
+    hook_fade: float = 0.0,
+    watermark_png: "str | None" = None,
+    safe_insets: "dict | None" = None,
+    music: "str | None" = None,
+    music_gain_db: float = -20.0,
+    duck_music: bool = True,
+    loudness: "float | None" = None,
+    preset: str = "medium",
+) -> str:
+    """Encode one layer-ordered master: grade → effects → hook → captions.
+
+    Doing every layer in one pass is both faster and visibly cleaner than
+    burning the hook and the captions onto an already-compressed file, and a
+    music bed is ducked under the voice in the same pass. Returns the output
+    path; raises :class:`RenderError` on failure.
+    """
+    if not os.path.isfile(video_file_path):
+        raise RenderError("Video file '{}' does not exist.".format(video_file_path))
+    if music and not os.path.isfile(music):
+        raise RenderError("Music bed '{}' does not exist.".format(music))
+    target = _profile(profile)
+    info = _probe(video_file_path)
+
+    graph, label, inputs, next_index = _compose_layers(
+        video_file_path,
+        output_file_path,
+        target,
+        info,
+        pad=pad,
+        grade=grade,
+        crop=crop,
+        punch_ins=punch_ins,
+        effects=effects,
+        cues=cues,
+        caption_preset=caption_preset,
+        caption_font=caption_font,
+        caption_position=caption_position,
+        caption_pop=caption_pop,
+        caption_margin_v=caption_margin_v,
+        hook_png=hook_png,
+        hook_seconds=hook_seconds,
+        hook_position=hook_position,
+        hook_fade=hook_fade,
+        watermark_png=watermark_png,
+        safe_insets=safe_insets,
+    )
+
+    extra_inputs: "list[str]" = []
+    if music:
+        from clipsai.audio_bed import music_chain
+
+        extra_inputs = ["-stream_loop", "-1", "-i", music]
+        chain, audio_label = music_chain(
+            next_index,
+            info["duration"] or target.max_seconds,
+            gain_db=music_gain_db,
+            duck=duck_music,
+            has_voice=info["has_audio"],
+            loudness=target.loudness,
+            true_peak=target.true_peak,
+        )
+        graph += ";" + chain
+        audio_args = [
+            "-map",
+            "[{}]".format(audio_label),
+            "-c:a",
+            "aac",
+            "-b:a",
+            target.audio_bitrate,
+            "-ar",
+            str(target.audio_rate),
+            "-ac",
+            "2",
+        ]
+    else:
+        audio_args = _audio_args(target, loudness, info["has_audio"])
+
+    argv = [
+        "ffmpeg",
+        "-y",
+        "-v",
+        "error",
+        *inputs,
+        *extra_inputs,
+        "-filter_complex",
+        graph,
+        "-map",
+        "[{}]".format(label),
+    ]
+    argv += audio_args
     argv += _video_args(target, preset)
     if info["duration"]:
         argv += ["-t", "{:.3f}".format(info["duration"])]
@@ -592,6 +763,87 @@ def finish_clip(
         raise RenderError(
             "Rendering the master failed. ffmpeg said:\n{}".format(
                 (result.stderr or "").strip()[-2000:]
+            )
+        )
+    return output_file_path
+
+
+def finish_frame(
+    video_file_path: str,
+    output_file_path: str,
+    at: float = 1.0,
+    profile: "str | ExportProfile" = "shorts",
+    *,
+    pad: str = "blur",
+    grade: str = "none",
+    crop: "CropWindow | str | None" = None,
+    punch_ins=(),
+    effects=None,
+    cues=None,
+    caption_preset: str = "kinetic",
+    caption_font: "str | None" = None,
+    caption_position: "str | None" = None,
+    caption_pop: "bool | None" = None,
+    caption_margin_v: "int | None" = None,
+    hook_png: "str | None" = None,
+    hook_seconds: float = 4.0,
+    hook_position: str = "upper",
+    hook_fade: float = 0.0,
+    watermark_png: "str | None" = None,
+    safe_insets: "dict | None" = None,
+) -> str:
+    """Render a single preview frame through the same master layer graph."""
+    if not os.path.isfile(video_file_path):
+        raise RenderError("Video file '{}' does not exist.".format(video_file_path))
+    target = _profile(profile)
+    info = _probe(video_file_path)
+    graph, label, inputs, _next = _compose_layers(
+        video_file_path,
+        output_file_path,
+        target,
+        info,
+        pad=pad,
+        grade=grade,
+        crop=crop,
+        punch_ins=(),
+        effects=effects,
+        cues=cues,
+        caption_preset=caption_preset,
+        caption_font=caption_font,
+        caption_position=caption_position,
+        caption_pop=caption_pop,
+        caption_margin_v=caption_margin_v,
+        hook_png=hook_png,
+        hook_seconds=hook_seconds,
+        hook_position=hook_position,
+        hook_fade=hook_fade,
+        watermark_png=watermark_png,
+        safe_insets=safe_insets,
+    )
+    argv = [
+        "ffmpeg",
+        "-y",
+        "-v",
+        "error",
+        "-ss",
+        "{:.3f}".format(max(0.0, float(at))),
+        *inputs,
+        "-filter_complex",
+        graph,
+        "-map",
+        "[{}]".format(label),
+        "-frames:v",
+        "1",
+        "-q:v",
+        "2",
+        "-an",
+        output_file_path,
+    ]
+    result = subprocess.run(argv, capture_output=True, text=True)
+    if result.returncode != SUCCESS or not os.path.isfile(output_file_path):
+        raise RenderError(
+            "Rendering the preview frame failed. ffmpeg said:\n{}".format(
+                (result.stderr or "").strip()[-1500:]
             )
         )
     return output_file_path
@@ -670,6 +922,148 @@ def measure_loudness(video_file_path: str) -> dict:
         }
     except (ValueError, TypeError) as exc:
         raise RenderError("Unexpected loudness output: {}".format(match.group(0))) from exc
+
+
+def match_loudness_file(
+    video_file_path: str,
+    target_lufs: float,
+    *,
+    tolerance: float = 0.3,
+    max_attempts: int = 2,
+    audio_bitrate: str = "192k",
+) -> dict:
+    """Pull a finished master onto a loudness target, audio only.
+
+    Single-pass ``loudnorm`` lands close but not always on the target, which is
+    what makes a batch of clips sound uneven. This measures the finished file
+    and re-encodes only the audio stream with a correcting gain until it is
+    within ``tolerance`` LU. Returns the final measurement with ``attempts``.
+    """
+    if not os.path.isfile(video_file_path):
+        raise RenderError("Video file '{}' does not exist.".format(video_file_path))
+    report = measure_loudness(video_file_path)
+    attempts = 0
+    while (
+        abs(report["integrated"] - float(target_lufs)) > float(tolerance)
+        and attempts < int(max_attempts)
+    ):
+        delta = float(target_lufs) - report["integrated"]
+        temp_path = video_file_path + ".loud.mp4"
+        command = [
+            "ffmpeg",
+            "-y",
+            "-v",
+            "error",
+            "-i",
+            video_file_path,
+            "-c:v",
+            "copy",
+            "-af",
+            "volume={:+.2f}dB".format(delta),
+            "-c:a",
+            "aac",
+            "-b:a",
+            audio_bitrate,
+            "-movflags",
+            "+faststart",
+            temp_path,
+        ]
+        result = subprocess.run(command, capture_output=True, text=True)
+        if result.returncode != SUCCESS or not os.path.isfile(temp_path):
+            try:
+                os.unlink(temp_path)
+            except OSError:
+                pass
+            raise RenderError(
+                "Matching loudness for '{}' failed. ffmpeg said:\n{}".format(
+                    video_file_path, (result.stderr or "").strip()[-1200:]
+                )
+            )
+        os.replace(temp_path, video_file_path)
+        attempts += 1
+        report = measure_loudness(video_file_path)
+    report["attempts"] = attempts
+    return report
+
+
+def cap_true_peak(
+    video_file_path: str,
+    target_db: float = TRUE_PEAK,
+    *,
+    audio_bitrate: str = "192k",
+    max_attempts: int = 3,
+    margin_db: float = 0.2,
+) -> dict:
+    """Hold a finished master's true peak under the delivery ceiling.
+
+    ``loudnorm`` caps on the way in, but the AAC encode and any loudness-matching
+    gain can push inter-sample peaks back over the limit. This measures the
+    finished file and, only when it is over, re-encodes the audio with a gain cut
+    plus a sample limiter as a second net. Video is stream-copied, so the pass is
+    cheap and lossless for the picture.
+
+    Returns the final measurement with ``attempts``, ``gain_db`` and ``capped``.
+    """
+    if not os.path.isfile(video_file_path):
+        raise RenderError("Video file '{}' does not exist.".format(video_file_path))
+    try:
+        info = _probe(video_file_path)
+    except RenderError as exc:
+        # Not decodable media: leave the diagnosis to the delivery gate so the
+        # caller sees "does not meet the profile" rather than a peak error.
+        return {"skipped": str(exc), "attempts": 0, "capped": False}
+    if not info["has_audio"]:
+        return {"skipped": "no audio stream", "attempts": 0, "capped": True}
+
+    ceiling = float(target_db)
+    report = measure_loudness(video_file_path)
+    attempts = 0
+    total_cut = 0.0
+    while report["true_peak"] > ceiling and attempts < max(1, int(max_attempts)):
+        cut = max(0.1, report["true_peak"] - ceiling + float(margin_db))
+        total_cut += cut
+        limit = 10 ** (ceiling / 20.0)
+        temp_path = video_file_path + ".peak.mp4"
+        command = [
+            "ffmpeg",
+            "-y",
+            "-v",
+            "error",
+            "-i",
+            video_file_path,
+            "-c:v",
+            "copy",
+            "-af",
+            "volume=-{:.2f}dB,alimiter=limit={:.6f}:level=0:attack=5:release=50".format(
+                cut, limit
+            ),
+            "-c:a",
+            "aac",
+            "-b:a",
+            audio_bitrate,
+            "-movflags",
+            "+faststart",
+            temp_path,
+        ]
+        result = subprocess.run(command, capture_output=True, text=True)
+        if result.returncode != SUCCESS or not os.path.isfile(temp_path):
+            try:
+                os.unlink(temp_path)
+            except OSError:
+                pass
+            raise RenderError(
+                "Capping true peak for '{}' failed. ffmpeg said:\n{}".format(
+                    video_file_path, (result.stderr or "").strip()[-1200:]
+                )
+            )
+        os.replace(temp_path, video_file_path)
+        attempts += 1
+        report = measure_loudness(video_file_path)
+
+    report["attempts"] = attempts
+    report["gain_db"] = round(-total_cut, 2)
+    report["capped"] = report["true_peak"] <= ceiling + 0.1
+    return report
 
 
 def verify_output(

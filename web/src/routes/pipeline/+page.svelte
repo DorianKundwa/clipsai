@@ -56,6 +56,7 @@
 		updated: string;
 		config: Record<string, unknown>;
 		completed: string[];
+		timings: Record<string, number>;
 		next_options: StageOption[];
 		next_stage: string;
 		clips: DiscoveredClip[];
@@ -107,6 +108,7 @@
 		export_profiles: Array<{ key: string; label: string }>;
 		grades: string[];
 		pad_modes: string[];
+		punch_sources: string[];
 		ai_languages: string[];
 		platforms: string[];
 		tiktok_privacy: string[];
@@ -153,6 +155,7 @@
 		],
 		grades: ['none', 'warm', 'cool', 'punchy', 'film', 'mono'],
 		pad_modes: ['blur', 'crop', 'black'],
+		punch_sources: ['cadence', 'energy'],
 		ai_languages: ['off', 'en', 'es', 'fr', 'de', 'pt', 'it', 'nl', 'ja', 'ko', 'zh'],
 		platforms: ['youtube', 'tiktok', 'instagram', 'facebook'],
 		tiktok_privacy: [
@@ -193,6 +196,23 @@
 	let grade = $state('none');
 	let punchIns = $state(false);
 	let sourceCrop = $state('');
+	let padMode = $state('blur');
+	let punchSource = $state('cadence');
+	let autoCrop = $state(false);
+	let safeZones = $state(false);
+	let verifyMaster = $state(true);
+	let matchLoudness = $state(false);
+	let audioSelection = $state(false);
+	let extraProfiles = $state<string[]>([]);
+	let loudness = $state(0);
+	let musicPath = $state('');
+	let musicGain = $state(-20);
+	let brandKit = $state('');
+	let brandLock = $state(false);
+	let glossary = $state('');
+	let lyricsGuard = $state(false);
+	let dropFillers = $state(false);
+	let scheduleSpacing = $state(0);
 	let hookStyle = $state('card');
 	let hookPosition = $state('upper');
 	let hookFont = $state('montserrat-extrabold');
@@ -216,6 +236,15 @@
 	let busyUpload = $state(false);
 	let transferringUrl = $state<string | null>(null);
 	let errorMessage = $state<string | null>(null);
+
+	let clipOverrides = $state<Record<string, Record<string, string | number>>>({});
+	let posters = $state<Array<{ profile: string; image: string }>>([]);
+	let posterBusy = $state(false);
+	let wave = $state<{ peaks: number[]; punch_times: number[]; duration: number } | null>(null);
+	let waveCanvas: HTMLCanvasElement | null = null;
+	let fileInput: HTMLInputElement | null = null;
+	let uploadTarget = $state<'' | 'music' | 'brandKit' | 'glossary'>('');
+	let uploadBusy = $state(false);
 
 	let eventSource: EventSource | null = null;
 	let pollTimer: ReturnType<typeof setInterval> | null = null;
@@ -247,7 +276,25 @@
 			export_profile: exportProfile,
 			grade,
 			punch_ins: punchIns,
+			punch_source: punchSource,
 			source_crop: sourceCrop,
+			pad: padMode,
+			auto_crop: autoCrop,
+			safe_zones: safeZones,
+			verify_master: verifyMaster,
+			match_loudness: matchLoudness,
+			clip_overrides: overridePayload(),
+			audio_selection: audioSelection,
+			extra_profiles: extraProfiles,
+			loudness: Number(loudness),
+			music: musicPath,
+			music_gain: Number(musicGain),
+			brand_kit: brandKit,
+			brand_lock: brandLock,
+			glossary,
+			lyrics_guard: lyricsGuard,
+			drop_fillers: dropFillers,
+			schedule_spacing_hours: Number(scheduleSpacing),
 			hook_style: hookStyle,
 			hook_position: hookPosition,
 			hook_kicker: hookKicker,
@@ -269,7 +316,18 @@
 	}
 
 	function applyJobState(nextJob: JobState): void {
+		const previousId = job?.job_id;
 		job = nextJob;
+		if (previousId !== nextJob.job_id) {
+			// Opening a job (or the first snapshot) shows the overrides it saved;
+			// later progress events must not overwrite edits made meanwhile.
+			clipOverrides =
+				(nextJob.config.clip_overrides as Record<
+					string,
+					Record<string, string | number>
+				>) ?? {};
+			matchLoudness = Boolean(nextJob.config.match_loudness);
+		}
 		const enabled = nextJob.next_options.filter((opt) => opt.enabled);
 		if (enabled.length > 0 && !enabled.some((opt) => opt.stage === selectedStage)) {
 			selectedStage = enabled[0].stage;
@@ -486,6 +544,136 @@
 		}
 	}
 
+	function overrideFor(index: number): Record<string, string | number> {
+		const key = String(index);
+		if (!clipOverrides[key]) clipOverrides[key] = {};
+		return clipOverrides[key];
+	}
+
+	function overridePayload(): Record<string, Record<string, string | number>> {
+		const payload: Record<string, Record<string, string | number>> = {};
+		for (const [key, value] of Object.entries(clipOverrides)) {
+			const cleaned = Object.fromEntries(
+				Object.entries(value).filter(([, item]) => item !== '' && item !== undefined && item !== null)
+			);
+			if (Object.keys(cleaned).length > 0) payload[key] = cleaned;
+		}
+		return payload;
+	}
+
+	function setOverride(index: number, field: string, raw: string): void {
+		const value = raw.trim();
+		const target = overrideFor(index);
+		if (!value) {
+			delete target[field];
+			return;
+		}
+		target[field] = field === 'hook_seconds' ? Number(value) : value;
+	}
+
+	function chooseFile(target: 'music' | 'brandKit' | 'glossary'): void {
+		uploadTarget = target;
+		fileInput?.click();
+	}
+
+	async function handleFile(event: Event): Promise<void> {
+		const input = event.currentTarget as HTMLInputElement;
+		const file = input.files?.[0];
+		const target = uploadTarget;
+		input.value = '';
+		if (!file || !target) return;
+		uploadBusy = true;
+		errorMessage = null;
+		try {
+			const form = new FormData();
+			form.set('file', file, file.name);
+			const res = await fetch('/api/pipeline/uploads', { method: 'POST', body: form });
+			const data = await res.json().catch(() => ({}));
+			if (!res.ok) throw new Error(data.error ?? `Upload failed (HTTP ${res.status}).`);
+			const path = String(data.path ?? '');
+			if (target === 'music') musicPath = path;
+			else if (target === 'brandKit') brandKit = path;
+			else glossary = path;
+		} catch (problem) {
+			errorMessage = problem instanceof Error ? problem.message : 'Upload failed.';
+		} finally {
+			uploadBusy = false;
+		}
+	}
+
+	function drawWaveform(): void {
+		const canvas = waveCanvas;
+		const data = wave;
+		if (!canvas || !data) return;
+		const ctx = canvas.getContext('2d');
+		if (!ctx) return;
+		const width = canvas.width;
+		const height = canvas.height;
+		ctx.clearRect(0, 0, width, height);
+		if (!data.peaks.length) {
+			ctx.fillStyle = 'rgba(255, 255, 255, 0.45)';
+			ctx.font = '13px sans-serif';
+			ctx.fillText('No audio in this clip', 10, height / 2);
+			return;
+		}
+		ctx.fillStyle = '#8b7cff';
+		const barWidth = width / data.peaks.length;
+		data.peaks.forEach((peak, i) => {
+			const barHeight = Math.max(1, peak * height * 0.9);
+			ctx.fillRect(i * barWidth, (height - barHeight) / 2, Math.max(1, barWidth * 0.75), barHeight);
+		});
+		ctx.fillStyle = '#ffd166';
+		const total = data.duration || 1;
+		for (const moment of data.punch_times) {
+			const x = Math.max(0, Math.min(width - 2, (moment / total) * width));
+			ctx.fillRect(x, 0, 2, height);
+		}
+	}
+
+	async function loadWaveform(): Promise<void> {
+		if (!job) return;
+		const clip = job.clips.find((item) => item.selected) ?? job.clips[0];
+		if (!clip) return;
+		try {
+			const res = await fetch(
+				`/api/pipeline/jobs/${encodeURIComponent(job.job_id)}/waveform?index=${clip.index}`
+			);
+			if (!res.ok) return;
+			wave = await res.json();
+			requestAnimationFrame(drawWaveform);
+		} catch {
+			// The waveform is a nicety; the pipeline still works without it.
+		}
+	}
+
+	async function generatePosters(): Promise<void> {
+		if (!job) return;
+		const clip = job.clips.find((item) => item.selected) ?? job.clips[0];
+		posterBusy = true;
+		errorMessage = null;
+		try {
+			const res = await fetch(
+				`/api/pipeline/jobs/${encodeURIComponent(job.job_id)}/poster`,
+				{
+					method: 'POST',
+					headers: { 'Content-Type': 'application/json' },
+					body: JSON.stringify({ index: clip?.index ?? 0 })
+				}
+			);
+			const data = await res.json().catch(() => ({}));
+			if (!res.ok) throw new Error(data.error ?? `Could not render covers (HTTP ${res.status}).`);
+			posters = Array.isArray(data.posters) ? data.posters : [];
+		} catch (problem) {
+			errorMessage = problem instanceof Error ? problem.message : 'Could not render covers.';
+		} finally {
+			posterBusy = false;
+		}
+	}
+
+	$effect(() => {
+		if (waveCanvas && wave) drawWaveform();
+	});
+
 	onMount(() => {
 		void loadServicesAndOptions();
 	});
@@ -498,6 +686,13 @@
 </svelte:head>
 
 <div class="page">
+	<input
+		bind:this={fileInput}
+		type="file"
+		class="hidden-file"
+		onchange={handleFile}
+		accept=".json,.txt,.srt,.vtt,.mp3,.wav,.m4a,.aac,.ogg,.flac,.png,.jpg,.jpeg,.webp"
+	/>
 	<header class="head">
 		<div>
 			<span class="eyebrow">WhisperX · TextTiling / DeepSeek · Pyannote</span>
@@ -748,6 +943,189 @@
 						<span class="label">Source crop — top,bottom,left,right fractions</span>
 						<input class="text-input" type="text" bind:value={sourceCrop} placeholder="0,0.28,0,0 removes a burned-in caption strip" />
 					</label>
+					<hr class="sep-line" />
+					<div class="row-2">
+						<label class="stack">
+							<span class="label">Fill mode</span>
+							<select class="select" bind:value={padMode}>
+								{#each options.pad_modes as mode (mode)}
+									<option value={mode}>{mode}</option>
+								{/each}
+							</select>
+						</label>
+						<label class="stack">
+							<span class="label">Punch-in timing</span>
+							<select class="select" bind:value={punchSource}>
+								{#each options.punch_sources as source (source)}
+									<option value={source}>{source}</option>
+								{/each}
+							</select>
+						</label>
+					</div>
+					<div class="row-2">
+						<label class="check">
+							<input type="checkbox" bind:checked={autoCrop} />
+							<span>Auto-detect the picture band</span>
+						</label>
+						<label class="check">
+							<input type="checkbox" bind:checked={safeZones} />
+							<span>Keep text out of platform UI</span>
+						</label>
+						<label class="check">
+							<input type="checkbox" bind:checked={verifyMaster} />
+							<span>Verify each master</span>
+						</label>
+						<label class="check">
+							<input type="checkbox" bind:checked={matchLoudness} />
+							<span>Match every clip to the same LUFS</span>
+						</label>
+						<label class="check">
+							<input type="checkbox" bind:checked={audioSelection} />
+							<span>Pick the loudest clips</span>
+						</label>
+					</div>
+					<div class="row-2">
+						<label class="stack">
+							<span class="label">Extra platform variants</span>
+							<div>
+								{#each options.export_profiles.filter((profile) => profile.key !== 'off') as profile (profile.key)}
+									<label class="check">
+										<input type="checkbox" value={profile.key} bind:group={extraProfiles} />
+										<span>{profile.key}</span>
+									</label>
+								{/each}
+							</div>
+						</label>
+						<label class="stack">
+							<span class="label">Loudness LUFS (0 = profile)</span>
+							<div class="field"><input type="number" step="0.5" bind:value={loudness} /></div>
+						</label>
+					</div>
+					<div class="row-2">
+						<div class="stack">
+							<span class="label">Music bed</span>
+							<div class="path-row">
+								<input class="text-input" type="text" bind:value={musicPath} placeholder="optional" />
+								<button class="btn btn-sm" type="button" disabled={uploadBusy} onclick={() => chooseFile('music')}>Upload</button>
+							</div>
+						</div>
+						<label class="stack">
+							<span class="label">Music level dB</span>
+							<div class="field"><input type="number" min="-40" max="-6" bind:value={musicGain} /></div>
+						</label>
+					</div>
+					<div class="row-2">
+						<div class="stack">
+							<span class="label">Brand kit JSON</span>
+							<div class="path-row">
+								<input class="text-input" type="text" bind:value={brandKit} placeholder="campaign brand.json" />
+								<button class="btn btn-sm" type="button" disabled={uploadBusy} onclick={() => chooseFile('brandKit')}>Upload</button>
+							</div>
+						</div>
+						<div class="stack">
+							<span class="label">Glossary file</span>
+							<div class="path-row">
+								<input class="text-input" type="text" bind:value={glossary} placeholder="wrong => right" />
+								<button class="btn btn-sm" type="button" disabled={uploadBusy} onclick={() => chooseFile('glossary')}>Upload</button>
+							</div>
+						</div>
+					</div>
+					<div class="row-2">
+						<label class="check">
+							<input type="checkbox" bind:checked={brandLock} />
+							<span>Enforce brand compliance</span>
+						</label>
+						<label class="check">
+							<input type="checkbox" bind:checked={lyricsGuard} />
+							<span>Flag captions not in the transcript</span>
+						</label>
+						<label class="check">
+							<input type="checkbox" bind:checked={dropFillers} />
+							<span>Drop um / uh</span>
+						</label>
+					</div>
+					<label class="stack">
+						<span class="label">Schedule spacing hours (0 = publish now)</span>
+						<div class="field"><input type="number" min="0" step="0.5" bind:value={scheduleSpacing} /></div>
+					</label>
+					{#if job && job.clips.some((clip) => clip.selected)}
+						<hr class="sep-line" />
+						<div class="stack">
+							<span class="label">Per-clip overrides</span>
+							<div class="override-table">
+								<div class="override-head">
+									<span>Clip</span><span>Hook text</span><span>Seconds</span><span>Grade</span><span>Preset</span>
+								</div>
+								{#each job.clips.filter((clip) => clip.selected) as clip (clip.index)}
+									<div class="override-row">
+										<span class="mono small">#{clip.index}</span>
+										<input
+											class="text-input"
+											type="text"
+											placeholder="same as batch"
+											value={overrideFor(clip.index).hook_text ?? ''}
+											oninput={(event) => setOverride(clip.index, 'hook_text', (event.currentTarget as HTMLInputElement).value)}
+										/>
+										<input
+											class="text-input"
+											type="number"
+											min="0.5"
+											max="60"
+											step="0.5"
+											value={overrideFor(clip.index).hook_seconds ?? ''}
+											oninput={(event) => setOverride(clip.index, 'hook_seconds', (event.currentTarget as HTMLInputElement).value)}
+										/>
+										<select
+											class="select"
+											value={overrideFor(clip.index).grade ?? ''}
+											onchange={(event) => setOverride(clip.index, 'grade', (event.currentTarget as HTMLSelectElement).value)}
+										>
+											<option value="">same</option>
+											{#each options.grades as item (item)}<option value={item}>{item}</option>{/each}
+										</select>
+										<select
+											class="select"
+											value={overrideFor(clip.index).caption_preset ?? ''}
+											onchange={(event) => setOverride(clip.index, 'caption_preset', (event.currentTarget as HTMLSelectElement).value)}
+										>
+											<option value="">same</option>
+											{#each options.caption_styles as style (style)}<option value={style}>{style}</option>{/each}
+										</select>
+									</div>
+								{/each}
+							</div>
+						</div>
+					{/if}
+					<hr class="sep-line" />
+					<div class="stack">
+						<div class="path-row">
+							<span class="label">Waveform & punch-ins</span>
+							<button class="btn btn-sm" type="button" onclick={() => void loadWaveform()}>Load waveform</button>
+						</div>
+						<canvas class="wave" bind:this={waveCanvas} width="640" height="90"></canvas>
+						<span class="mono tiny muted">
+							{wave ? `${wave.punch_times.length} punch-in(s) · ${wave.duration.toFixed(1)}s` : 'Load to see the loud beats.'}
+						</span>
+					</div>
+					<hr class="sep-line" />
+					<div class="stack">
+						<span class="label">Cover frames</span>
+						<div class="btn-row">
+							<button class="btn btn-sm" type="button" disabled={posterBusy || !job} onclick={generatePosters}>
+								{posterBusy ? 'Rendering…' : 'Render covers'}
+							</button>
+						</div>
+						{#if posters.length > 0}
+							<div class="poster-grid">
+								{#each posters as poster (poster.profile)}
+									<figure>
+										<img src={poster.image} alt={`${poster.profile} cover`} />
+										<figcaption class="mono tiny muted">{poster.profile}</figcaption>
+									</figure>
+								{/each}
+							</div>
+						{/if}
+					</div>
 				</div>
 			</div>
 
@@ -1006,6 +1384,13 @@
 				<div class="panel">
 					<div class="panel-head">
 						<h2>Rendered clips & artifacts</h2>
+						{#if job.timings && Object.keys(job.timings).length > 0}
+							<span class="mono tiny muted">
+								{Object.entries(job.timings)
+									.map(([stage, seconds]) => `${stage} ${seconds}s`)
+									.join(' · ')}
+							</span>
+						{/if}
 						{#if job.artifacts.transcript_url}
 							<a class="btn btn-ghost btn-sm" href={job.artifacts.transcript_url} download="transcript.json">
 								Download transcript JSON
@@ -1321,5 +1706,61 @@
 
 	.tiny {
 		font-size: 11px;
+	}
+
+	.hidden-file {
+		display: none;
+	}
+
+	.path-row {
+		display: flex;
+		gap: 6px;
+		align-items: center;
+	}
+
+	.override-table {
+		display: flex;
+		flex-direction: column;
+		gap: 6px;
+	}
+
+	.override-head,
+	.override-row {
+		display: grid;
+		grid-template-columns: 42px minmax(0, 1.6fr) 84px 110px 120px;
+		gap: 6px;
+		align-items: center;
+	}
+
+	.override-head {
+		font-size: 11px;
+		text-transform: uppercase;
+		letter-spacing: 0.06em;
+		color: var(--muted);
+	}
+
+	.wave {
+		width: 100%;
+		height: 90px;
+		border: 1px solid var(--line);
+		border-radius: var(--radius-sm);
+		background: rgba(0, 0, 0, 0.35);
+	}
+
+	.poster-grid {
+		display: flex;
+		flex-wrap: wrap;
+		gap: 10px;
+	}
+
+	.poster-grid figure {
+		margin: 0;
+		width: 140px;
+	}
+
+	.poster-grid img {
+		display: block;
+		width: 100%;
+		border-radius: var(--radius-sm);
 	}
 </style>

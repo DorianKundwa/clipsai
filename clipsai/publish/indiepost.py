@@ -230,6 +230,26 @@ class IndiePostClient:
         """Finalize an upload: IndiePost serves the object only after this call."""
         return self._request("POST", "/media/confirm", {"mediaId": media_id})
 
+    def upload_media(self, file_path: str) -> str:
+        """Upload and confirm one file without creating a post.
+
+        Used by the campaign scheduler, which places the posts itself through
+        ``schedule_batch`` and therefore only needs the media id.
+        """
+        if not os.path.isfile(file_path):
+            raise IndiePostError("Media file '{}' does not exist.".format(file_path))
+        if not media_size_ok(file_path):
+            raise IndiePostError("Media file is larger than the 2 GB upload limit.")
+
+        size = os.path.getsize(file_path)
+        mime_type = _guess_mime(file_path)
+        init = self.init_media(Path(file_path).name, mime_type, size)
+        self._upload(init["upload_url"], file_path, mime_type)
+        media_id = str(init.get("media_id") or "")
+        if media_id:
+            self.confirm_media(media_id)
+        return media_id
+
     def import_media(self, drive_file_ids) -> dict:
         """Import Google Drive files by id (``POST /media/import``)."""
         ids = (

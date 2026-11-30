@@ -252,6 +252,9 @@ def test_finish_stage_masters_clips_and_publish_uses_them(
             grade="warm",
             punch_ins=True,
             source_crop="0,0.28,0,0",
+            # The fake render writes bytes, not video: the QA gate is covered
+            # separately in tests/test_delivery.py.
+            verify_master=False,
             publish=True,
             platforms=("tiktok",),
         ),

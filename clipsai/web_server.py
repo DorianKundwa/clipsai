@@ -45,6 +45,17 @@ from clipsai.publish.indiepost import (
     IndiePostError,
     extract_external_ids,
 )
+from clipsai.analysis import waveform as analyse_waveform
+from clipsai.montage import build_montage
+from clipsai.previews import (
+    LOOKS,
+    hook_variants,
+    look_previews,
+    prune_previews,
+    render_hook_variants,
+    render_poster,
+)
+from clipsai.safezones import SAFE_ZONE_PLATFORMS, describe
 from clipsai.publish.models import (
     MAX_MEDIA_BYTES,
     PLATFORMS,
@@ -144,6 +155,83 @@ Rules:
 
 Respond with JSON only, exactly this shape:
 {"title":"...","caption":"...","hashtags":["..."]}"""
+
+
+#: Files the Studio accepts as supporting material (brand kit, glossary, music,
+#: watermark) rather than as the clip source itself.
+_LIBRARY_EXTS = {
+    ".json",
+    ".txt",
+    ".srt",
+    ".vtt",
+    ".mp4",
+    ".mov",
+    ".mkv",
+    ".webm",
+    ".m4v",
+    ".mp3",
+    ".wav",
+    ".m4a",
+    ".aac",
+    ".ogg",
+    ".flac",
+    ".png",
+    ".jpg",
+    ".jpeg",
+    ".webp",
+}
+
+#: Extra folders the preview/montage endpoints may read from, appended to the
+#: project folder and the user's home folder.
+_ALLOWED_ROOTS_ENV = "CLIPSAI_ALLOWED_ROOTS"
+
+
+def _allowed_roots(out_dir: Path) -> "list[Path]":
+    """Folders a path-taking endpoint is allowed to read.
+
+    The Studio is a local app, but its API is reachable from a browser: without
+    a bound, ``source_path`` would render any file the server can read.
+    """
+    raw = os.environ.get(_ALLOWED_ROOTS_ENV, "").strip()
+    roots = []
+    if raw:
+        # An explicit list replaces the defaults, so a locked-down deployment
+        # can narrow the surface instead of only widening it.
+        for part in raw.split(os.pathsep):
+            text = part.strip()
+            if not text:
+                continue
+            try:
+                roots.append(Path(text).expanduser().resolve())
+            except OSError:
+                continue
+    else:
+        roots = [BASE_DIR.resolve(), Path.home().resolve()]
+    roots.append(Path(out_dir).resolve())
+    unique = []
+    for root in roots:
+        if root not in unique:
+            unique.append(root)
+    return unique
+
+
+def _temp_run_dir(prefix: str, *, max_age_seconds: float = 24 * 3600) -> Path:
+    """A fresh temp folder for preview output, pruning older leftovers."""
+    import time
+
+    base = Path(tempfile.gettempdir()) / "clipsai-previews"
+    base.mkdir(parents=True, exist_ok=True)
+    now = time.time()
+    for child in base.iterdir():
+        try:
+            if not child.is_dir() or not child.name.startswith(prefix):
+                continue
+            if now - child.stat().st_mtime < float(max_age_seconds):
+                continue
+            shutil.rmtree(child, ignore_errors=True)
+        except OSError:
+            continue
+    return Path(tempfile.mkdtemp(prefix=prefix, dir=str(base)))
 
 
 def _safe_filename(name: str, fallback: str = "upload.bin") -> str:
@@ -283,6 +371,14 @@ def _config_from_payload(
             str(p).strip() for p in (platforms_raw or ()) if str(p).strip()
         )
 
+    extra_raw = data.get("extra_profiles", base.extra_profiles if base else ())
+    if isinstance(extra_raw, str):
+        extra_profiles = tuple(p.strip() for p in extra_raw.split(",") if p.strip())
+    else:
+        extra_profiles = tuple(
+            str(p).strip() for p in (extra_raw or ()) if str(p).strip()
+        )
+
     def pick(key: str, default):
         return data[key] if key in data and data[key] is not None else default
 
@@ -343,10 +439,43 @@ def _config_from_payload(
         export_profile=str(
             pick("export_profile", base.export_profile if base else "off") or "off"
         ),
+        extra_profiles=extra_profiles,
         grade=str(pick("grade", base.grade if base else "none") or "none"),
         punch_ins=bool(pick("punch_ins", base.punch_ins if base else False)),
+        punch_source=str(
+            pick("punch_source", base.punch_source if base else "cadence")
+            or "cadence"
+        ),
         source_crop=str(
             pick("source_crop", base.source_crop if base else "") or ""
+        ),
+        pad=str(pick("pad", base.pad if base else "blur") or "blur"),
+        auto_crop=bool(pick("auto_crop", base.auto_crop if base else False)),
+        safe_zones=bool(pick("safe_zones", base.safe_zones if base else False)),
+        verify_master=bool(
+            pick("verify_master", base.verify_master if base else True)
+        ),
+        loudness=float(pick("loudness", base.loudness if base else 0.0) or 0.0),
+        brand_kit=str(pick("brand_kit", base.brand_kit if base else "") or ""),
+        brand_lock=bool(pick("brand_lock", base.brand_lock if base else False)),
+        glossary=str(pick("glossary", base.glossary if base else "") or ""),
+        lyrics_guard=bool(
+            pick("lyrics_guard", base.lyrics_guard if base else False)
+        ),
+        drop_fillers=bool(
+            pick("drop_fillers", base.drop_fillers if base else False)
+        ),
+        music=str(pick("music", base.music if base else "") or ""),
+        music_gain=float(
+            pick("music_gain", base.music_gain if base else -20.0) or -20.0
+        ),
+        music_duck=bool(pick("music_duck", base.music_duck if base else True)),
+        match_loudness=bool(
+            pick("match_loudness", base.match_loudness if base else False)
+        ),
+        clip_overrides=pick("clip_overrides", base.clip_overrides if base else {}),
+        audio_selection=bool(
+            pick("audio_selection", base.audio_selection if base else False)
         ),
         publish=bool(pick("publish", base.publish if base else False)),
         platforms=platforms,
@@ -364,6 +493,24 @@ def _config_from_payload(
         ),
         ai_generated=bool(pick("ai_generated", base.ai_generated if base else False)),
         when=str(pick("when", base.when if base else "now") or "now"),
+        schedule_spacing_hours=float(
+            pick(
+                "schedule_spacing_hours",
+                base.schedule_spacing_hours if base else 0.0,
+            )
+            or 0.0
+        ),
+        schedule_posts_per_day=int(
+            pick(
+                "schedule_posts_per_day",
+                base.schedule_posts_per_day if base else 0,
+            )
+            or 0
+        ),
+        schedule_timezone=str(
+            pick("schedule_timezone", base.schedule_timezone if base else "UTC")
+            or "UTC"
+        ),
     )
     return cfg.validate()
 
@@ -514,12 +661,24 @@ def _serialize_job(job, runtime_state: "dict | None" = None) -> dict:
         "config": manifest["config"],
         "completed": manifest["completed"],
         "stage_state": manifest["stages"],
+        "timings": manifest.get("timings", {}),
         "next_options": job.next_options(),
         "next_stage": job.next_enabled_stage(),
         "clips": clips,
         "selected": list(job.selected),
-        "artifacts": {
-            "source_url": source_url,
+                    "variants": {
+                str(index): {
+                    key: _file_url(job.id, job.root, path)
+                    for key, path in sorted(profile_paths.items())
+                }
+                for index, profile_paths in sorted(job.variants.items())
+            },
+            "final_reports": {
+                str(index): report
+                for index, report in sorted(job.final_reports.items())
+            },
+            "artifacts": {
+                "source_url": source_url,
             "source_name": (
                 Path(job.config.source_path).name if job.config.source_path else ""
             ),
@@ -660,6 +819,17 @@ def create_app(
             except queue.Full:
                 pass
 
+    def _queue_progress(job_id: str, fraction: float, desc: str) -> None:
+        """Carry background-queue progress into the same live state the SSE uses."""
+        try:
+            value = max(0.0, min(1.0, float(fraction or 0.0)))
+        except (TypeError, ValueError):
+            value = 0.0
+        state = _set_state(job_id, fraction=value, message=str(desc or ""))
+        _broadcast(job_id, "progress", {"progress": state, "job_id": job_id})
+
+    store.on_progress = _queue_progress
+
     def _require_job(job_id: str):
         job = store.get(job_id)
         if job is None:
@@ -667,6 +837,35 @@ def create_app(
                 status_code=404, detail="Job '{}' not found.".format(job_id)
             )
         return job
+
+    media_roots = _allowed_roots(out_dir)
+
+    def _media_path(raw, *, label: str = "file") -> Path:
+        """Resolve a caller-supplied path, refusing anything outside the roots."""
+        text = str(raw or "").strip()
+        if not text:
+            raise HTTPException(
+                status_code=400, detail="A {} is required.".format(label)
+            )
+        candidate = Path(text).expanduser()
+        if not candidate.is_absolute():
+            candidate = BASE_DIR / candidate
+        try:
+            resolved = candidate.resolve()
+        except OSError as exc:
+            raise HTTPException(status_code=400, detail="Invalid path.") from exc
+        for root in media_roots:
+            try:
+                resolved.relative_to(root)
+            except ValueError:
+                continue
+            return resolved
+        raise HTTPException(
+            status_code=403,
+            detail=(
+                "'{}' is outside the allowed media folders. Set {} to add one."
+            ).format(text, _ALLOWED_ROOTS_ENV),
+        )
 
     def _start_worker(job, runner) -> dict:
         with state_lock:
@@ -758,6 +957,13 @@ def create_app(
             ],
             "grades": list(GRADE_NAMES),
             "pad_modes": list(PAD_MODES),
+            "punch_sources": ["cadence", "energy"],
+            "looks": [
+                {"key": key, **value} for key, value in LOOKS.items()
+            ],
+            "safe_zones": [
+                describe(platform) for platform in SAFE_ZONE_PLATFORMS
+            ],
             "ai_languages": ["off"] + AI_LANGUAGES,
             "platforms": list(PLATFORMS),
             "tiktok_privacy": list(TIKTOK_PRIVACY_LEVELS),
@@ -766,6 +972,374 @@ def create_app(
             "stage_labels": STAGE_LABELS,
             "requires": {k: list(v) for k, v in REQUIRES.items()},
         }
+
+    # ------------------------------------------------------------------ #
+    # Looks, hook A/B, montage and the job queue
+    # ------------------------------------------------------------------ #
+
+    def _data_url(path: Path) -> str:
+        mime = "image/png" if path.suffix.lower() == ".png" else "image/jpeg"
+        encoded = base64.b64encode(path.read_bytes()).decode("ascii")
+        return "data:{};base64,{}".format(mime, encoded)
+
+    def _preview_source(body: dict):
+        """``(path, cues, config, base_dir)`` for a preview request."""
+        job_id = str(body.get("job_id") or "").strip()
+        index = int(body.get("index") or 0)
+        job = store.get(job_id) if job_id else None
+        if job is not None:
+            path = job.reframed_by_index.get(index) or job._clean_video(index)
+            base_dir = job.root / "previews"
+            prune_previews(str(base_dir), max_age_seconds=7 * 24 * 3600)
+            return path, job._master_cues(index), job.config, base_dir
+        path = str(body.get("source_path") or "").strip()
+        if not path:
+            return "", None, None, _temp_run_dir("source-")
+        return (
+            str(_media_path(path, label="source video")),
+            None,
+            None,
+            _temp_run_dir("source-"),
+        )
+
+    @app.post("/api/pipeline/preview/look")
+    async def api_preview_look(request: Request) -> JSONResponse:
+        _check_same_origin(request)
+        try:
+            body = await request.json()
+        except Exception:  # noqa: BLE001
+            return JSONResponse({"error": "Expected a JSON body."}, status_code=400)
+        if not isinstance(body, dict):
+            return JSONResponse({"error": "Expected a JSON body."}, status_code=400)
+
+        try:
+            path, cues, config, base_dir = _preview_source(body)
+        except HTTPException:
+            raise
+        except Exception as exc:  # noqa: BLE001
+            return JSONResponse({"error": str(exc)}, status_code=400)
+        if not path or not os.path.isfile(path):
+            return JSONResponse(
+                {"error": "No rendered clip to preview yet."}, status_code=400
+            )
+
+        profile = str(body.get("profile") or "")
+        if not profile or profile == "off":
+            profile = config.export_profile if config and config.export_profile != "off" else "shorts"
+        try:
+            frames = await run_in_threadpool(
+                look_previews,
+                path,
+                str(base_dir),
+                at=float(body.get("at") or 1.5),
+                looks=body.get("looks"),
+                profile=profile,
+                cues=cues,
+                caption_font=getattr(config, "font", None),
+                caption_position=getattr(config, "caption_position", None),
+                caption_pop=getattr(config, "caption_pop", None),
+                safe_zones=bool(getattr(config, "safe_zones", False)),
+            )
+        except Exception as exc:  # noqa: BLE001 - surfaced to the Studio
+            logging.exception("Look preview failed")
+            return JSONResponse({"error": str(exc)}, status_code=500)
+        return JSONResponse(
+            {
+                "frames": [
+                    {
+                        "name": frame["name"],
+                        "look": frame["look"],
+                        "image": _data_url(Path(frame["path"])),
+                    }
+                    for frame in frames
+                ]
+            },
+            headers={"Cache-Control": "no-store"},
+        )
+
+    @app.post("/api/pipeline/hooks/variants")
+    async def api_hook_variants(request: Request) -> JSONResponse:
+        _check_same_origin(request)
+        try:
+            body = await request.json()
+        except Exception:  # noqa: BLE001
+            return JSONResponse({"error": "Expected a JSON body."}, status_code=400)
+        if not isinstance(body, dict):
+            return JSONResponse({"error": "Expected a JSON body."}, status_code=400)
+        text = str(body.get("text") or "").strip()
+        if not text:
+            return JSONResponse({"error": "A hook is required."}, status_code=400)
+
+        _refresh_env(env_path)
+        client = LLMClient() if AISettings.from_env().is_configured() else None
+        try:
+            variants = await run_in_threadpool(
+                hook_variants,
+                text,
+                count=int(body.get("count") or 3),
+                client=client,
+            )
+            out_dir = _temp_run_dir("hooks-")
+            sheet = await run_in_threadpool(
+                render_hook_variants,
+                variants,
+                str(out_dir),
+                width=int(body.get("width") or 1080),
+                style=str(body.get("style") or "card"),
+                kicker=str(body.get("kicker") or ""),
+            )
+        except Exception as exc:  # noqa: BLE001 - surfaced to the Studio
+            logging.exception("Hook variants failed")
+            return JSONResponse({"error": str(exc)}, status_code=500)
+
+        payload = {
+            "variants": [
+                {
+                    "text": item["text"],
+                    "image": _data_url(Path(item["path"])),
+                }
+                for item in sheet["variants"]
+            ],
+            "sheet": _data_url(Path(sheet["sheet"])) if sheet["sheet"] else "",
+            "model": "deepseek" if client else "structural",
+        }
+        return JSONResponse(payload, headers={"Cache-Control": "no-store"})
+
+    @app.post("/api/montage")
+    async def api_montage(request: Request) -> JSONResponse:
+        _check_same_origin(request)
+        try:
+            body = await request.json()
+        except Exception:  # noqa: BLE001
+            return JSONResponse({"error": "Expected a JSON body."}, status_code=400)
+        if not isinstance(body, dict):
+            return JSONResponse({"error": "Expected a JSON body."}, status_code=400)
+        try:
+            source = str(_media_path(body.get("source_path"), label="source video"))
+        except HTTPException:
+            raise
+        if not os.path.isfile(source):
+            return JSONResponse(
+                {"error": "A source video is required."}, status_code=400
+            )
+        target_dir = out_dir / "montage"
+        target_dir.mkdir(parents=True, exist_ok=True)
+        output = target_dir / "montage_{}.mp4".format(secrets.token_hex(4))
+        try:
+            result = await run_in_threadpool(
+                build_montage,
+                source,
+                body.get("shots"),
+                str(output),
+                fps=float(body.get("fps") or 30.0),
+                width=int(body.get("width") or 1080),
+                height=int(body.get("height") or 1920),
+                crossfade=float(body.get("crossfade") or 0.0),
+            )
+        except Exception as exc:  # noqa: BLE001 - surfaced to the caller
+            logging.exception("Montage render failed")
+            return JSONResponse({"error": str(exc)}, status_code=400)
+        return JSONResponse(result, headers={"Cache-Control": "no-store"})
+
+    @app.post("/api/pipeline/uploads")
+    async def api_pipeline_upload(request: Request) -> JSONResponse:
+        """Store one supporting file (brand kit, glossary, music, watermark).
+
+        The form used to ask for a typed path; a local upload keeps the file next
+        to the job that needs it and works from any browser.
+        """
+        _check_same_origin(request)
+        content_type = (request.headers.get("content-type") or "").lower()
+        if "multipart/form-data" not in content_type:
+            return JSONResponse(
+                {"error": "Expected a multipart upload."}, status_code=400
+            )
+        form = await request.form()
+        field = form.get("file")
+        if field is None or not getattr(field, "filename", ""):
+            return JSONResponse(
+                {"error": "Choose a file to upload."}, status_code=400
+            )
+        name = _safe_filename(field.filename, "upload.bin")
+        suffix = Path(name).suffix.lower()
+        if suffix not in _LIBRARY_EXTS:
+            return JSONResponse(
+                {
+                    "error": "'{}' files are not accepted here. Use: {}.".format(
+                        suffix or "extension-less", ", ".join(sorted(_LIBRARY_EXTS))
+                    )
+                },
+                status_code=400,
+            )
+        library = out_dir / ".library"
+        library.mkdir(parents=True, exist_ok=True)
+        dest = library / "{}_{}".format(secrets.token_hex(4), name)
+        total = 0
+        try:
+            with dest.open("wb") as handle:
+                while True:
+                    chunk = await field.read(_UPLOAD_CHUNK_BYTES)
+                    if not chunk:
+                        break
+                    total += len(chunk)
+                    if max_upload_bytes and total > max_upload_bytes:
+                        raise HTTPException(
+                            status_code=413,
+                            detail="Uploaded file exceeds maximum allowed size.",
+                        )
+                    handle.write(chunk)
+        except HTTPException:
+            try:
+                dest.unlink()
+            except OSError:
+                pass
+            raise
+        except Exception:
+            # A broken connection mid-upload must not leave a partial file that
+            # looks like a valid brand kit or music bed.
+            try:
+                dest.unlink()
+            except OSError:
+                pass
+            raise
+        return JSONResponse(
+            {"path": str(dest), "name": name, "size": total},
+            headers={"Cache-Control": "no-store"},
+        )
+
+    @app.post("/api/pipeline/jobs/{job_id}/poster")
+    async def api_pipeline_poster(job_id: str, request: Request) -> JSONResponse:
+        """Cover frames from the same master graph, one per aspect."""
+        _check_same_origin(request)
+        job = _require_job(job_id)
+        try:
+            body = await request.json()
+        except Exception:  # noqa: BLE001
+            body = {}
+        if not isinstance(body, dict):
+            body = {}
+        raw_index = body.get("index")
+        try:
+            index = int(raw_index) if raw_index is not None else None
+        except (TypeError, ValueError):
+            index = None
+        if index is None:
+            index = job.selected[0] if job.selected else 0
+        try:
+            base = job.reframed_by_index.get(index) or job._clean_video(index)
+        except Exception:  # noqa: BLE001 - an empty job has no clip 0
+            base = ""
+        if not base or not os.path.isfile(base):
+            return JSONResponse(
+                {"error": "Clip {} has no rendered video yet.".format(index)},
+                status_code=400,
+            )
+
+        config = job.config
+        primary = (
+            config.export_profile
+            if config.export_profile in EXPORT_PROFILES
+            else "shorts"
+        )
+        requested = body.get("profiles")
+        if not isinstance(requested, list) or not requested:
+            requested = [primary, "square"]
+        profiles = [str(item) for item in requested if str(item) in EXPORT_PROFILES]
+        if not profiles:
+            profiles = [primary]
+
+        try:
+            posters = await run_in_threadpool(
+                render_poster,
+                base,
+                str(job.root / "posters"),
+                at=float(body.get("at") or 0.8),
+                profiles=profiles,
+                grade=config.grade,
+                pad=config.pad,
+                cues=job._master_cues(index),
+                caption_font=config.font,
+                caption_position=config.caption_position,
+                caption_pop=config.caption_pop,
+                safe_zones=bool(config.safe_zones),
+            )
+        except Exception as exc:  # noqa: BLE001 - surfaced to the Studio
+            logging.exception("Poster render failed")
+            return JSONResponse({"error": str(exc)}, status_code=500)
+        return JSONResponse(
+            {
+                "index": index,
+                "posters": [
+                    {
+                        "profile": item["profile"],
+                        "image": _data_url(Path(item["path"])),
+                        "url": _file_url(job.id, job.root, item["path"]),
+                        "width": item["width"],
+                        "height": item["height"],
+                    }
+                    for item in posters
+                ],
+            },
+            headers={"Cache-Control": "no-store"},
+        )
+
+    @app.get("/api/pipeline/jobs/{job_id}/waveform")
+    def api_pipeline_waveform(job_id: str, index: int = 0, bins: int = 600) -> JSONResponse:
+        """Peaks and punch-in moments for the editor's waveform strip."""
+        job = _require_job(job_id)
+        try:
+            index = int(index)
+        except (TypeError, ValueError):
+            index = 0
+        try:
+            path = job.reframed_by_index.get(index) or job._clean_video(index)
+        except Exception:  # noqa: BLE001 - an empty job has no clip 0
+            path = ""
+        if not path or not os.path.isfile(path):
+            return JSONResponse(
+                {"error": "Clip {} has no rendered video yet.".format(index)},
+                status_code=400,
+            )
+        data = analyse_waveform(path, bins=bins)
+        data["punch_times"] = job._punch_times(
+            path, float(data.get("duration") or 0.0)
+        )
+        data["index"] = index
+        data["name"] = Path(path).name
+        return JSONResponse(data, headers={"Cache-Control": "no-store"})
+
+    @app.get("/api/pipeline/queue")
+    def api_queue_state() -> JSONResponse:
+        return JSONResponse(store.queue_state(), headers={"Cache-Control": "no-store"})
+
+    @app.post("/api/pipeline/queue")
+    async def api_queue_enqueue(request: Request) -> JSONResponse:
+        _check_same_origin(request)
+        try:
+            body = await request.json()
+        except Exception:  # noqa: BLE001
+            return JSONResponse({"error": "Expected a JSON body."}, status_code=400)
+        if not isinstance(body, dict):
+            return JSONResponse({"error": "Expected a JSON body."}, status_code=400)
+        try:
+            state = store.enqueue(
+                str(body.get("job_id") or ""), stages=body.get("stages") or None
+            )
+        except ValueError as exc:
+            return JSONResponse({"error": str(exc)}, status_code=400)
+        return JSONResponse(state, headers={"Cache-Control": "no-store"})
+
+    @app.post("/api/pipeline/jobs/{job_id}/cancel")
+    def api_pipeline_cancel(job_id: str, request: Request) -> JSONResponse:
+        _check_same_origin(request)
+        if not store.cancel(job_id):
+            return JSONResponse(
+                {"error": "Job '{}' not found.".format(job_id)}, status_code=404
+            )
+        return JSONResponse(
+            {"cancelled": True, "queue": store.queue_state()},
+            headers={"Cache-Control": "no-store"},
+        )
 
     # ------------------------------------------------------------------ #
     # DeepSeek AI metadata (browser studio compatible)

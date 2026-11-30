@@ -113,7 +113,23 @@ square, all encoded with H.264 High, AAC 48 kHz and audio normalized to
 −14 LUFS. `pad="blur"` fills a mismatched frame with a blurred copy instead of
 black bars, `grade` applies a look, `source_crop` removes burned-in app captions
 or padded bands, and `verify_output` checks resolution, frame rate, codecs,
-duration and loudness. See [docs/editing-options.md](docs/editing-options.md).
+duration, loudness and true peak. Masters are held under the profile's true-peak
+ceiling (`cap_true_peak`, −1.5 dBTP) after loudness matching, so the AAC encode
+cannot push inter-sample peaks over what the platforms accept. See [docs/editing-options.md](docs/editing-options.md).
+
+The delivery layer goes further than one clip: `auto_crop` finds the picture
+inside letterbox bands, `punch_source="energy"` places punch-ins on the loud
+beats, `safe_zones` keeps text out of each app's UI, `verify_master` gates every
+file against its spec, `extra_profiles=("reels", "tiktok")` renders variants, and
+`music=` adds a ducked bed in the same pass. Brand kits
+([example](docs/brand-kit.example.json)) lock fonts, hashtags, banned words and
+durations; a glossary plus the lyrics guard keep misheard words off screen; and
+`clipsai.montage`, `clipsai.previews` and the job queue cover shot-list cuts,
+look/hook previews, scheduled batches and resumable runs. `match_loudness`
+pulls every master in a batch onto the same LUFS, `clip_overrides` grades a
+single clip differently without re-running the batch, and the Studio adds file
+uploads, per-clip overrides, a waveform with the detected punch-ins, cover
+frames and per-stage timings.
 
 ### AI features (DeepSeek)
 

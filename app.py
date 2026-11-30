@@ -19,6 +19,7 @@ import argparse
 import os
 import shutil
 import sys
+import tempfile
 import traceback
 from pathlib import Path
 
@@ -29,7 +30,7 @@ OUTPUT_DIR = Path(os.environ.get("CLIPSAI_OUTPUT_DIR", str(BASE_DIR / "outputs")
 
 from clipsai.ai.hooks import HOOK_POSITIONS, HOOK_STYLES
 from clipsai.captions.captions import CAPTION_POSITIONS, CAPTION_PRESETS
-from clipsai.render import EXPORT_PROFILES, GRADE_NAMES
+from clipsai.render import EXPORT_PROFILES, GRADE_NAMES, PAD_MODES
 from clipsai.typography import available_fonts
 
 MODEL_SIZES = ["auto", "tiny", "base", "small", "medium", "large-v1", "large-v2"]
@@ -195,6 +196,21 @@ def _make_config(
     hook_font="montserrat-extrabold",
     hook_kicker="",
     hook_seconds=4.0,
+    pad_mode="blur",
+    auto_crop=False,
+    safe_zones=False,
+    verify_master=True,
+    extra_profiles=(),
+    loudness=0.0,
+    music_path="",
+    music_gain=-20.0,
+    brand_kit="",
+    brand_lock=False,
+    glossary="",
+    lyrics_guard=False,
+    drop_fillers=False,
+    schedule_spacing=0.0,
+    punch_source="cadence",
 ):
     from clipsai.workflow import PipelineConfig
 
@@ -233,7 +249,22 @@ def _make_config(
         export_profile=export_profile or "off",
         grade=grade or "none",
         punch_ins=bool(punch_ins),
+        punch_source=punch_source or "cadence",
         source_crop=source_crop or "",
+        pad=pad_mode or "blur",
+        auto_crop=bool(auto_crop),
+        safe_zones=bool(safe_zones),
+        verify_master=bool(verify_master),
+        extra_profiles=tuple(extra_profiles or ()),
+        loudness=float(loudness or 0.0),
+        brand_kit=brand_kit or "",
+        brand_lock=bool(brand_lock),
+        glossary=glossary or "",
+        lyrics_guard=bool(lyrics_guard),
+        drop_fillers=bool(drop_fillers),
+        music=music_path or "",
+        music_gain=float(music_gain or -20.0),
+        schedule_spacing_hours=float(schedule_spacing or 0.0),
         publish=bool(publish),
         platforms=tuple(platforms or ()),
         publish_caption=publish_caption or "",
@@ -327,7 +358,10 @@ def run_step(
     platforms, publish_caption, youtube_title, youtube_format, tiktok_privacy,
     ai_generated, when, caption_font, caption_size, caption_position, caption_pop,
     export_profile, grade, punch_ins, source_crop, hook_style, hook_position,
-    hook_font, hook_kicker, hook_seconds, progress=gr.Progress(),
+    hook_font, hook_kicker, hook_seconds, pad_mode, auto_crop, safe_zones,
+    verify_master, extra_profiles, loudness, music_path, music_gain, brand_kit,
+    brand_lock, glossary, lyrics_guard, drop_fillers, schedule_spacing,
+    punch_source, progress=gr.Progress(),
 ):
     try:
         from clipsai.workflow import STAGE_LABELS
@@ -341,6 +375,9 @@ def run_step(
             caption_font, caption_size, caption_position, caption_pop,
             export_profile, grade, punch_ins, source_crop, hook_style,
             hook_position, hook_font, hook_kicker, hook_seconds,
+            pad_mode, auto_crop, safe_zones, verify_master, extra_profiles,
+            loudness, music_path, music_gain, brand_kit, brand_lock, glossary,
+            lyrics_guard, drop_fillers, schedule_spacing, punch_source,
         )
         job = _job_for(job_id, config)
 
@@ -369,7 +406,10 @@ def run_all(
     platforms, publish_caption, youtube_title, youtube_format, tiktok_privacy,
     ai_generated, when, caption_font, caption_size, caption_position, caption_pop,
     export_profile, grade, punch_ins, source_crop, hook_style, hook_position,
-    hook_font, hook_kicker, hook_seconds, progress=gr.Progress(),
+    hook_font, hook_kicker, hook_seconds, pad_mode, auto_crop, safe_zones,
+    verify_master, extra_profiles, loudness, music_path, music_gain, brand_kit,
+    brand_lock, glossary, lyrics_guard, drop_fillers, schedule_spacing,
+    punch_source, progress=gr.Progress(),
 ):
     try:
         config = _make_config(
@@ -381,6 +421,9 @@ def run_all(
             caption_font, caption_size, caption_position, caption_pop,
             export_profile, grade, punch_ins, source_crop, hook_style,
             hook_position, hook_font, hook_kicker, hook_seconds,
+            pad_mode, auto_crop, safe_zones, verify_master, extra_profiles,
+            loudness, music_path, music_gain, brand_kit, brand_lock, glossary,
+            lyrics_guard, drop_fillers, schedule_spacing, punch_source,
         )
         job = _job_for(job_id, config)
         results = job.run_all(progress=progress)
@@ -529,6 +572,71 @@ def indiepost_accounts() -> str:
 # --------------------------------------------------------------------------- #
 # UI
 # --------------------------------------------------------------------------- #
+def preview_looks(source, at, job_id="", index=0):
+    """Render the five named looks from one frame, with a job's own captions.
+
+    Point it at a job id and clip index to preview exactly what that clip will
+    deliver: its transcript cues, font, caption position and safe-zone margins.
+    """
+    from clipsai.previews import look_previews
+
+    path = str(source or "").strip()
+    kwargs = {}
+    job = None
+    if str(job_id or "").strip():
+        job = _jobs().get(str(job_id).strip())
+        if job is None:
+            raise gr.Error("No job '{}'.".format(job_id))
+    try:
+        clip_index = int(index or 0)
+    except (TypeError, ValueError):
+        clip_index = 0
+
+    if job is not None:
+        path = (
+            job.reframed_by_index.get(clip_index)
+            or job._clean_video(clip_index)
+            or path
+        )
+        config = job.config
+        kwargs = {
+            "profile": config.export_profile
+            if config.export_profile != "off"
+            else "shorts",
+            "cues": job._master_cues(clip_index),
+            "caption_font": config.font,
+            "caption_position": config.caption_position,
+            "caption_pop": config.caption_pop,
+            "safe_zones": bool(config.safe_zones),
+        }
+
+    if not path or not os.path.isfile(path):
+        raise gr.Error("Choose a video to preview.")
+    try:
+        out = Path(tempfile.mkdtemp(prefix="clipsai-looks-"))
+        frames = look_previews(path, str(out), at=float(at or 1.5), **kwargs)
+        return [(frame["path"], frame["name"]) for frame in frames]
+    except Exception as exc:  # noqa: BLE001
+        raise _error("Look preview", exc)
+
+
+def preview_hooks(text, kicker, style):
+    """Render the hook A/B variants as a gallery."""
+    from clipsai.previews import hook_variants, render_hook_variants
+
+    text = str(text or "").strip()
+    if not text:
+        raise gr.Error("Type a hook to vary.")
+    try:
+        out = Path(tempfile.mkdtemp(prefix="clipsai-hooks-"))
+        sheet = render_hook_variants(
+            hook_variants(text), str(out), style=style or "card", kicker=str(kicker or "")
+        )
+        return [(item["path"], item["text"]) for item in sheet["variants"]]
+    except Exception as exc:  # noqa: BLE001
+        raise _error("Hook A/B", exc)
+
+
 def build_ui() -> gr.Blocks:
     with gr.Blocks(title="ClipsAI Studio", theme=gr.themes.Soft()) as demo:
         gr.Markdown(
@@ -639,6 +747,66 @@ def build_ui() -> gr.Blocks:
                                 label="Source crop (top,bottom,left,right fractions)",
                                 placeholder="e.g. 0,0.28,0,0 removes a burned-in caption strip",
                             )
+
+                        with gr.Accordion("4b. Delivery, brand & audio", open=False):
+                            with gr.Row():
+                                p_pad = gr.Dropdown(
+                                    list(PAD_MODES), value="blur", label="Fill mode"
+                                )
+                                p_punch_source = gr.Dropdown(
+                                    ["cadence", "energy"],
+                                    value="cadence",
+                                    label="Punch-in timing",
+                                )
+                            with gr.Row():
+                                p_auto_crop = gr.Checkbox(
+                                    value=False, label="Auto-detect the picture band"
+                                )
+                                p_safe_zones = gr.Checkbox(
+                                    value=False, label="Keep text out of platform UI"
+                                )
+                                p_verify_master = gr.Checkbox(
+                                    value=True, label="Verify each master"
+                                )
+                            p_extra_profiles = gr.CheckboxGroup(
+                                [(label, key) for label, key in EXPORT_CHOICES[1:]],
+                                value=[],
+                                label="Extra platform variants",
+                            )
+                            with gr.Row():
+                                p_loudness = gr.Number(
+                                    value=0, label="Loudness LUFS (0 = profile)", precision=1
+                                )
+                                p_schedule_spacing = gr.Number(
+                                    value=0,
+                                    label="Schedule spacing hours (0 = publish now)",
+                                    precision=1,
+                                )
+                            with gr.Row():
+                                p_music = gr.Textbox(
+                                    value="", label="Music bed path (optional)"
+                                )
+                                p_music_gain = gr.Slider(
+                                    -40, -6, value=-20, step=1, label="Music level dB"
+                                )
+                            with gr.Row():
+                                p_brand_kit = gr.Textbox(
+                                    value="", label="Brand kit JSON path"
+                                )
+                                p_glossary = gr.Textbox(
+                                    value="", label="Glossary file (wrong => right)"
+                                )
+                            with gr.Row():
+                                p_brand_lock = gr.Checkbox(
+                                    value=False, label="Enforce brand compliance"
+                                )
+                                p_lyrics_guard = gr.Checkbox(
+                                    value=False,
+                                    label="Flag captions that are not in the transcript",
+                                )
+                                p_drop_fillers = gr.Checkbox(
+                                    value=False, label="Drop um / uh from captions"
+                                )
 
                         with gr.Accordion("5. Packaging & publishing", open=False):
                             p_packaging = gr.Checkbox(
@@ -755,7 +923,11 @@ def build_ui() -> gr.Blocks:
                     p_ai_generated, p_when, p_caption_font, p_caption_size,
                     p_caption_position, p_caption_pop, p_export_profile, p_grade,
                     p_punch_ins, p_source_crop, p_hook_style, p_hook_position,
-                    p_hook_font, p_hook_kicker, p_hook_seconds,
+                    p_hook_font, p_hook_kicker, p_hook_seconds, p_pad, p_auto_crop,
+                    p_safe_zones, p_verify_master, p_extra_profiles, p_loudness,
+                    p_music, p_music_gain, p_brand_kit, p_brand_lock, p_glossary,
+                    p_lyrics_guard, p_drop_fillers, p_schedule_spacing,
+                    p_punch_source,
                 ]
                 pipeline_outputs = [
                     job_state, status_md, clips_table, trimmed_files, vertical_files,
@@ -776,6 +948,40 @@ def build_ui() -> gr.Blocks:
                     reset_job,
                     inputs=[job_state],
                     outputs=pipeline_outputs,
+                )
+
+            with gr.Tab("Preview & hooks"):
+                gr.Markdown(
+                    "Render five looks from one frame, or compare hook wordings, "
+                    "before committing to a full master."
+                )
+                with gr.Row():
+                    pv_source = gr.Video(
+                        label="Source or rendered clip", sources=["upload"]
+                    )
+                    with gr.Column():
+                        pv_at = gr.Number(value=1.5, label="Frame at (s)", precision=1)
+                        pv_job = gr.Textbox(
+                            label="Job id (optional)",
+                            placeholder="preview that clip's captions and margins",
+                        )
+                        pv_index = gr.Number(value=0, label="Clip index", precision=0)
+                        pv_btn = gr.Button("Preview five looks", variant="primary")
+                pv_gallery = gr.Gallery(label="Looks", columns=5, height=420)
+                gr.Markdown("---")
+                with gr.Row():
+                    hook_text = gr.Textbox(label="Hook text", lines=2)
+                    hook_kicker = gr.Textbox(label="Kicker (optional)")
+                    hook_style = gr.Dropdown(
+                        HOOK_STYLE_KEYS, value="card", label="Hook style"
+                    )
+                hook_btn = gr.Button("Render hook A/B")
+                hook_gallery = gr.Gallery(label="Hook variants", columns=3, height=420)
+                pv_btn.click(
+                    preview_looks, [pv_source, pv_at, pv_job, pv_index], pv_gallery
+                )
+                hook_btn.click(
+                    preview_hooks, [hook_text, hook_kicker, hook_style], hook_gallery
                 )
 
             with gr.Tab("Services"):

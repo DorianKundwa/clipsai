@@ -159,9 +159,206 @@ in the right order instead.
 
 * **Output & captions**: caption font, position, size (0 = preset), pop toggle.
 * **Master & look**: export profile, colour grade, punch-in cadence, source crop.
+* **Delivery, brand & audio**: fill mode, auto band detection, safe zones, the
+  QA gate, extra platform variants, loudness, music bed, brand kit, glossary,
+  caption guards and schedule spacing.
 * **Packaging & publishing**: hook style, position, font, on-screen seconds and
   an optional kicker.
+* **Preview & hooks**: five looks from one frame, and hook A/B variants.
 
-The `Master export` stage runs after packaging and writes `clip_<n>_final.mp4`;
-publishing prefers that file. The web pipeline exposes the same fields through
-`GET /api/pipeline/options` and `PUT /api/pipeline/jobs/<id>/config`.
+The `Master export` stage composes every layer in one encode — grade, AI
+effects, punch-ins, hook card, handle watermark and captions — from the cleanest
+render (the reframed clip, not the already-burned one). It writes
+`clip_<n>_final.mp4`, optional variants such as `clip_<n>_final_reels.mp4`, and
+publishing prefers the primary file. The web pipeline exposes the same fields
+through `GET /api/pipeline/options` and the job config endpoints.
+
+## Automatic band and crop detection
+
+`clipsai.analysis.detect_crop_window` runs ffmpeg's `cropdetect` over the first
+seconds of a clip and returns a `CropWindow` for the picture inside black
+letterbox or pillarbox bands. Enable **Auto-detect the picture band** instead of
+measuring the crop by hand. It keeps the largest picture rectangle it sees, so a
+full-frame scene (or a dark shot that reads as a band) never makes it cut real
+picture, and a detection that would leave less than 35% of the frame is ignored.
+
+```python
+from clipsai.analysis import detect_crop_window
+window = detect_crop_window("reel.mp4")   # CropWindow(top=0.09, bottom=0.09, ...)
+```
+
+## Audio-aware punch-ins and selection
+
+`clipsai.analysis.energy_peaks` decodes a mono RMS envelope and returns the
+loudest moments, so punch-ins land on the beat of a sentence rather than on a
+2.5s metronome. Set **Punch-in timing** to `energy`. With **Audio selection**
+(`audio_selection=True`) the clip finder keeps the loudest candidates instead of
+the first N, which is usually where the laughter, applause or punchline is.
+
+## Delivery gate
+
+The `Master export` stage runs `verify_output` on every file it writes:
+resolution, frame rate, codecs, sample rate, duration, integrated loudness and
+true peak against the export profile. A file that fails is reported with the
+expected and measured value and the stage fails, so a bad master is never
+published. Turn it off with `verify_master=False`.
+
+## Platform-safe layout and variants
+
+`clipsai.safezones` holds the fraction of each edge covered by TikTok's rail,
+Reels' caption card, Shorts' UI and so on. With **Keep text out of platform UI**
+the caption margin and hook anchor are clamped inside that band, per profile.
+
+Extra profiles (`extra_profiles=("reels", "tiktok")`) render additional
+variants from the same composition, each verified against its own spec.
+
+## Brand kits
+
+A brand kit is one JSON file that supplies the look and the publish rules:
+
+```json
+{
+  "name": "8lanco",
+  "handle": "@8lanco",
+  "font": "archivo-black",
+  "caption_preset": "shorts",
+  "caption_position": "bottom",
+  "hook_style": "card",
+  "grade": "warm",
+  "watermark": "handle.png",
+  "hashtags": ["#8lanco", "#newmusic"],
+  "banned_words": ["free", "guaranteed"],
+  "required_phrases": ["out now"],
+  "max_seconds": 60,
+  "loudness": -14,
+  "captions_required": true,
+  "brand_lock": true
+}
+```
+
+`BrandKit.apply` fills pipeline settings the kit names, `append_hashtags`
+completes the caption, and `compliance_report` returns pass/fail checks. With
+`brand_lock` a failing clip is held back from publishing with the reason shown.
+
+## Transcript review: glossary, fillers, lyrics guard
+
+`clipsai.captions.review` rewrites the transcript before captions are burned:
+
+* **Glossary** — a JSON object or `wrong => right` lines, including multi-word
+  phrases (`mac miller => Mac Miller`).
+* **Fillers** — drops `um`, `uh`, `erm`, `hmm` and friends.
+* **Lyrics guard** — flags any cue whose words are mostly absent from the
+  transcript window. This is the misheard-lyric failure mode caught before it
+  reaches the file. Every caption render writes `<prefix>.review.json`.
+
+## Montage shot lists
+
+`clipsai.montage` cuts several moments of one source into a single clip with
+crossfades, from a shot list:
+
+```text
+0.0,3.2,hook
+12.4,18.0,photo panel
+31.0,38.5,payoff
+```
+
+```python
+from clipsai.montage import build_montage
+build_montage("talk.mp4", "shots.txt", "montage.mp4", crossfade=0.3)
+```
+
+`POST /api/montage` exposes the same render to the web UI.
+
+## Instant looks and hook A/B
+
+`clipsai.previews.look_previews` renders one frame per named look (campaign,
+punch, cinema, mono, clean) through the real master graph, and
+`render_hook_variants` writes each hook wording plus a review sheet.
+
+* `POST /api/pipeline/preview/look` → base64 frames
+* `POST /api/pipeline/hooks/variants` → variants and a sheet
+* Studio tab **Preview & hooks** → galleries
+
+## Music beds with ducking
+
+`clipsai.audio_bed.music_chain` loops a track under the clip, ducks it with a
+sidechain compressor while the speaker talks, and normalises the mix. Pass
+`music=` to `finish_clip` (or fill **Music bed path** in the Studio) and the bed
+is mixed in the same single pass as the picture.
+
+## Campaign scheduling
+
+Set `schedule_spacing_hours` or `schedule_posts_per_day` and the publish stage
+uploads each master once, then hands the posts to IndiePost's `schedule_batch`
+with `{start, timezone, spacingHours | postsPerDay}`. No per-clip post call.
+
+## Resumable jobs, queue and cancel
+
+Every job writes its state to `manifest.json`, and `JobStore.get()` rehydrates a
+job left by an earlier server run, so finishing or publishing survives a
+restart. `JobStore.enqueue(job_id, stages)` queues stages on a small worker pool
+(`JobStore(max_workers=1)` by default, so two masters never fight for the same
+encoder), `queue_state()` reports stage, fraction and message, and
+`cancel(job_id)` stops at the next safe point. Queued runs publish progress into
+the same live events a foreground run uses, so the Studio progress bar moves for
+them too.
+
+* `POST /api/pipeline/queue` — enqueue a job
+* `GET /api/pipeline/queue` — queue snapshot
+* `POST /api/pipeline/jobs/<id>/cancel` — cancel
+
+## Same loudness across a batch
+
+`render.match_loudness_file` measures a finished master and, when it is off the
+target, re-encodes only the audio with a correcting gain (the video stream is
+copied) until it is within 0.3 LU. Enable **Match every clip to the same LUFS**
+(`match_loudness`) and a batch lands on the same number instead of "close to"
+it. Verification runs afterwards, so the report shows the matched value.
+
+## True-peak ceiling
+
+`loudnorm` caps peaks on the way in, but the AAC encode and the loudness-matching
+gain can put inter-sample peaks back over the ceiling. Every finished master
+therefore passes `render.cap_true_peak`, which measures the file and, only when
+it is over the profile's dBTP limit (−1.5 dBTP by default), re-encodes the audio
+with a small gain cut plus `alimiter` as a second net. The video stream is
+copied, so the pass costs no picture quality. The report records the final true
+peak and how much gain was taken; the delivery gate then checks it.
+
+## Per-clip overrides
+
+`clip_overrides` keys a small look set by clip index, so one campaign can grade
+its lead clip differently without re-running everything:
+
+```json
+{"clip_overrides": {"0": {"grade": "warm", "hook_text": "Lead line", "hook_seconds": 3}}}
+```
+
+Allowed keys: font, grade, caption preset/position/pop, hook style/position/
+seconds/text, pad, punch source, safe zones, loudness and music gain. Values are
+validated against the same catalogues as the batch settings (an unknown key or
+bad preset is a config error, not a render-time surprise), and the Studio shows
+them as a per-clip table.
+
+## Uploads, covers, waveform and timings
+
+* `POST /api/pipeline/uploads` stores a brand kit, glossary or music bed in
+  `outputs/.library/` and returns its path; the Studio's **Upload** buttons use
+  it instead of asking for a typed path.
+* `POST /api/pipeline/jobs/<id>/poster` renders cover frames from the same
+  master graph (the primary profile plus 1:1 by default).
+* `GET /api/pipeline/jobs/<id>/waveform` returns normalised peaks and the
+  punch-in times, which the Studio draws as a waveform strip.
+* `manifest.json` records `timings` per stage, shown in the job header.
+
+## Media path allowlist
+
+The path-taking preview and montage endpoints only read inside the project
+folder and the user's home folder. Set `CLIPSAI_ALLOWED_ROOTS` (one path per
+`os.pathsep`) to replace that list, for example to work from an external drive:
+
+```bash
+CLIPSAI_ALLOWED_ROOTS=/Volumes/Media python app.py
+```
+
+Paths outside the roots are refused with 403 instead of being rendered.

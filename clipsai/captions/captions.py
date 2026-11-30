@@ -243,6 +243,7 @@ def caption_preset(
     font_size: "int | None" = None,
     position: "str | None" = None,
     pop: "bool | None" = None,
+    margin_v: "int | None" = None,
 ) -> CaptionPreset:
     """Resolve a preset and apply per-render overrides.
 
@@ -268,6 +269,9 @@ def caption_preset(
             changes["margin_v"] = _POSITION_MARGIN[key]
     if pop is not None:
         changes["pop_scale"] = 1.12 if pop else 1.0
+    if margin_v is not None:
+        # safe-zone override wins over both the preset and the position default
+        changes["margin_v"] = max(0, int(margin_v))
     return replace(config, **changes) if changes else config
 
 
@@ -434,10 +438,16 @@ def to_ass(
     font_size: "int | None" = None,
     position: "str | None" = None,
     pop: "bool | None" = None,
+    margin_v: "int | None" = None,
 ) -> str:
     """Render cues as an ASS subtitle document sized for the target video."""
     config = caption_preset(
-        preset, font=font, font_size=font_size, position=position, pop=pop
+        preset,
+        font=font,
+        font_size=font_size,
+        position=position,
+        pop=pop,
+        margin_v=margin_v,
     )
 
     # preset values are authored for a 1080x1920 canvas
@@ -556,6 +566,7 @@ def write_ass(
     font_size: "int | None" = None,
     position: "str | None" = None,
     pop: "bool | None" = None,
+    margin_v: "int | None" = None,
 ) -> str:
     """Write cues to ``file_path`` as ASS and return the path."""
     with open(file_path, "w", encoding="utf-8-sig") as handle:
@@ -569,6 +580,7 @@ def write_ass(
                 font_size=font_size,
                 position=position,
                 pop=pop,
+                margin_v=margin_v,
             )
         )
     return file_path
@@ -631,6 +643,7 @@ def burn_captions(
     font_size: "int | None" = None,
     position: "str | None" = None,
     pop: "bool | None" = None,
+    margin_v: "int | None" = None,
     fontsdir: "str | None" = None,
     audio_codec: str = "copy",
 ) -> str:
@@ -659,6 +672,7 @@ def burn_captions(
         font_size=font_size,
         position=position,
         pop=pop,
+        margin_v=margin_v,
     )
 
     command = [
