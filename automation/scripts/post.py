@@ -37,13 +37,22 @@ def post_indiepost(acct, path, entry) -> str:
     post = res.get("post") or {}
     post = post.get("data", post) if isinstance(post.get("data"), dict) else post
     post_id = post.get("id") or post.get("_id") or post.get("postGroupId")
-    # IG/TT publish asynchronously; wait up to 10 minutes for the public link.
+    # IG/TT publish asynchronously; wait up to 10 minutes for the platform post id.
+    # IndiePost returns externalPostId, not a URL, and TikTok ids can come back rounded,
+    # so the Content Rewards submit dialog (which lists recent posts) is the reliable link source.
     for _ in range(40):
-        urls = [u for u in extract_external_ids(client.get_post(post_id) if post_id else res) if u.startswith("http")]
-        if urls:
-            return urls[0]
+        got = client.get_post(post_id) if post_id else res
+        posts = [p for g in [got] for p in (g.get("posts") or [])] if isinstance(got, dict) else []
+        failed = [p.get("lastError") for p in posts if p.get("status") == "failed"]
+        if failed:
+            sys.exit(f"IndiePost post {post_id} failed: {failed}")
+        ids = [p.get("externalPostId") for p in posts if p.get("externalPostId")]
+        if ids:
+            if acct["platform"] == "tiktok":
+                return f"https://www.tiktok.com/@{acct['name']}/video/{ids[0]}"
+            return next((u for u in extract_external_ids(got) if u.startswith("http")), f"instagram:{ids[0]}")
         time.sleep(15)
-    sys.exit(f"posted (IndiePost id {post_id}) but no public URL after 10 min; find it in the app and log it by hand")
+    return f"indiepost:{post_id}"
 
 
 def main(slug: str, file_name: str) -> None:
@@ -56,6 +65,7 @@ def main(slug: str, file_name: str) -> None:
     path = out / file_name
     cover = out / entry["cover"] if entry.get("cover") else None
     url = post_youtube(acct, path, entry, cover) if acct["via"] == "repostflow" else post_indiepost(acct, path, entry)
+    # Logged even when only an IndiePost id is known, so the hash check still blocks a re-post.
     ledger_append({"posted_at_utc": now_utc(), "campaign": slug, "file": file_name,
                    "sha256": sha256(path), "account": entry["account"], "url": url})
     print(url)

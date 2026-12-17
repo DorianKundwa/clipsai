@@ -1,0 +1,34 @@
+{
+  "name": "Clouted - Marathon Clipping Campaign 2 (Symbiosis)",
+  "cr_campaign_id": "0c68d1ab-3112-4454-8dbf-1e8d58893451",
+  "cr_url": "https://contentrewards.com/c/campaigns/0c68d1ab-3112-4454-8dbf-1e8d58893451",
+  "brief_url": "https://docs.google.com/document/d/1Pm7MTuWx94hzVCCURMhAWKDTMh1mWrUS1JTE0IsIInU",
+  "pay_per_1k": 1.5,
+  "min_views": 667,
+  "platforms": [
+    "youtube",
+    "instagram",
+    "tiktok"
+  ],
+  "length_s": [
+    10,
+    60
+  ],
+  "audio": "original",
+  "required_tags": [
+    "#BungiePartner"
+  ],
+  "needs_ad": false,
+  "banned_words": [
+    "coming soon",
+    "about to launch",
+    "launching december",
+    "free next week",
+    "get ready for the update",
+    "free to play",
+    "free right now",
+    "for free"
+  ],
+  "out_dir": "automation/campaigns/marathon/out",
+  "layout": "blurfit"
+}
