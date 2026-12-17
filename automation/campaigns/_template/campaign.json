@@ -1,0 +1,15 @@
+{
+  "name": "Artist or brand - campaign name",
+  "cr_campaign_id": "",
+  "cr_url": "https://contentrewards.com/...",
+  "brief_url": "",
+  "pay_per_1k": 0,
+  "min_views": 1000,
+  "platforms": ["youtube", "instagram", "tiktok"],
+  "length_s": [15, 60],
+  "audio": "original",
+  "required_tags": [],
+  "needs_ad": false,
+  "banned_words": [],
+  "out_dir": "automation/campaigns/<slug>/out"
+}
