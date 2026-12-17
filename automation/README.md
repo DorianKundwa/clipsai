@@ -125,3 +125,6 @@ To keep token use down, the loop runs once a day, not continuously.
 
 Ready for the next run (2026-12-18): `spyro_02_firstlook.mp4` (YouTube, LOL) and `spyro_03_back.mp4`
 (TikTok, xrwclipper), from `campaigns/spyro/plan.json`.
+
+Instagram note: campaigns that pay Instagram by follower country (Spyro and others) pay $0 for accounts under
+100 followers. Do not post Instagram for those campaigns until xcl_ipper has 100+ followers.
