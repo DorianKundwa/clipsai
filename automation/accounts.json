@@ -6,6 +6,7 @@
   "yt_instrumental": {"platform": "youtube", "via": "repostflow", "channel_id": "UCLHzn5UAYI3Pc5p0fIgYtHg", "name": "ur instrumental", "cr_linked": true, "fits": ["music"]},
   "yt_miamiboy": {"platform": "youtube", "via": "repostflow", "channel_id": "UCCfc2QoQMQzCCr2EKiYo7HA", "name": "MIAMI Boy", "cr_linked": true, "fits": ["general"]},
   "yt_404funny": {"platform": "youtube", "via": "repostflow", "channel_id": "UCPJwpsrwfqyuNMKrSR_xeNQ", "name": "404 Funny Not Found", "cr_linked": true, "fits": ["streamer", "comedy"]},
-  "ig_xrwclipper": {"platform": "instagram", "via": "indiepost", "name": "xrwclipper", "cr_linked": "check", "fits": ["general", "streamer", "music"]},
-  "tt_xrwclipper": {"platform": "tiktok", "via": "indiepost", "name": "xrwclipper", "cr_linked": true, "fits": ["general", "streamer", "music"]}
+  "ig_xrwclipper": {"platform": "instagram", "via": "indiepost", "name": "xrwclipper", "cr_linked": false, "fits": ["general", "streamer", "music"]},
+  "tt_xrwclipper": {"platform": "tiktok", "via": "indiepost", "name": "xrwclipper", "cr_linked": true, "fits": ["general", "streamer", "music"]},
+  "ig_xcl_ipper": {"platform": "instagram", "via": "indiepost", "name": "xcl_ipper", "cr_linked": true, "fits": ["general", "streamer", "music"], "_todo": "connect in IndiePost before use"}
 }
