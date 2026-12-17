@@ -107,3 +107,21 @@ Tell Dorian when a new channel is needed. That happens when:
 - a campaign requires a platform or audience none of our accounts has (for example, a US-heavy TikTok).
 
 Each new account must be linked in Content Rewards Settings > Accounts before its first post.
+
+## Daily run and cap
+
+To keep token use down, the loop runs once a day, not continuously.
+
+- **When:** one run in slot A (21:00-23:00 UTC+2).
+- **Cap per run:** at most 2 campaigns and 6 posts. At most 1 post per account per run.
+- **Order:** post and submit the clips rendered in the previous run first. Then, if there is room under
+  the cap, render the next run's batch.
+- **New campaigns:** check the shortlist at most once a week, or when a campaign's budget runs out.
+- **Skip** any campaign that needs Dorian to post by hand, such as ones that require the official sound
+  attached in the TikTok or Instagram app.
+- **Instagram links:** IndiePost returns only Instagram's internal media id. Get the Reel link from the
+  Content Rewards submit dialog, or ask Dorian for it. Do the Instagram post first in a run, so there
+  is time to get the link before the 30-minute window closes.
+
+Ready for the next run (2026-12-18): `spyro_02_firstlook.mp4` (YouTube, LOL) and `spyro_03_back.mp4`
+(TikTok, xrwclipper), from `campaigns/spyro/plan.json`.

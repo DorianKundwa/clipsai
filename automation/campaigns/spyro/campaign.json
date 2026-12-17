@@ -1,0 +1,16 @@
+{
+  "name": "Clipping Culture - Spyro A Realm Beyond Reveal",
+  "cr_campaign_id": "c984f91a-b831-4be3-a2f6-fb50def82e1c",
+  "cr_url": "https://contentrewards.com/c/campaigns/c984f91a-b831-4be3-a2f6-fb50def82e1c",
+  "brief_url": "https://docs.google.com/document/d/1mFLiEkXr_NZhf1FZTUirhSRumD24FRoNk9QpAKEeN7o",
+  "pay_per_1k": 2.0,
+  "min_views": 1000,
+  "platforms": ["youtube", "instagram", "tiktok"],
+  "length_s": [10, 60],
+  "audio": "original",
+  "layout": "blurfit",
+  "required_tags": ["#Ad"],
+  "needs_ad": true,
+  "banned_words": ["gameplay leak", "release date confirmed"],
+  "out_dir": "automation/campaigns/spyro/out"
+}
