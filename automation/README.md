@@ -88,3 +88,22 @@ Most campaigns want a mostly US or Tier-1 audience. To get one:
 - Use 3-5 hashtags: the artist or brand, the song or product, and the genre. Skip broad tags like #fyp.
 - Check the country split in YouTube Studio and TikTok analytics every week. If an account's US
   share stays low, stop using it for campaigns that require US viewers.
+
+## Channel niches
+
+Each channel keeps one niche so its audience stays consistent. Pick campaigns by what is open,
+not only music.
+
+| Niche | Accounts | Campaign types |
+|-------|----------|----------------|
+| Music | Mellow Muse, Morning Lyrics, Lyrics, ur instrumental (YouTube) | artist, song and live-session campaigns |
+| Streamer and comedy | 404 Funny Not Found (YouTube) | streamer, podcast and creator clip campaigns |
+| General | MIAMI Boy (YouTube) | brand, product, sports and anything else |
+| Mixed | xrwclipper (Instagram, TikTok) | any campaign, since these are our only IG and TT accounts |
+
+Tell Dorian when a new channel is needed. That happens when:
+- an open campaign has no account in its niche, or
+- every account in a niche already has 2 posts that day, or
+- a campaign requires a platform or audience none of our accounts has (for example, a US-heavy TikTok).
+
+Each new account must be linked in Content Rewards Settings > Accounts before its first post.
