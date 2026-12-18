@@ -1,0 +1,31 @@
+{
+  "name": "Clip Farm - Modo Rips",
+  "cr_campaign_id": "20d56579-a0c2-46dd-96d3-3f68df810602",
+  "cr_url": "https://contentrewards.com/c/campaigns/20d56579-a0c2-46dd-96d3-3f68df810602",
+  "brief_url": "https://docs.google.com/document/d/1uHOujAi6Nc5vrwXtKed_YMPeFQmySu64kZ1hm7Evp7k",
+  "pay_per_1k": 1.5,
+  "min_views": 1500,
+  "platforms": [
+    "youtube",
+    "instagram",
+    "tiktok"
+  ],
+  "length_s": [
+    10,
+    60
+  ],
+  "audio": "original",
+  "layout": "blurfit",
+  "required_tags": [
+    "Modo Rips",
+    "#ad"
+  ],
+  "needs_ad": true,
+  "banned_words": [
+    "pokemon",
+    "pokémon",
+    "free money",
+    "guaranteed"
+  ],
+  "out_dir": "automation/campaigns/modorips/out"
+}

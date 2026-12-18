@@ -131,6 +131,7 @@ The loop runs once a day, not continuously. Each run tries to use every account 
 - **YouTube quota:** if an upload fails with `quotaExceeded`, stop YouTube for the day and keep those clips for the next run.
 - **New campaigns:** check Content Rewards when a niche has no open campaign left or a budget runs out, and
   otherwise once a week.
+- **Draft approval:** skip campaigns that approve drafts before posting (Jason Wojo) unless a draft is already approved.
 - **Skip** any campaign that needs Dorian to post by hand, such as ones that require the official sound
   attached in the TikTok or Instagram app.
 - **Post links:** `post.py` returns the exact YouTube and TikTok links. For TikTok it reads the public profile with
@@ -140,12 +141,21 @@ The loop runs once a day, not continuously. Each run tries to use every account 
   Content Rewards submit dialog. No sign-in to the posting account is needed. Do the Instagram post first in a run, so there
   is time to get the link before the 30-minute window closes.
 
-Next run: `spyro_02_firstlook.mp4` (YouTube, GameCutz Daily) and `spyro_03_back.mp4` (TikTok, gamecutz.daily),
-from `campaigns/spyro/plan.json`. Four posts went out on the morning of 2026-12-18, so start with these two, then
-cover the other accounts.
+Next run: no finished clip is waiting, so render first. Sources on disk: `campaigns/codmz/src` (both trailers and
+From The Ward Ep. 7; TikTok only for now). `trailer.mp4` 35-51 s and most of `worldbuilder.mp4` and
+`fromtheward7.mp4` are unused. Modo Rips has used all five rips in its video, so make new edits only if they are
+clearly different. Retry the Google Drive footage for SEGA Stranger Than Heaven (pays US views on YouTube, TikTok and
+Instagram; needs the logo on screen and the brief's exact caption), Cloud Girl ($3.50/1K, TikTok and Instagram) and
+Beast Games: all three hit Google's download limit on 2026-12-18, which can take 24 hours to clear. A file can
+answer a small range request and still refuse the full download, so check the size after downloading.
 
 Instagram note: campaigns that pay Instagram by follower country (Spyro and others) pay $0 for accounts under
 100 followers. Do not post Instagram for those campaigns until the account has 100+ followers. On 2026-12-18
 gamecutz.daily had 2 and podbites.daily4 had 9.
 
-Run of 2026-12-18 (21:08 CAT): Content Rewards was signed out in the browser pane, so nothing was posted. Dorian must sign in; the next run posts the ready clips (spyro_02/03 first) and then covers the other accounts.
+Run of 2026-12-18 (21:08 CAT): the scheduled run reported Content Rewards as signed out and posted nothing. Later that
+evening the browser pane was signed in as doriantkd; why the run saw it as signed out is not proven. The batch was run
+by hand that evening; see `ledger.csv`.
+
+Instagram through IndiePost took about 7 minutes per Reel that evening, so post Reels one after another and submit each
+as soon as it shows on the public profile.

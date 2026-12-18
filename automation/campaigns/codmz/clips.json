@@ -1,0 +1,63 @@
+[
+  {
+    "src": "src/trailer.mp4",
+    "start": 59.2,
+    "end": 85.3,
+    "hook": "Finally, an extraction shooter\nwith Call of Duty gunplay",
+    "out": "codmz_01_fight.mp4"
+  },
+  {
+    "src": "src/fromtheward7.mp4",
+    "start": 234.4,
+    "end": 257.0,
+    "hook": "The devs on DMZ: all the\nextraction stakes, way bigger",
+    "out": "codmz_02_devs.mp4",
+    "captions": [
+      [
+        234.5,
+        236.8,
+        "The scope and scale, I would say,"
+      ],
+      [
+        236.8,
+        239.3,
+        "is on the high end of\nwhat we've done before"
+      ],
+      [
+        239.4,
+        241.6,
+        "The amount of AI,\nthe amount of players"
+      ],
+      [
+        241.6,
+        244.3,
+        "Hajin being the biggest map\nwith the most depth"
+      ],
+      [
+        244.3,
+        246.2,
+        "we've ever made,\nthe dynamic weather system"
+      ],
+      [
+        246.2,
+        248.7,
+        "the FOB that you're\ncoming back to"
+      ],
+      [
+        248.7,
+        250.6,
+        "with your squad\nthat you're upgrading"
+      ],
+      [
+        250.6,
+        253.6,
+        "And so, yeah,\nit's pretty massive"
+      ],
+      [
+        253.9,
+        256.9,
+        "DMZ is another\nbig swing for us"
+      ]
+    ]
+  }
+]

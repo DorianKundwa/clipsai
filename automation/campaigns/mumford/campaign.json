@@ -1,0 +1,27 @@
+{
+  "name": "The Clip Ship - Mumford & Sons x Chris Stapleton live",
+  "cr_campaign_id": "ab601e43-9404-4375-8e1e-2b49db1aef26",
+  "cr_url": "https://contentrewards.com/c/campaigns/ab601e43-9404-4375-8e1e-2b49db1aef26",
+  "brief_url": "https://docs.google.com/document/d/16YcZ5EqoV8yhbcScnm72K9R_gZAdO-sDfcPkwgP9dhw",
+  "pay_per_1k": 2.0,
+  "min_views": 1500,
+  "platforms": [
+    "youtube",
+    "instagram",
+    "tiktok"
+  ],
+  "length_s": [
+    8,
+    60
+  ],
+  "audio": "original",
+  "required_tags": [
+    "#mumfordandsons",
+    "#chrisstapleton",
+    "#cmas",
+    "#performance"
+  ],
+  "needs_ad": false,
+  "banned_words": [],
+  "out_dir": "outputs/mumford_stapleton_campaign"
+}

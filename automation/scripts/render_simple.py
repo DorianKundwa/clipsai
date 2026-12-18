@@ -1,9 +1,11 @@
 """Cut vertical clips from a landscape source: center crop (or "layout": "blurfit") to 1080x1920, hook text, loudness-normalized audio, cover.
 
-Usage (from the repo root): python automation/scripts/render_simple.py <campaign slug>
+Usage (from the repo root): python automation/scripts/render_simple.py <campaign slug> [clip.mp4 ...]
+Name clips to render only those; a posted clip should not be rendered again.
 Reads automation/campaigns/<slug>/clips.json:
     [{"src": "src/x.mp4", "start": 37.5, "end": 59.0, "hook": "Top text", "out": "clip_01.mp4"}]
 A clip can override "layout" and add "captions": [[start, end, "text"], ...] in source seconds.
+A blurfit clip can add "crop": "w:h:x:y" to trim the source frame first.
 `src` is relative to the campaign folder. Writes to the campaign's out_dir, plus <stem>_cover.jpg.
 Audio: kept and normalized to -14 LUFS when campaign.json says "original", dropped (-an) for "silent".
 
@@ -27,17 +29,20 @@ def text_file(text: str) -> str:
     return Path(fh.name).as_posix().replace(":", r"\:")
 
 
-def render(slug: str) -> None:
+def render(slug: str, only: list[str]) -> None:
     cfg, _, out = campaign(slug)
     folder = AUTO / "campaigns" / slug
     out.mkdir(parents=True, exist_ok=True)
     for clip in json.loads((folder / "clips.json").read_text(encoding="utf-8")):
+        if only and clip["out"] not in only:
+            continue
         dst = out / clip["out"]
         blurfit = clip.get("layout", cfg.get("layout")) == "blurfit"
         text = f"drawtext=fontfile={FONT}:textfile='{text_file(clip['hook'])}':fontsize=84:fontcolor=white:borderw=6:bordercolor=black:x=(w-text_w)/2:"
         if blurfit:
             # whole 16:9 frame over a blurred fill, so title cards and lower thirds stay readable
-            vf = ("split[a][b];[a]scale=1080:1920:force_original_aspect_ratio=increase,crop=1080:1920,boxblur=24:2,"
+            crop = f"crop={clip['crop']}," if clip.get("crop") else ""
+            vf = (crop + "split[a][b];[a]scale=1080:1920:force_original_aspect_ratio=increase,crop=1080:1920,boxblur=24:2,"
                   "eq=brightness=-0.12[bg];[b]scale=1080:-2[fg];[bg][fg]overlay=(W-w)/2:(H-h)/2,setsar=1," + text + "y=h*0.20")
         else:
             vf = "crop=ih*9/16:ih,scale=1080:1920,setsar=1," + text + "y=h*0.16:enable='lt(t,3.5)'"
@@ -58,4 +63,4 @@ def render(slug: str) -> None:
 
 
 if __name__ == "__main__":
-    render(sys.argv[1])
+    render(sys.argv[1], sys.argv[2:])

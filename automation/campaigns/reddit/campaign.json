@@ -1,0 +1,28 @@
+{
+  "name": "Clipping Culture - Reddit Reviews Launch",
+  "cr_campaign_id": "2b32d783-7b45-40ac-b7aa-127f000e09fa",
+  "cr_url": "https://contentrewards.com/c/campaigns/2b32d783-7b45-40ac-b7aa-127f000e09fa",
+  "brief_url": "https://docs.google.com/document/d/1hZxv-QATtn2JNo9_c-9-r26Ykm2qnJxC9hJZmY_PohI",
+  "pay_per_1k": 2.25,
+  "min_views": 1000,
+  "platforms": [
+    "youtube",
+    "instagram",
+    "tiktok"
+  ],
+  "length_s": [
+    10,
+    60
+  ],
+  "audio": "original",
+  "required_tags": [
+    "Reddit Reviews"
+  ],
+  "needs_ad": false,
+  "banned_words": [
+    "AI reviews",
+    "always check reddit",
+    "don't waste your money"
+  ],
+  "out_dir": "outputs/reddit_reviews_campaign"
+}

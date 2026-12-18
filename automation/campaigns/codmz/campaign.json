@@ -1,0 +1,28 @@
+{
+  "name": "Clipping Culture - Call of Duty MW4 DMZ",
+  "cr_campaign_id": "a3402d4f-c615-4805-b5b4-b00fa3572d99",
+  "cr_url": "https://contentrewards.com/c/campaigns/a3402d4f-c615-4805-b5b4-b00fa3572d99",
+  "brief_url": "https://docs.google.com/document/d/1LhtSYZsSGGC6MP5sC8DTcWL98KEcewjrgpjgf49teXg",
+  "pay_per_1k": 2.0,
+  "min_views": 1000,
+  "platforms": [
+    "tiktok",
+    "instagram"
+  ],
+  "length_s": [
+    10,
+    60
+  ],
+  "audio": "original",
+  "layout": "blurfit",
+  "required_tags": [
+    "@callofduty",
+    "#Ad"
+  ],
+  "needs_ad": true,
+  "banned_words": [
+    "gameplay leak",
+    "release date confirmed"
+  ],
+  "out_dir": "automation/campaigns/codmz/out"
+}
