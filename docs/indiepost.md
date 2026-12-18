@@ -23,7 +23,7 @@ Every call sends `Authorization: Bearer ip_…` to
 | `GET /media` | `{items: [{mediaId, filename, mime, size, inUse}]}` — reuse a `mediaId` instead of uploading again. |
 | `POST /media/import` | `{driveFileIds: [...]}` → `{items, remaining}` for files already in Google Drive. |
 | `DELETE /media/:id` | Remove one stored file (`inUse: true` files are referenced by a post). |
-| `POST /posts` | `mediaIds`, `platforms`, `caption`, `when` (`"now"` or an ISO timestamp) and the per-platform blocks below. |
+| `POST /posts` | `mediaIds`, `platforms`, `caption`, `when` (`"now"` or an ISO timestamp), an optional `workspaceId` (default workspace if omitted) and the per-platform blocks below. |
 | `GET /posts?from=&to=` | Post groups in a window (`from`/`to` ISO 8601), each with per-platform `status` and `externalPostId`. |
 | `GET /posts/:id` | One post group's current status. |
 | `DELETE /posts/:id` | Delete a group from every platform. |

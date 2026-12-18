@@ -13,6 +13,7 @@ from check import problems
 from common import AUTO, ROOT, accounts, campaign, ledger_append, ledger_update, now_utc, sha256
 
 REPOSTFLOW = ROOT.parent / "RepostFlow"
+YTDLP = AUTO / ".ytdlp" / "Scripts" / "yt-dlp.exe"  # own venv: the system yt-dlp is too old for TikTok profiles
 
 
 def post_youtube(acct, path, entry, cover) -> str:
@@ -24,6 +25,30 @@ def post_youtube(acct, path, entry, cover) -> str:
     return res.stdout.strip().splitlines()[-1]
 
 
+def workspace_for(listing: dict, platform: str, username: str) -> str:
+    """Id of the IndiePost workspace holding this account, so a post never lands on another account."""
+    for ws in listing.get("workspaces", []):
+        for a in ws.get("accounts", []):
+            if a["platform"] == platform and a["username"] == username and a["connected"]:
+                return ws["id"]
+    sys.exit(f"{platform} {username} is not connected in IndiePost")
+
+
+def tiktok_url(username: str, rounded_id: str, recent: "list[str]") -> str:
+    """Public link: IndiePost rounds the last digits, so take the recent video whose id starts the same."""
+    video = next((i for i in recent if i[:15] == rounded_id[:15]), rounded_id)
+    return f"https://www.tiktok.com/@{username}/video/{video}"
+
+
+def recent_tiktoks(username: str) -> "list[str]":
+    """Newest video ids on the public profile, no sign-in needed; empty when yt-dlp is missing or TikTok refuses."""
+    if not YTDLP.exists():
+        return []
+    res = subprocess.run([str(YTDLP), "--flat-playlist", "-I", "1:5", "--print", "id", f"https://www.tiktok.com/@{username}"],
+                         capture_output=True, text=True)
+    return res.stdout.split()
+
+
 def post_indiepost(acct, path, entry) -> str:
     sys.path.insert(0, str(ROOT))
     from clipsai.config import load_env
@@ -32,8 +57,10 @@ def post_indiepost(acct, path, entry) -> str:
 
     load_env()
     client = IndiePostClient()
+    workspace = workspace_for(client.list_accounts(), acct["platform"], acct["name"])
     opts = PlatformOptions(instagram_format="reel" if acct["platform"] == "instagram" else None)
-    res = client.publish_media(str(path), [acct["platform"]], caption=entry.get("caption", ""), options=opts)
+    res = client.publish_media(str(path), [acct["platform"]], caption=entry.get("caption", ""),
+                               options=opts, workspace_id=workspace)
     post = res.get("post") or {}
     post = post.get("data", post) if isinstance(post.get("data"), dict) else post
     post_id = post.get("id") or post.get("_id") or post.get("postGroupId")
@@ -49,7 +76,7 @@ def post_indiepost(acct, path, entry) -> str:
         ids = [p.get("externalPostId") for p in posts if p.get("externalPostId")]
         if ids:
             if acct["platform"] == "tiktok":
-                return f"https://www.tiktok.com/@{acct['name']}/video/{ids[0]}"
+                return tiktok_url(acct["name"], str(ids[0]), recent_tiktoks(acct["name"]))
             return next((u for u in extract_external_ids(got) if u.startswith("http")), f"instagram:{ids[0]}")
         time.sleep(15)
     return f"indiepost:{post_id}"

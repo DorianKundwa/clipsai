@@ -326,8 +326,9 @@ class IndiePostClient:
         when: str = "now",
         job_id: str = "",
         clip_index: int = 0,
+        workspace_id: "str | None" = None,
     ) -> dict:
-        """Upload one media file and create its post group."""
+        """Upload one media file and create its post group (default workspace unless given)."""
         options = options or PlatformOptions()
         names = validate_platforms(platforms, options)
         if not os.path.isfile(file_path):
@@ -351,6 +352,7 @@ class IndiePostClient:
             when=when,
             options=options,
             idempotency_key=key,
+            workspace_id=workspace_id,
         )
         response = self.create_post(payload, key)
         return {

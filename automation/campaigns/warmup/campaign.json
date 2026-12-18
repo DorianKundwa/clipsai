@@ -1,0 +1,26 @@
+{
+  "name": "Warm-up (no campaign, nothing to submit)",
+  "cr_campaign_id": "",
+  "cr_url": "",
+  "brief_url": "",
+  "pay_per_1k": 0,
+  "min_views": 0,
+  "platforms": [
+    "youtube",
+    "instagram",
+    "tiktok"
+  ],
+  "length_s": [
+    10,
+    60
+  ],
+  "audio": "original",
+  "required_tags": [
+    "CC BY"
+  ],
+  "needs_ad": false,
+  "banned_words": [
+    "#ad"
+  ],
+  "out_dir": "automation/campaigns/warmup/out"
+}

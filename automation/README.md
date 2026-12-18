@@ -96,10 +96,13 @@ not only music.
 
 | Niche | Accounts | Campaign types |
 |-------|----------|----------------|
+| Gaming | GameCutz Daily (YouTube), gamecutz.daily (TikTok, Instagram) | game launch, trailer and gameplay campaigns |
+| Podcast and entertainment | podbites.daily4 (TikTok, Instagram) | podcast, interview, film and TV campaigns |
+| Streamer | streamhighlights.hq4 (TikTok) | streamer and live-moment campaigns |
 | Music | Mellow Muse, Morning Lyrics, Lyrics, ur instrumental (YouTube) | artist, song and live-session campaigns |
 | Streamer and comedy | 404 Funny Not Found (YouTube) | streamer, podcast and creator clip campaigns |
 | General | MIAMI Boy (YouTube) | brand, product, sports and anything else |
-| Mixed | xrwclipper (Instagram, TikTok) | any campaign, since these are our only IG and TT accounts |
+| Mixed | xrwclipper (TikTok), xcl_ipper (Instagram) | campaigns that fit none of the niche pages |
 
 Tell Dorian when a new channel is needed. That happens when:
 - an open campaign has no account in its niche, or
@@ -107,6 +110,13 @@ Tell Dorian when a new channel is needed. That happens when:
 - a campaign requires a platform or audience none of our accounts has (for example, a US-heavy TikTok).
 
 Each new account must be linked in Content Rewards Settings > Accounts before its first post.
+
+### Warm-up for new pages
+
+A new page gets 3 to 5 posts that belong to no campaign before its first campaign post. `warmups_needed` in
+`accounts.json` sets the number, and `check.py` refuses campaign posts until the ledger has that many `warmup`
+rows for the account. Clips and source rules are in `campaigns/warmup/brief.md`. Warm-ups count toward the
+daily cap.
 
 ## Daily run and cap
 
@@ -119,12 +129,18 @@ To keep token use down, the loop runs once a day, not continuously.
 - **New campaigns:** check the shortlist at most once a week, or when a campaign's budget runs out.
 - **Skip** any campaign that needs Dorian to post by hand, such as ones that require the official sound
   attached in the TikTok or Instagram app.
-- **Instagram links:** IndiePost returns only Instagram's internal media id. Get the Reel link from the
-  Content Rewards submit dialog, or ask Dorian for it. Do the Instagram post first in a run, so there
+- **Post links:** `post.py` returns the exact YouTube and TikTok links. For TikTok it reads the public profile with
+  `automation/.ytdlp` (a Python 3.10+ venv with a current yt-dlp, git-ignored; to rebuild it:
+  `py -3.12 -m venv automation/.ytdlp`, then `automation/.ytdlp/Scripts/python -m pip install yt-dlp`). IndiePost
+  returns only Instagram's internal media id, so take the Reel link from the public profile page or the
+  Content Rewards submit dialog. No sign-in to the posting account is needed. Do the Instagram post first in a run, so there
   is time to get the link before the 30-minute window closes.
 
-Ready for the next run (2026-12-18): `spyro_02_firstlook.mp4` (YouTube, LOL) and `spyro_03_back.mp4`
-(TikTok, xrwclipper), from `campaigns/spyro/plan.json`.
+Next run: first `spyro_02_firstlook.mp4` (YouTube, 404 Funny Not Found) and `spyro_03_back.mp4` (TikTok,
+xrwclipper), from `campaigns/spyro/plan.json`. Then warm-ups. Done on 2026-12-18: one each for yt_gamecutz,
+tt_gamecutz, tt_podbites and tt_streamhighlights. Still owed: two more each for those, three each for
+ig_gamecutz and ig_podbites.
 
 Instagram note: campaigns that pay Instagram by follower country (Spyro and others) pay $0 for accounts under
-100 followers. Do not post Instagram for those campaigns until xcl_ipper has 100+ followers.
+100 followers. Do not post Instagram for those campaigns until the account has 100+ followers. On 2026-12-18
+gamecutz.daily had 2 and podbites.daily4 had 9.

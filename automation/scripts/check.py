@@ -3,7 +3,7 @@
 Usage: python automation/scripts/check.py <campaign slug> <clip file name>
 Checks the plan entry for that file against campaign.json: length range, audio rule
 (original = audio stream present, silent = none), required tags and #ad in title or
-caption, banned words, the account allowed for the platform, and the ledger, which
+caption, banned words, the account allowed for the platform, warm-up posts still owed by a new account, and the ledger, which
 refuses any file whose hash was already posted anywhere.
 """
 import json
@@ -59,7 +59,12 @@ def problems(slug: str, file_name: str) -> "list[str]":
         errs.append("YouTube title over 100 characters")
 
     digest = sha256(path)
-    for row in ledger_rows():
+    rows = ledger_rows()
+    if acct and slug != "warmup":
+        done = sum(r["campaign"] == "warmup" and r["account"] == entry["account"] for r in rows)
+        if done < acct.get("warmups_needed", 0):
+            errs.append(f"{entry['account']} has {done} of {acct['warmups_needed']} warm-up posts")
+    for row in rows:
         if row["sha256"] == digest:
             errs.append(f"this exact file was already posted to {row['account']} ({row['url'] or row['posted_at_utc']})")
     return errs
