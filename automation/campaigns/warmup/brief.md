@@ -1,8 +1,8 @@
 # Warm-up clips
 
-Posts for new pages before their first campaign post. They belong to no campaign: no #ad, nothing to submit.
+Posted on 2026-12-18 to start the new pages. Dorian stopped warm-ups the same day: every post is now a
+paid campaign clip. These belong to no campaign: no #ad, nothing to submit.
 
-- `check.py` blocks campaign posts until an account has its `warmups_needed` posts in the ledger.
 - Use only sources whose owner put a Creative Commons Attribution license on their own channel. Check it with
   `yt-dlp --print license <url>`. Credit the source, the license and the changes in every caption.
 

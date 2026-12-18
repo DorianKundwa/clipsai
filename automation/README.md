@@ -111,21 +111,17 @@ Tell Dorian when a new channel is needed. That happens when:
 
 Each new account must be linked in Content Rewards Settings > Accounts before its first post.
 
-### Warm-up for new pages
-
-A new page gets 3 to 5 posts that belong to no campaign before its first campaign post. `warmups_needed` in
-`accounts.json` sets the number, and `check.py` refuses campaign posts until the ledger has that many `warmup`
-rows for the account. Clips and source rules are in `campaigns/warmup/brief.md`. Warm-ups count toward the
-daily cap.
+New pages need no warm-up posts: every post is a campaign clip that gets submitted (Dorian, 2026-12-18).
 
 ## Daily run and cap
 
 To keep token use down, the loop runs once a day, not continuously.
 
-- **When:** one run in slot A (21:00-23:00 UTC+2).
-- **Cap per run:** at most 2 campaigns and 6 posts. At most 1 post per account per run.
+- **When:** one run in slot A, started at 21:00 UTC+2 by the scheduled task `daily-clipping-run` in the Claude
+  app. The PC and the app must be on.
+- **Cap:** at most 2 campaigns and 6 posts a day, counting every ledger row of that local day. At most 1 post per account per run.
 - **Order:** post and submit the clips rendered in the previous run first. Then, if there is room under
-  the cap, render the next run's batch.
+  the cap, render the next run's batch, matched to pages by the niche table.
 - **New campaigns:** check the shortlist at most once a week, or when a campaign's budget runs out.
 - **Skip** any campaign that needs Dorian to post by hand, such as ones that require the official sound
   attached in the TikTok or Instagram app.
@@ -136,10 +132,8 @@ To keep token use down, the loop runs once a day, not continuously.
   Content Rewards submit dialog. No sign-in to the posting account is needed. Do the Instagram post first in a run, so there
   is time to get the link before the 30-minute window closes.
 
-Next run: first `spyro_02_firstlook.mp4` (YouTube, 404 Funny Not Found) and `spyro_03_back.mp4` (TikTok,
-xrwclipper), from `campaigns/spyro/plan.json`. Then warm-ups. Done on 2026-12-18: one each for yt_gamecutz,
-tt_gamecutz, tt_podbites and tt_streamhighlights. Still owed: two more each for those, three each for
-ig_gamecutz and ig_podbites.
+Next run: `spyro_02_firstlook.mp4` (YouTube, GameCutz Daily) and `spyro_03_back.mp4` (TikTok, gamecutz.daily),
+from `campaigns/spyro/plan.json`. Four posts went out on the morning of 2026-12-18, so these two fill that day.
 
 Instagram note: campaigns that pay Instagram by follower country (Spyro and others) pay $0 for accounts under
 100 followers. Do not post Instagram for those campaigns until the account has 100+ followers. On 2026-12-18

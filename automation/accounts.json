@@ -1,5 +1,5 @@
 {
-  "_note": "Posting targets. via=repostflow uploads with RepostFlow's YouTube OAuth tokens; via=indiepost finds the IndiePost workspace that holds this username. warmups_needed = non-campaign posts (campaign 'warmup' in the ledger) required before the first campaign post. cr_linked = linked in Content Rewards Settings > Accounts, so its links can be submitted.",
+  "_note": "Posting targets. via=repostflow uploads with RepostFlow's YouTube OAuth tokens; via=indiepost finds the IndiePost workspace that holds this username. cr_linked = linked in Content Rewards Settings > Accounts, so its links can be submitted.",
   "yt_mellowmuse": {"platform": "youtube", "via": "repostflow", "channel_id": "UCyXWm0gQhfbxRHlfPpTZMFw", "name": "Mellow Muse", "cr_linked": true, "fits": ["music"]},
   "yt_morninglyrics": {"platform": "youtube", "via": "repostflow", "channel_id": "UC1Iwp2AVMf1HuHqeE956RtA", "name": "Morning Lyrics", "cr_linked": true, "fits": ["music"]},
   "yt_lyrics": {"platform": "youtube", "via": "repostflow", "channel_id": "UC1Zv8y8Pq9DHpbaWn4H6zSg", "name": "Lyrics", "cr_linked": true, "fits": ["music"]},
@@ -9,10 +9,10 @@
   "ig_xrwclipper": {"platform": "instagram", "via": "none", "name": "xrwclipper", "cr_linked": false, "fits": ["general", "streamer", "music"], "_note": "replaced by xcl_ipper in IndiePost Default profile on 2026-12-17"},
   "tt_xrwclipper": {"platform": "tiktok", "via": "indiepost", "name": "xrwclipper", "cr_linked": true, "fits": ["general", "streamer", "music"]},
   "ig_xcl_ipper": {"platform": "instagram", "via": "indiepost", "name": "xcl_ipper", "cr_linked": true, "fits": ["general", "streamer", "music"]},
-  "yt_gamecutz": {"platform": "youtube", "via": "repostflow", "channel_id": "UCCDefKj8prJXFk9CJZ1ZLdw", "name": "GameCutz Daily", "cr_linked": true, "fits": ["gaming"], "warmups_needed": 3},
-  "tt_gamecutz": {"platform": "tiktok", "via": "indiepost", "name": "gamecutz.daily", "cr_linked": true, "fits": ["gaming"], "warmups_needed": 3},
-  "ig_gamecutz": {"platform": "instagram", "via": "indiepost", "name": "gamecutz.daily", "cr_linked": true, "fits": ["gaming"], "warmups_needed": 3},
-  "tt_podbites": {"platform": "tiktok", "via": "indiepost", "name": "podbites.daily4", "cr_linked": true, "fits": ["podcast", "entertainment"], "warmups_needed": 3},
-  "ig_podbites": {"platform": "instagram", "via": "indiepost", "name": "podbites.daily4", "cr_linked": true, "fits": ["podcast", "entertainment"], "warmups_needed": 3},
-  "tt_streamhighlights": {"platform": "tiktok", "via": "indiepost", "name": "streamhighlights.hq4", "cr_linked": true, "fits": ["streamer"], "warmups_needed": 3}
+  "yt_gamecutz": {"platform": "youtube", "via": "repostflow", "channel_id": "UCCDefKj8prJXFk9CJZ1ZLdw", "name": "GameCutz Daily", "cr_linked": true, "fits": ["gaming"]},
+  "tt_gamecutz": {"platform": "tiktok", "via": "indiepost", "name": "gamecutz.daily", "cr_linked": true, "fits": ["gaming"]},
+  "ig_gamecutz": {"platform": "instagram", "via": "indiepost", "name": "gamecutz.daily", "cr_linked": true, "fits": ["gaming"]},
+  "tt_podbites": {"platform": "tiktok", "via": "indiepost", "name": "podbites.daily4", "cr_linked": true, "fits": ["podcast", "entertainment"]},
+  "ig_podbites": {"platform": "instagram", "via": "indiepost", "name": "podbites.daily4", "cr_linked": true, "fits": ["podcast", "entertainment"]},
+  "tt_streamhighlights": {"platform": "tiktok", "via": "indiepost", "name": "streamhighlights.hq4", "cr_linked": true, "fits": ["streamer"]}
 }
