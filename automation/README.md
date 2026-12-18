@@ -97,12 +97,12 @@ not only music.
 | Niche | Accounts | Campaign types |
 |-------|----------|----------------|
 | Gaming | GameCutz Daily (YouTube), gamecutz.daily (TikTok, Instagram) | game launch, trailer and gameplay campaigns |
-| Podcast and entertainment | podbites.daily4 (TikTok, Instagram) | podcast, interview, film and TV campaigns |
+| Podcast and entertainment | podbites.daily4 (TikTok, Instagram), TJRClips, Human EXE (YouTube) | podcast, interview, film and TV campaigns |
 | Streamer | streamhighlights.hq4 (TikTok) | streamer and live-moment campaigns |
 | Music | Mellow Muse, Morning Lyrics, Lyrics, ur instrumental (YouTube) | artist, song and live-session campaigns |
 | Streamer and comedy | 404 Funny Not Found (YouTube) | streamer, podcast and creator clip campaigns |
 | General | MIAMI Boy (YouTube) | brand, product, sports and anything else |
-| Mixed | xrwclipper (TikTok), xcl_ipper (Instagram) | campaigns that fit none of the niche pages |
+| Mixed | xrwclipper (TikTok, YouTube), xcl_ipper (Instagram) | campaigns that fit none of the niche pages |
 
 Tell Dorian when a new channel is needed. That happens when:
 - an open campaign has no account in its niche, or
@@ -115,14 +115,22 @@ New pages need no warm-up posts: every post is a campaign clip that gets submitt
 
 ## Daily run and cap
 
-To keep token use down, the loop runs once a day, not continuously.
+The loop runs once a day, not continuously. Each run tries to use every account (Dorian, 2026-12-18).
 
 - **When:** one run in slot A, started at 21:00 UTC+2 by the scheduled task `daily-clipping-run` in the Claude
   app. The PC and the app must be on.
-- **Cap:** at most 2 campaigns and 6 posts a day, counting every ledger row of that local day. At most 1 post per account per run.
-- **Order:** post and submit the clips rendered in the previous run first. Then, if there is room under
-  the cap, render the next run's batch, matched to pages by the niche table.
-- **New campaigns:** check the shortlist at most once a week, or when a campaign's budget runs out.
+- **Target and cap:** 1 campaign post per run on every account in `accounts.json` whose `cr_linked` is true and
+  `via` is not `none` (17 accounts on 2026-12-18). Never more than 1 post per account per run. Use as many campaigns
+  as that takes, usually 4 to 6.
+- **Skip an account for the day** when no open campaign fits its niche or pays it. Do not fill it with an
+  off-niche or non-campaign clip. Report which accounts were skipped and why.
+- **Order:** post and submit the clips that are ready first. Then render and post clips for accounts that have none,
+  until 00:30. Then render the next run's batch, matched to pages by the niche table.
+- **Per campaign:** respect the brief's limit on posts per video and per creator, and use a different moment for
+  each account, not one moment re-exported.
+- **YouTube quota:** if an upload fails with `quotaExceeded`, stop YouTube for the day and keep those clips for the next run.
+- **New campaigns:** check Content Rewards when a niche has no open campaign left or a budget runs out, and
+  otherwise once a week.
 - **Skip** any campaign that needs Dorian to post by hand, such as ones that require the official sound
   attached in the TikTok or Instagram app.
 - **Post links:** `post.py` returns the exact YouTube and TikTok links. For TikTok it reads the public profile with
@@ -133,7 +141,8 @@ To keep token use down, the loop runs once a day, not continuously.
   is time to get the link before the 30-minute window closes.
 
 Next run: `spyro_02_firstlook.mp4` (YouTube, GameCutz Daily) and `spyro_03_back.mp4` (TikTok, gamecutz.daily),
-from `campaigns/spyro/plan.json`. Four posts went out on the morning of 2026-12-18, so these two fill that day.
+from `campaigns/spyro/plan.json`. Four posts went out on the morning of 2026-12-18, so start with these two, then
+cover the other accounts.
 
 Instagram note: campaigns that pay Instagram by follower country (Spyro and others) pay $0 for accounts under
 100 followers. Do not post Instagram for those campaigns until the account has 100+ followers. On 2026-12-18

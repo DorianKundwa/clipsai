@@ -58,7 +58,8 @@ def post_indiepost(acct, path, entry) -> str:
     load_env()
     client = IndiePostClient()
     workspace = workspace_for(client.list_accounts(), acct["platform"], acct["name"])
-    opts = PlatformOptions(instagram_format="reel" if acct["platform"] == "instagram" else None)
+    opts = PlatformOptions(instagram_format="reel" if acct["platform"] == "instagram" else None,
+                           youtube_title=entry.get("title", ""))
     res = client.publish_media(str(path), [acct["platform"]], caption=entry.get("caption", ""),
                                options=opts, workspace_id=workspace)
     post = res.get("post") or {}
@@ -77,6 +78,8 @@ def post_indiepost(acct, path, entry) -> str:
         if ids:
             if acct["platform"] == "tiktok":
                 return tiktok_url(acct["name"], str(ids[0]), recent_tiktoks(acct["name"]))
+            if acct["platform"] == "youtube":
+                return f"https://youtube.com/shorts/{ids[0]}"
             return next((u for u in extract_external_ids(got) if u.startswith("http")), f"instagram:{ids[0]}")
         time.sleep(15)
     return f"indiepost:{post_id}"
