@@ -147,3 +147,5 @@ cover the other accounts.
 Instagram note: campaigns that pay Instagram by follower country (Spyro and others) pay $0 for accounts under
 100 followers. Do not post Instagram for those campaigns until the account has 100+ followers. On 2026-12-18
 gamecutz.daily had 2 and podbites.daily4 had 9.
+
+Run of 2026-12-18 (21:08 CAT): Content Rewards was signed out in the browser pane, so nothing was posted. Dorian must sign in; the next run posts the ready clips (spyro_02/03 first) and then covers the other accounts.
