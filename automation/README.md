@@ -53,6 +53,9 @@ automation/
   views. Work it out per platform: minimum payout divided by the rate per view ($2.25 at $1.50/1K is 1,500 views, so
   no). Put the highest result across the platforms we use in `min_views`; `check.py` refuses anything over 1,000.
   If no such campaign fits an account, skip that account.
+- **When a campaign has a problem, look for a replacement** that fits the rule above, instead of only skipping it.
+  **When a campaign's clips get few views, switch to another one** (Dorian, 2026-12-19). Compare views per campaign in
+  `ledger.csv` before cutting new clips.
 - Never post the same file to more than one account. The ledger hash check enforces this.
 - Follow each brief's audio, tag and #ad rules exactly. `check.py` enforces the ones in
   `campaign.json`.
@@ -145,13 +148,20 @@ The loop runs once a day, not continuously. Each run tries to use every account 
   Content Rewards submit dialog. No sign-in to the posting account is needed. Do the Instagram post first in a run, so there
   is time to get the link before the 30-minute window closes.
 
-Next run: no finished clip is waiting, so render first. Sources on disk: `campaigns/codmz/src` (both trailers and
-From The Ward Ep. 7; TikTok only for now). `trailer.mp4` 35-51 s and most of `worldbuilder.mp4` and
-`fromtheward7.mp4` are unused. Do not use Modo Rips (1,500 views on TikTok and Instagram, 2,500 on
-YouTube) or Mumford & Sons (1,500). Retry the Google Drive footage for SEGA Stranger Than Heaven (pays US views on YouTube, TikTok and
-Instagram; needs the logo on screen and the brief's exact caption), Cloud Girl ($3.50/1K, pays from about 715 views, TikTok and Instagram) and
-Beast Games: all three hit Google's download limit on 2026-12-18, which can take 24 hours to clear. A file can
-answer a small range request and still refuse the full download, so check the size after downloading.
+Dorian starts runs from the project chat since 2026-12-19; the 9 PM scheduled task is paused.
+
+Next run: no finished clip is waiting, so render first. Sources on disk: `campaigns/codmz/src` (TikTok only for now;
+`trailer.mp4` is mostly used, `worldbuilder.mp4` 56-95 s and `fromtheward7.mp4` 200-234 s and 257-330 s are unused) and
+`campaigns/bkb/src` (spivey and angulo are unused; angulo has a lot of blood). Retry the Google Drive footage for SEGA
+Stranger Than Heaven (pays US views; needs the logo on screen and the brief's exact caption), Cloud Girl ($3.50/1K, pays
+from about 715 views, TikTok and Instagram) and Beast Games: all three still said "Quota exceeded" on 2026-12-19. A file
+can answer a small range request and still refuse the full download, so check the size after downloading.
+
+The browser pane cannot answer a Windows save dialog. Video players that load a plain file (Shade does) can be read
+from the page's `<video>` src and fetched with curl.
+
+Instagram xcl_ipper: since 2026-12-19 posting fails with "Instagram disconnected" and the public profile page is not
+available. Dorian has to check the account and reconnect it in IndiePost; `bkb_02_altamimi_ig.mp4` is waiting for it; BKB wants each moment on two platforms, so move it to a TikTok page next run if the account is still down.
 
 Instagram note: campaigns that pay Instagram by follower country (Spyro and others) pay $0 for accounts under
 100 followers. Do not post Instagram for those campaigns until the account has 100+ followers. On 2026-12-18

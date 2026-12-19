@@ -59,5 +59,144 @@
         "DMZ is another\nbig swing for us"
       ]
     ]
+  },
+  {
+    "src": "src/trailer.mp4",
+    "start": 25.9,
+    "end": 51.5,
+    "hook": "The squads you run into\nin DMZ look terrifying",
+    "out": "codmz_03_squads.mp4"
+  },
+  {
+    "src": "src/worldbuilder.mp4",
+    "start": 95.2,
+    "end": 127.4,
+    "hook": "This DMZ briefing\ngoes so hard",
+    "out": "codmz_04_briefing.mp4",
+    "captions": [
+      [
+        95.5,
+        97.1,
+        "We're sending you in"
+      ],
+      [
+        97.1,
+        99.3,
+        "to find, fix and finish\nall enemy combatants"
+      ],
+      [
+        99.7,
+        101.7,
+        "Uncover intel about\nthe enemy's operations"
+      ],
+      [
+        101.7,
+        104.4,
+        "Secure the weapons\nbefore the North can"
+      ],
+      [
+        106.1,
+        108.2,
+        "This operation\nis off the books"
+      ],
+      [
+        108.3,
+        111.4,
+        "Whatever resources you need,\nyou'll have to find yourself"
+      ],
+      [
+        115.1,
+        117.2,
+        "They're hunting\nfor the weapons"
+      ],
+      [
+        118.1,
+        120.2,
+        "We're hunting them"
+      ]
+    ]
+  },
+  {
+    "src": "src/worldbuilder.mp4",
+    "start": 33.3,
+    "end": 55.4,
+    "hook": "Why everyone left\nthe new DMZ map",
+    "out": "codmz_05_lore.mp4",
+    "captions": [
+      [
+        33.4,
+        36.9,
+        "When North Korea invaded,\npower was their first target"
+      ],
+      [
+        37.0,
+        41.1,
+        "The nuclear meltdown"
+      ],
+      [
+        41.1,
+        43.4,
+        "spread radiation\nthroughout the region"
+      ],
+      [
+        44.5,
+        46.0,
+        "Dangerous winds have made"
+      ],
+      [
+        46.0,
+        48.9,
+        "the tri-point region between\nRussia, North and South Korea"
+      ],
+      [
+        49.0,
+        50.4,
+        "uninhabitable"
+      ],
+      [
+        52.6,
+        55.2,
+        "But the North\nis moving back in"
+      ]
+    ]
+  },
+  {
+    "src": "src/fromtheward7.mp4",
+    "start": 173.0,
+    "end": 190.0,
+    "hook": "638,000 people told the devs\nwhat they want in DMZ",
+    "out": "codmz_06_survey.mp4",
+    "captions": [
+      [
+        173.2,
+        175.8,
+        "When we did the survey"
+      ],
+      [
+        175.9,
+        179.4,
+        "and we got 638,000\npeople responding"
+      ],
+      [
+        179.5,
+        181.9,
+        "which is a lot of people\ngiving feedback"
+      ],
+      [
+        182.3,
+        185.6,
+        "What did people want\nto do in DMZ?"
+      ],
+      [
+        185.6,
+        187.0,
+        "What was fascinating"
+      ],
+      [
+        187.0,
+        189.9,
+        "was the spread of all the\ndifferent things people liked"
+      ]
+    ]
   }
 ]

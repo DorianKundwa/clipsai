@@ -18,6 +18,20 @@ Added or changed on 2026-12-18. Where this list and the table below differ, this
 | Marathon 2 - Clouted | - | - | - | paused by the brand | 0c68d1ab-3112-4454-8dbf-1e8d58893451 |
 | Jason Wojo | TT, IG, YT | $1/1K | $3,997 | joined, skip: drafts need approval first | 401f9458-d426-47fb-9f8f-83002a162cb5 |
 
+Checked on 2026-12-19:
+
+| Campaign | Platforms | Min views | Result | id |
+|----------|-----------|-----------|--------|----|
+| BKB Highlights - ASG Clips | TT, IG, YT | 1,000 | joined, posting; only $198 was left | 1753e992-020d-4224-81ab-503bc5a72516 |
+| Reddit Reviews - Clipping Culture | TT, IG, YT | 1,000 | new story kits on Frame.io, but the download needs a save dialog; last clip got 11 views | 2b32d783-7b45-40ac-b7aa-127f000e09fa |
+| Countdown NYE '26 - Artist Influence | TT, IG | 1,000 | not joined, brief not read, $1,798 left | 66e35ada-546a-4fb6-be9e-9974798c03f3 |
+| Will Clarke, EDC, John Summit & PAWSA | TT, IG | 1,000 | not joined, briefs not read | 508cacc7..., 816157c7..., 2d8e403b... |
+| MILKTATZ CrownCards | YT | 1,000 | skip: needs a CrownCards sign-up, referral code and bio link | 34e7f16d-696a-4514-b148-3fe61203a329 |
+| Booty Shaking Capybara | TT, IG, YT | 1,000 | skip: 30% UK, France or Germany audience | d64ae266-62a8-457e-b210-3ca465d59d3c |
+| Viral Trends AI | TT, IG, YT | 1,000 | skip: 40% US audience, and the library is AI videos of real people | 154996cb-c1dc-4530-8292-ec39a5599ae5 |
+| Nilo | TT, IG, YT | 1,000 | joined; needs Dorian in its Discord and gaming-only pages | c62ae0ca-97b7-4038-9c20-d0016add93cc |
+| Backyard Breaks 1,500, Eneba 2,000, Nalopia & Jacque 10,000, Michael Sartain 10,000 | - | over 1,000 | skip | - |
+
 Music and podcast campaigns checked on 2026-12-18 and skipped:
 
 - Jamie Jones x Emmanuel Jal "Shawang" (joined): views only count with the official sound added in the app.
