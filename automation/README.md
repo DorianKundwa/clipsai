@@ -181,7 +181,7 @@ evening the browser pane was signed in as doriantkd; why the run saw it as signe
 by hand that evening; see `ledger.csv`.
 
 A failed IndiePost upload leaves the file registered there: posting the same file name again stops with "IndiePost did not
-return an upload URL ... duplicate". Give the file a new name and try again.
+return an upload URL ... duplicate". Give the file a new name and remux it (`ffmpeg -c copy -metadata comment=x`), because the retry key comes from the content.
 
 Instagram through IndiePost took about 7 minutes per Reel that evening, so post Reels one after another and submit each
 as soon as it shows on the public profile.
