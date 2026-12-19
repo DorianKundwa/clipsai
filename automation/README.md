@@ -26,9 +26,9 @@ automation/
 
 ## The loop
 
-1. **Find a campaign.** Read the Content Rewards list in the Claude app browser pane. Prefer
-   campaigns whose payout starts at 1,000 views or less, that allow YouTube, Instagram and
-   TikTok, and whose niche fits our accounts (see `fits` in `accounts.json`). Join it.
+1. **Find a campaign.** Read the Content Rewards list in the Claude app browser pane. Use only
+   campaigns that pay at 1,000 views or fewer (see the rule below), that allow our platforms,
+   and whose niche fits our accounts (see `fits` in `accounts.json`). Join it.
 2. **Set it up.** Copy `campaigns/_template` to `campaigns/<slug>` and fill in `campaign.json`
    from the brief: length range, `audio` (`original` or `silent`), `required_tags`,
    `needs_ad`, `banned_words`.
@@ -49,6 +49,10 @@ automation/
 
 ## Standing rules
 
+- **Only use campaigns that pay at 1,000 views or fewer** (Dorian, 2026-12-19), until our posts regularly pass 1,000
+  views. Work it out per platform: minimum payout divided by the rate per view ($2.25 at $1.50/1K is 1,500 views, so
+  no). Put the highest result across the platforms we use in `min_views`; `check.py` refuses anything over 1,000.
+  If no such campaign fits an account, skip that account.
 - Never post the same file to more than one account. The ledger hash check enforces this.
 - Follow each brief's audio, tag and #ad rules exactly. `check.py` enforces the ones in
   `campaign.json`.
@@ -143,9 +147,9 @@ The loop runs once a day, not continuously. Each run tries to use every account 
 
 Next run: no finished clip is waiting, so render first. Sources on disk: `campaigns/codmz/src` (both trailers and
 From The Ward Ep. 7; TikTok only for now). `trailer.mp4` 35-51 s and most of `worldbuilder.mp4` and
-`fromtheward7.mp4` are unused. Modo Rips has used all five rips in its video, so make new edits only if they are
-clearly different. Retry the Google Drive footage for SEGA Stranger Than Heaven (pays US views on YouTube, TikTok and
-Instagram; needs the logo on screen and the brief's exact caption), Cloud Girl ($3.50/1K, TikTok and Instagram) and
+`fromtheward7.mp4` are unused. Do not use Modo Rips (1,500 views on TikTok and Instagram, 2,500 on
+YouTube) or Mumford & Sons (1,500). Retry the Google Drive footage for SEGA Stranger Than Heaven (pays US views on YouTube, TikTok and
+Instagram; needs the logo on screen and the brief's exact caption), Cloud Girl ($3.50/1K, pays from about 715 views, TikTok and Instagram) and
 Beast Games: all three hit Google's download limit on 2026-12-18, which can take 24 hours to clear. A file can
 answer a small range request and still refuse the full download, so check the size after downloading.
 

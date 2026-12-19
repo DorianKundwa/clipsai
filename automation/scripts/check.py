@@ -12,6 +12,8 @@ import sys
 
 from common import accounts, campaign, ledger_rows, sha256
 
+MAX_MIN_VIEWS = 1000  # Dorian, 2026-12-19: until our posts regularly pass 1,000 views
+
 
 def probe(path) -> "tuple[float, bool]":
     out = subprocess.run(
@@ -32,6 +34,8 @@ def problems(slug: str, file_name: str) -> "list[str]":
     if not path.exists():
         return [f"missing file {path}"]
     errs = []
+    if cfg["min_views"] > MAX_MIN_VIEWS:
+        errs.append(f"campaign pays from {cfg['min_views']} views, over the {MAX_MIN_VIEWS} limit")
     acct = accounts().get(entry["account"])
     if acct is None:
         errs.append(f"unknown account {entry['account']}")
