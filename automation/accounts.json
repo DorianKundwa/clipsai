@@ -8,7 +8,7 @@
   "yt_404funny": {"platform": "youtube", "via": "repostflow", "channel_id": "UCPJwpsrwfqyuNMKrSR_xeNQ", "name": "404 Funny Not Found", "cr_linked": true, "fits": ["streamer", "comedy"]},
   "ig_xrwclipper": {"platform": "instagram", "via": "none", "name": "xrwclipper", "cr_linked": false, "fits": ["general", "streamer", "music"], "_note": "replaced by xcl_ipper in IndiePost Default profile on 2026-12-17"},
   "tt_xrwclipper": {"platform": "tiktok", "via": "indiepost", "name": "xrwclipper", "cr_linked": true, "fits": ["general", "streamer", "music"]},
-  "ig_xcl_ipper": {"platform": "instagram", "via": "indiepost", "name": "xcl_ipper", "cr_linked": true, "fits": ["general", "streamer", "music"]},
+  "ig_xcl_ipper": {"platform": "instagram", "via": "none", "name": "xcl_ipper", "cr_linked": false, "fits": ["general", "streamer", "music"], "_note": "removed by Dorian on 2026-12-19"},
   "yt_humanexe": {"platform": "youtube", "via": "repostflow", "channel_id": "UCHRohV2Mosd0cpp6zmrVflA", "name": "Human EXE", "cr_linked": true, "fits": ["general", "entertainment"]},
   "yt_tjrclips": {"platform": "youtube", "via": "repostflow", "channel_id": "UC4flzWYqH5AmT4E2pcJUfYg", "name": "TJRClips", "cr_linked": true, "fits": ["podcast", "streamer"]},
   "yt_xrwclipper": {"platform": "youtube", "via": "indiepost", "name": "xrwclipper", "cr_linked": true, "fits": ["general", "streamer", "music"]},

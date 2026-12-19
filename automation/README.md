@@ -26,7 +26,7 @@ automation/
 
 ## The loop
 
-1. **Find a campaign.** Read the Content Rewards list in the Claude app browser pane. Use only
+1. **Find a campaign.** Read the Content Rewards list in the Claude app browser pane. Start with
    campaigns that pay at 1,000 views or fewer (see the rule below), that allow our platforms,
    and whose niche fits our accounts (see `fits` in `accounts.json`). Join it.
 2. **Set it up.** Copy `campaigns/_template` to `campaigns/<slug>` and fill in `campaign.json`
@@ -49,10 +49,11 @@ automation/
 
 ## Standing rules
 
-- **Only use campaigns that pay at 1,000 views or fewer** (Dorian, 2026-12-19), until our posts regularly pass 1,000
-  views. Work it out per platform: minimum payout divided by the rate per view ($2.25 at $1.50/1K is 1,500 views, so
-  no). Put the highest result across the platforms we use in `min_views`; `check.py` refuses anything over 1,000.
-  If no such campaign fits an account, skip that account.
+- **Every active page gets at least one clip in every run** (Dorian, 2026-12-19). Start with campaigns that pay at 1,000
+  views or fewer. If none fits a page, raise the bar step by step (1,500, then 2,500, and so on) until one fits.
+  Work it out per platform: minimum payout divided by the rate per view ($2.25 at $1.50/1K is 1,500 views). Put the
+  highest result across the platforms we use in `min_views`. Over 1,000, `check.py` refuses the campaign unless
+  `campaign.json` has a `step_up_reason` that says why nothing cheaper fitted.
 - **When a campaign has a problem, look for a replacement** that fits the rule above, instead of only skipping it.
   **When a campaign's clips get few views, switch to another one** (Dorian, 2026-12-19). Compare views per campaign in
   `ledger.csv` before cutting new clips.
@@ -109,7 +110,7 @@ not only music.
 | Music | Mellow Muse, Morning Lyrics, Lyrics, ur instrumental (YouTube) | artist, song and live-session campaigns |
 | Streamer and comedy | 404 Funny Not Found (YouTube) | streamer, podcast and creator clip campaigns |
 | General | MIAMI Boy (YouTube) | brand, product, sports and anything else |
-| Mixed | xrwclipper (TikTok, YouTube), xcl_ipper (Instagram) | campaigns that fit none of the niche pages |
+| Mixed | xrwclipper (TikTok, YouTube) | campaigns that fit none of the niche pages |
 
 Tell Dorian when a new channel is needed. That happens when:
 - an open campaign has no account in its niche, or
@@ -150,18 +151,26 @@ The loop runs once a day, not continuously. Each run tries to use every account 
 
 Dorian starts runs from the project chat since 2026-12-19; the 9 PM scheduled task is paused.
 
-Next run: no finished clip is waiting, so render first. Sources on disk: `campaigns/codmz/src` (TikTok only for now;
-`trailer.mp4` is mostly used, `worldbuilder.mp4` 56-95 s and `fromtheward7.mp4` 200-234 s and 257-330 s are unused) and
-`campaigns/bkb/src` (spivey and angulo are unused; angulo has a lot of blood). Retry the Google Drive footage for SEGA
-Stranger Than Heaven (pays US views; needs the logo on screen and the brief's exact caption), Cloud Girl ($3.50/1K, pays
-from about 715 views, TikTok and Instagram) and Beast Games: all three still said "Quota exceeded" on 2026-12-19. A file
-can answer a small range request and still refuse the full download, so check the size after downloading.
+Next run: no finished clip is waiting, so render first. Sources on disk (git-ignored):
+
+- `campaigns/cloudgirl/src`: the whole folder. Used: Recording Song 1 at 3.8-16.2 s and 33.2-45.2 s, Singing Scene at
+  44.1-56.1 s. The trailer, Meet Providence and the other booth videos are unused.
+- `campaigns/sega/src`: one street fight video, used 10.5-32 s. Dorian is downloading the rest of the folder into
+  `Documents` (zip files there).
+- `campaigns/vicity/src`: two music videos. Used: Him Special 19-35.6 s and 98.6-115.6 s, Icyy 88-104.6 s and
+  131.6-145.2 s.
+- `campaigns/codmz/src` (TikTok only for now): `trailer.mp4` is mostly used, `worldbuilder.mp4` 56-95 s and
+  `fromtheward7.mp4` 200-234 s and 257-330 s are unused.
+- `campaigns/bkb/src`: spivey and angulo are unused (angulo has a lot of blood), but the budget is nearly gone.
+- `campaigns/reddit/src`: the official story kit, saved by Dorian on 2026-12-19.
+
+Beast Games still said "Quota exceeded" on Google Drive on 2026-12-19. A file can answer a small range request and still
+refuse the full download, so check the size after downloading. Dorian can download such folders in their own browser.
 
 The browser pane cannot answer a Windows save dialog. Video players that load a plain file (Shade does) can be read
 from the page's `<video>` src and fetched with curl.
 
-Instagram xcl_ipper: since 2026-12-19 posting fails with "Instagram disconnected" and the public profile page is not
-available. Dorian has to check the account and reconnect it in IndiePost; `bkb_02_altamimi_ig.mp4` is waiting for it; BKB wants each moment on two platforms, so move it to a TikTok page next run if the account is still down.
+Instagram xcl_ipper is out of every run since 2026-12-19 (Dorian).
 
 Instagram note: campaigns that pay Instagram by follower country (Spyro and others) pay $0 for accounts under
 100 followers. Do not post Instagram for those campaigns until the account has 100+ followers. On 2026-12-18
@@ -170,6 +179,9 @@ gamecutz.daily had 2 and podbites.daily4 had 9.
 Run of 2026-12-18 (21:08 CAT): the scheduled run reported Content Rewards as signed out and posted nothing. Later that
 evening the browser pane was signed in as doriantkd; why the run saw it as signed out is not proven. The batch was run
 by hand that evening; see `ledger.csv`.
+
+A failed IndiePost upload leaves the file registered there: posting the same file name again stops with "IndiePost did not
+return an upload URL ... duplicate". Give the file a new name and try again.
 
 Instagram through IndiePost took about 7 minutes per Reel that evening, so post Reels one after another and submit each
 as soon as it shows on the public profile.

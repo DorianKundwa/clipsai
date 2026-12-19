@@ -1,0 +1,62 @@
+[
+  {
+    "src": "src/3ZJvmRAxCR0.mp4",
+    "start": 98.6,
+    "end": 115.6,
+    "hook": "Save this one\nfor a night drive",
+    "out": "vicity_11_nightdrive.mp4",
+    "crop": "1240:1080:153:0",
+    "captions": [
+      [
+        98.6,
+        115.6,
+        "Vi City - Him Special"
+      ]
+    ]
+  },
+  {
+    "src": "src/3ZJvmRAxCR0.mp4",
+    "start": 19.0,
+    "end": 35.6,
+    "hook": "The car, the sunset,\nthe song",
+    "out": "vicity_12_sunset.mp4",
+    "crop": "1240:1080:153:0",
+    "captions": [
+      [
+        19,
+        35.6,
+        "Vi City - Him Special"
+      ]
+    ]
+  },
+  {
+    "src": "src/oioqaYWt2IY.mp4",
+    "start": 131.6,
+    "end": 145.2,
+    "hook": "Tell me this isn't\na summer song",
+    "out": "vicity_13_summer.mp4",
+    "crop": "1440:1080:240:0",
+    "captions": [
+      [
+        131.6,
+        147.4,
+        "Vi City - Icyy"
+      ]
+    ]
+  },
+  {
+    "src": "src/oioqaYWt2IY.mp4",
+    "start": 88.0,
+    "end": 104.6,
+    "hook": "One listen and it went\nstraight to my playlist",
+    "out": "vicity_14_playlist.mp4",
+    "crop": "1440:1080:240:0",
+    "captions": [
+      [
+        88,
+        104.6,
+        "Vi City - Icyy"
+      ]
+    ]
+  }
+]

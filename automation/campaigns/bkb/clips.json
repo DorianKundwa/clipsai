@@ -33,7 +33,7 @@
     "start": 0,
     "end": 22.7,
     "hook": "Blink and you miss\nthis knockdown",
-    "out": "bkb_02_altamimi_ig.mp4",
+    "out": "bkb_02_altamimi_tt.mp4",
     "crop": "1440:1080:240:0",
     "captions": [
       [
@@ -168,6 +168,60 @@
         17.3,
         21.7,
         "Watch his hands"
+      ]
+    ]
+  },
+  {
+    "src": "src/spivey_yt.mp4",
+    "start": 0,
+    "end": 20.1,
+    "hook": "He walked him down\nfor eight seconds",
+    "out": "bkb_07_liera_yt.mp4",
+    "captions": [
+      [
+        0,
+        3,
+        "Liera vs Spivey\nBKB 62"
+      ],
+      [
+        3.2,
+        8,
+        "No way out of the corner"
+      ],
+      [
+        8.2,
+        12.4,
+        "The referee steps in"
+      ],
+      [
+        12.7,
+        20,
+        "Round one"
+      ]
+    ]
+  },
+  {
+    "src": "src/spivey_tt.mp4",
+    "start": 0,
+    "end": 21.9,
+    "hook": "Watch how he closes\nthe distance",
+    "out": "bkb_08_liera_tt.mp4",
+    "crop": "1440:1080:240:0",
+    "captions": [
+      [
+        0,
+        2.8,
+        "Liera vs Spivey\nBKB 62"
+      ],
+      [
+        6.5,
+        10.4,
+        "The referee jumps in"
+      ],
+      [
+        10.7,
+        18.4,
+        "Now in slow motion"
       ]
     ]
   }

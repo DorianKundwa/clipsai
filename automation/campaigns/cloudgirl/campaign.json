@@ -1,0 +1,23 @@
+{
+  "name": "Eclipse - Cloud Girl",
+  "cr_campaign_id": "97fc912b-9c74-4b32-91cf-6e944f87f878",
+  "cr_url": "https://contentrewards.com/c/campaigns/97fc912b-9c74-4b32-91cf-6e944f87f878",
+  "brief_url": "https://docs.google.com/document/d/1g4dVTK642yE5da_zkGSiMIaQ8ZfOWN7-lqOtDktAHOo",
+  "pay_per_1k": 3.5,
+  "min_views": 715,
+  "platforms": [
+    "tiktok",
+    "instagram"
+  ],
+  "length_s": [
+    10,
+    60
+  ],
+  "audio": "original",
+  "required_tags": [
+    "#CloudGirl"
+  ],
+  "needs_ad": false,
+  "banned_words": [],
+  "out_dir": "automation/campaigns/cloudgirl/out"
+}

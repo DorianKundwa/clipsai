@@ -12,7 +12,7 @@ import sys
 
 from common import accounts, campaign, ledger_rows, sha256
 
-MAX_MIN_VIEWS = 1000  # Dorian, 2026-12-19: until our posts regularly pass 1,000 views
+START_MIN_VIEWS = 1000  # Dorian, 2026-12-19: start here, step up only when nothing fits the page
 
 
 def probe(path) -> "tuple[float, bool]":
@@ -34,8 +34,8 @@ def problems(slug: str, file_name: str) -> "list[str]":
     if not path.exists():
         return [f"missing file {path}"]
     errs = []
-    if cfg["min_views"] > MAX_MIN_VIEWS:
-        errs.append(f"campaign pays from {cfg['min_views']} views, over the {MAX_MIN_VIEWS} limit")
+    if cfg["min_views"] > START_MIN_VIEWS and not cfg.get("step_up_reason"):
+        errs.append(f"campaign pays from {cfg['min_views']} views, over {START_MIN_VIEWS}: look lower first, then set step_up_reason")
     acct = accounts().get(entry["account"])
     if acct is None:
         errs.append(f"unknown account {entry['account']}")

@@ -1,0 +1,10 @@
+[
+  {
+    "src": "src/random_street_fight_1.mp4",
+    "start": 10.5,
+    "end": 32.0,
+    "hook": "The combat in\nSTRANGER THAN HEAVEN's\nPrologue Demo is so good!",
+    "out": "sega_01_dock.mp4",
+    "crop": "2880:2160:480:0"
+  }
+]
