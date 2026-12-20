@@ -1,0 +1,39 @@
+{
+  "name": "Global Southing Podcast - Mo Gawdat on AI and the Global South",
+  "genre": [
+    "podcast"
+  ],
+  "cr_campaign_id": "d19077f3-1249-4292-8cd8-efd0a01542bd",
+  "cr_url": "https://contentrewards.com/c/campaigns/d19077f3-1249-4292-8cd8-efd0a01542bd",
+  "brief_url": "",
+  "pay_per_1k": 2.0,
+  "min_views": 1500,
+  "step_up_reason": "replaces The Laboratory ($248 left); no podcast campaign open at 1,000 views on 2026-12-20",
+  "budget": {
+    "left": 1205.0,
+    "total": 1949.0,
+    "checked_utc": "2026-12-20T21:03:19Z"
+  },
+  "proof_required": "no",
+  "proof_details": "Nothing stated on the campaign page.",
+  "layout": "blurfit",
+  "logo": "src/logo/gsp-logo-M-01.png",
+  "logo_w": 300,
+  "logo_xy": "W-w-30:30",
+  "platforms": [
+    "tiktok",
+    "instagram",
+    "youtube"
+  ],
+  "length_s": [
+    10,
+    60
+  ],
+  "audio": "original",
+  "required_tags": [
+    "@globalsouthing"
+  ],
+  "needs_ad": false,
+  "banned_words": [],
+  "out_dir": "automation/campaigns/gawdat/out"
+}

@@ -19,5 +19,26 @@
     "end": 27.9,
     "hook": "Bet you missed\nnumber 2",
     "out": "mcoc_03_unique.mp4"
+  },
+  {
+    "src": "src/Top5Angle_Video1_MCOCChannel.mp4",
+    "start": 0,
+    "end": 39.2,
+    "hook": "Number 3 is\nJ. Jonah Jameson?!",
+    "out": "mcoc_04_top5.mp4"
+  },
+  {
+    "src": "src/NostalgiaAngle_Video1_MCOCChannel.mp4",
+    "start": 0,
+    "end": 47.2,
+    "hook": "Who else remembers\nplaying this?",
+    "out": "mcoc_05_nostalgia.mp4"
+  },
+  {
+    "src": "src/AbilitiesBroughtToLifeAngle_Video2_MCOCChannel.mp4",
+    "start": 0,
+    "end": 33.9,
+    "hook": "Knull's special attacks\ncame straight from the comics",
+    "out": "mcoc_06_knull.mp4"
   }
 ]

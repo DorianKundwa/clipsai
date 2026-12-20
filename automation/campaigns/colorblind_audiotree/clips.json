@@ -19,5 +19,33 @@
     "end": 1072,
     "hook": "headphones on\nfor this one",
     "out": "v3_03_complex.mp4"
+  },
+  {
+    "src": "src/audiotree.mp4",
+    "start": 403,
+    "end": 428,
+    "hook": "wait for the scream\nin this one",
+    "out": "v4_01_403.mp4"
+  },
+  {
+    "src": "src/audiotree.mp4",
+    "start": 638,
+    "end": 663,
+    "hook": "the guitar tone\nin this session",
+    "out": "v4_02_638.mp4"
+  },
+  {
+    "src": "src/audiotree.mp4",
+    "start": 888,
+    "end": 913,
+    "hook": "he sings this\nwith his eyes closed",
+    "out": "v4_03_888.mp4"
+  },
+  {
+    "src": "src/audiotree.mp4",
+    "start": 978,
+    "end": 1003,
+    "hook": "this part live\nhits different",
+    "out": "v4_04_978.mp4"
   }
 ]

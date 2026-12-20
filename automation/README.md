@@ -168,20 +168,23 @@ The loop runs once a day, not continuously. Each run tries to use every account 
 
 Dorian starts runs from the project chat since 2026-12-19; the 9 PM scheduled task is paused.
 
-Paused by Dorian on 2026-12-20 at 19:46 UTC+2, before anything was cut. Wait for their go before starting. Plan so far:
-The Laboratory is out ($248 left). Its replacement for the podcast pages is Mo Gawdat on Global Southing, already joined:
-https://contentrewards.com/c/campaigns/d19077f3-1249-4292-8cd8-efd0a01542bd ($2/1K, $3 minimum, so 1,500 views; $1,211 of
-$1,949 left). Clip only https://www.youtube.com/watch?v=Qi5IFEi1xrE, captions on, 10 s or longer, their logo in a corner for the
-whole clip (zip on the campaign page), @globalsouthing or the episode link in the caption. Akademiks ends on 2026-12-21.
+Run of 2026-12-20 evening (resumed at 22:09 UTC+2): 16 clips, one per page. The Laboratory was replaced by Mo Gawdat on
+Global Southing for the podcast pages: https://contentrewards.com/c/campaigns/d19077f3-1249-4292-8cd8-efd0a01542bd ($2/1K,
+1,500 views; $1,205 of $1,949 left). Clip only https://www.youtube.com/watch?v=Qi5IFEi1xrE, captions on, 10 s or longer, their
+logo in a corner for the whole clip, @globalsouthing or the episode link in the caption. Never contact Global Southing.
+Akademiks ends on 2026-12-21.
 
 Next run: no finished clip is waiting, so render first. Sources on disk (git-ignored):
 
-- `campaigns/mcoc/src` (gaming): ten approved videos. Unused: Top5, Nostalgia, Abilities, AnniversaryTrailer and three
+- `campaigns/mcoc/src` (gaming): ten approved videos. Unused: Abilities, AnniversaryTrailer and three
   creator clips.
-- `campaigns/chipsrips/src` (sports cards, YouTube only so far): three long videos and five shorts, two moments used.
-- `campaigns/laboratory/src/steve.mp4` (podcast): four moments used, see `clips.json`.
-- `campaigns/modi/src/modi.mp4` (comedy): one moment used.
-- `campaigns/akademiks/src` (streamer): eight clips, two used. This campaign does not take YouTube.
+- `campaigns/chipsrips/src` (sports cards, YouTube only so far): three long videos and five shorts, five moments used (see `clips.json`).
+- `campaigns/gawdat/src` (podcast): only the episode audio and three video sections are on disk. Used: 690.8-720.6 s,
+  975.1-1006.5 s and 1512.4-1551.2 s of the episode. Pick new moments from a transcript, then download only those
+  sections with yt-dlp `--download-sections` (the full download gets throttled).
+- `campaigns/laboratory/src/steve.mp4`: do not use, the budget is nearly gone.
+- `campaigns/modi/src/modi.mp4` (comedy): two moments used.
+- `campaigns/akademiks/src` (streamer): eight clips, four used. This campaign does not take YouTube.
 - `campaigns/colorblind_audiotree/src/audiotree.mp4` (music): the used ranges are in `clips.json` and `plan.json`.
 - `campaigns/cloudgirl/src`: the whole folder. Used: Recording Song 1 at 3.8-16.2 s and 33.2-45.2 s, Singing Scene at
   44.1-56.1 s. The trailer, Meet Providence and the other booth videos are unused.

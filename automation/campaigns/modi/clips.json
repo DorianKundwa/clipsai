@@ -79,5 +79,166 @@
         "And I also know what time it is"
       ]
     ]
+  },
+  {
+    "src": "src/modi.mp4",
+    "start": 295.8,
+    "end": 334.0,
+    "hook": "The first time a millennial\nsaid \"no worries\" to him",
+    "out": "modi_02_noworries.mp4",
+    "crop": "900:1080:590:0",
+    "hook_y": 0.06,
+    "captions": [
+      [
+        295.98,
+        296.36,
+        "Any millennials here?"
+      ],
+      [
+        296.36,
+        296.52,
+        "Yeah,"
+      ],
+      [
+        296.52,
+        296.99,
+        "you go."
+      ],
+      [
+        297.46,
+        298.48,
+        "He's a millennial,"
+      ],
+      [
+        298.48,
+        299.76,
+        "but he says you're"
+      ],
+      [
+        299.76,
+        300.47,
+        "welcome."
+      ],
+      [
+        301.0,
+        302.46,
+        "When someone says thank"
+      ],
+      [
+        302.46,
+        302.66,
+        "you,"
+      ],
+      [
+        302.66,
+        303.64,
+        "he says you're welcome."
+      ],
+      [
+        303.64,
+        305.02,
+        "Millennials don't."
+      ],
+      [
+        305.02,
+        305.91,
+        "They say?"
+      ],
+      [
+        306.22,
+        306.99,
+        "No problem."
+      ],
+      [
+        307.16,
+        307.93,
+        "No worries."
+      ],
+      [
+        311.48,
+        312.51,
+        "No worries."
+      ],
+      [
+        313.18,
+        314.44,
+        "The first time I"
+      ],
+      [
+        314.44,
+        315.08,
+        "got hit with a"
+      ],
+      [
+        315.08,
+        316.01,
+        "no worries."
+      ],
+      [
+        316.98,
+        318.1,
+        "I was buying coffee"
+      ],
+      [
+        318.1,
+        319.23,
+        "in Bushwick."
+      ],
+      [
+        319.38,
+        320.52,
+        "I give my card"
+      ],
+      [
+        320.52,
+        321.43,
+        "to the barista."
+      ],
+      [
+        321.54,
+        321.98,
+        "And I said,"
+      ],
+      [
+        321.98,
+        322.46,
+        "thank you."
+      ],
+      [
+        322.46,
+        322.78,
+        "I said,"
+      ],
+      [
+        322.78,
+        323.43,
+        "no worries."
+      ],
+      [
+        326.76,
+        326.96,
+        "I said,"
+      ],
+      [
+        326.96,
+        327.95,
+        "do I look worried?"
+      ],
+      [
+        329.22,
+        330.5,
+        "It's a platinum Amex"
+      ],
+      [
+        330.5,
+        331.12,
+        "for a four -dollar"
+      ],
+      [
+        331.12,
+        331.68,
+        "coffee."
+      ]
+    ]
   }
 ]

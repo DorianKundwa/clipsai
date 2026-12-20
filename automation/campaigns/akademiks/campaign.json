@@ -28,8 +28,8 @@
   "proof_required": "on request",
   "proof_details": "Keep the post analytics available for review.",
   "budget": {
-    "left": 20000,
-    "total": 20000,
-    "checked_utc": "2026-12-20T17:30:00Z"
+    "left": 20000.0,
+    "total": 20000.0,
+    "checked_utc": "2026-12-20T20:36:11Z"
   }
 }
