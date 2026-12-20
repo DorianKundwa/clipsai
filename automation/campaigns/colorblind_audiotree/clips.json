@@ -1,0 +1,23 @@
+[
+  {
+    "src": "src/audiotree.mp4",
+    "start": 240,
+    "end": 263.5,
+    "hook": "this chorus live\nis something else",
+    "out": "v3_01_letdown.mp4"
+  },
+  {
+    "src": "src/audiotree.mp4",
+    "start": 564,
+    "end": 589.5,
+    "hook": "how is his voice\nstill fine after this",
+    "out": "v3_02_warfare.mp4"
+  },
+  {
+    "src": "src/audiotree.mp4",
+    "start": 1046,
+    "end": 1072,
+    "hook": "headphones on\nfor this one",
+    "out": "v3_03_complex.mp4"
+  }
+]

@@ -18,6 +18,23 @@ Added or changed on 2026-12-18. Where this list and the table below differ, this
 | Marathon 2 - Clouted | - | - | - | paused by the brand | 0c68d1ab-3112-4454-8dbf-1e8d58893451 |
 | Jason Wojo | TT, IG, YT | $1/1K | $3,997 | joined, skip: drafts need approval first | 401f9458-d426-47fb-9f8f-83002a162cb5 |
 
+Checked on 2026-12-20 (new campaigns):
+
+| Campaign | Genre | Platforms | Min views | Budget left | Result | id |
+|----------|-------|-----------|-----------|-------------|--------|----|
+| Marvel Contest of Champions - BloxClips | gaming | TT, IG, YT | 1,000 | $2,341 | joined, posting; more approved clips on disk | a6a8334d-0430-4f01-bf53-cc6abef7068d |
+| DJ Akademiks x Chief Keef - GEMZ | streamer | TT, IG | 500 (US, Canada) | $20,000 | joined, posting; auction ends Dec 21 | 8aa578ed-35bf-40c1-942b-345fe7594485 |
+| The Laboratory Podcast - Digital E-Clipz | podcast | TT, IG, YT | 2,000 | $738 | joined, posting | bc03a68b-b043-4929-bfd0-c4c866a400a8 |
+| Modi Rosenfeld stand-up | comedy | TT, IG, YT | 3,334 | $912 | joined, posting on 404 Funny | 9babfd12-f87c-488e-8b9f-0d6f3fe1533a |
+| Chips Rips card pulls | general | TT, IG, YT | 1,334 | $1,931 | joined, posting | c49962d2-7db7-4876-942e-3b6379224c2a |
+| SEGA Steam Winter Sale | gaming | TT, IG, YT | 1,000 (US) | $12,000 | joined, not used: the footage is only price cards | 0d274804-efd2-4def-a177-ea631cc2ab61 |
+| I Get What I Want - ASG | film | TT, IG | 1,000 | $1,999 | joined, skip: every clip needs approval before posting | 756639d7-e103-4c62-b336-df5f5d286c38 |
+| Bad Taste - Sorted Food | entertainment | TT, IG, YT | 2,000, YT 4,000 | $5,340 | not joined | 222867c0-d182-4a4a-bfc9-9d30c13b3079 |
+| Hey Girls Podcast | podcast | TT, IG | 2,000 | $4,733 | not joined | 5436d1e2-bd6f-4fc9-973a-d43311cf2b1e |
+| Rare Americans "Downtown" | music | TT, IG, YT | 2,000 | $2,388, YT almost used up | skip: sound campaign | 439c515c-6553-4042-8dca-912efec3ee38 |
+| DJMIAMI, Skars | music | TT, IG | 1,000 / 6,667 | about $1,000 each | no music page on those platforms | d2faac69..., 72400b5a... |
+| Nico Grigg, TimTheTatMan, Read The Room x CLIX | - | - | 10,000 | - | skip | - |
+
 Checked on 2026-12-19:
 
 | Campaign | Platforms | Min views | Result | id |

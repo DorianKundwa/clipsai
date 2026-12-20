@@ -5,7 +5,7 @@ Name clips to render only those; a posted clip should not be rendered again.
 Reads automation/campaigns/<slug>/clips.json:
     [{"src": "src/x.mp4", "start": 37.5, "end": 59.0, "hook": "Top text", "out": "clip_01.mp4"}]
 A clip can override "layout" and add "captions": [[start, end, "text"], ...] in source seconds.
-A blurfit clip can add "crop": "w:h:x:y" to trim the source frame first.
+A blurfit clip can add "crop": "w:h:x:y" to trim the source frame first, and "hook_y" (default 0.20) to keep the hook off a face.
 "logo" in campaign.json (blurfit only) puts that image under the frame, for briefs that ask for a watermark.
 `src` is relative to the campaign folder. Writes to the campaign's out_dir, plus <stem>_cover.jpg.
 Audio: kept and normalized to -14 LUFS when campaign.json says "original", dropped (-an) for "silent".
@@ -44,7 +44,7 @@ def render(slug: str, only: list[str]) -> None:
             # whole 16:9 frame over a blurred fill, so title cards and lower thirds stay readable
             crop = f"crop={clip['crop']}," if clip.get("crop") else ""
             vf = (crop + "split[a][b];[a]scale=1080:1920:force_original_aspect_ratio=increase,crop=1080:1920,boxblur=24:2,"
-                  "eq=brightness=-0.12[bg];[b]scale=1080:-2[fg];[bg][fg]overlay=(W-w)/2:(H-h)/2,setsar=1," + text + "y=h*0.20")
+                  "eq=brightness=-0.12[bg];[b]scale=1080:-2[fg];[bg][fg]overlay=(W-w)/2:(H-h)/2,setsar=1," + text + f"y=h*{clip.get('hook_y', 0.20)}")
         else:
             vf = "crop=ih*9/16:ih,scale=1080:1920,setsar=1," + text + "y=h*0.16:enable='lt(t,3.5)'"
         for a, b, line in clip.get("captions", []):

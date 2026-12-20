@@ -25,6 +25,16 @@ def probe(path) -> "tuple[float, bool]":
     return float(info["format"]["duration"]), has_audio
 
 
+def genre_problem(cfg: dict, acct: "dict | None") -> "list[str]":
+    """Dorian, 2026-12-20: a page only gets clips of its own genre. "general" pages are mixed by design."""
+    genre = cfg.get("genre")
+    if not genre:
+        return ["campaign.json has no genre list"]
+    if acct and not set(genre) & set(acct["fits"]):
+        return [f"genre {genre} does not match {acct['name']} {acct['fits']}"]
+    return []
+
+
 def problems(slug: str, file_name: str) -> "list[str]":
     cfg, plan, out = campaign(slug)
     entry = next((p for p in plan if p["file"] == file_name), None)
@@ -43,6 +53,8 @@ def problems(slug: str, file_name: str) -> "list[str]":
         errs.append(f"{acct['platform']} is not allowed by this campaign")
     elif acct.get("cr_linked") is not True:
         errs.append(f"{entry['account']} is not confirmed linked on Content Rewards")
+
+    errs += genre_problem(cfg, acct)
 
     duration, has_audio = probe(path)
     lo, hi = cfg.get("length_s", [0, 1e9])

@@ -1,0 +1,23 @@
+[
+  {
+    "src": "src/MCOC_Variants.mp4",
+    "start": 0,
+    "end": 46.4,
+    "hook": "How many of these\nhave you played?",
+    "out": "mcoc_01_variants.mp4"
+  },
+  {
+    "src": "src/MCOC_Hulk_Variants.mp4",
+    "start": 0,
+    "end": 42.9,
+    "hook": "Which Hulk are\nyou picking?",
+    "out": "mcoc_02_hulk.mp4"
+  },
+  {
+    "src": "src/MCOC_Unique_Characters.mp4",
+    "start": 0,
+    "end": 27.9,
+    "hook": "Bet you missed\nnumber 2",
+    "out": "mcoc_03_unique.mp4"
+  }
+]

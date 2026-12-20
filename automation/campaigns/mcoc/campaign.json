@@ -1,0 +1,27 @@
+{
+  "name": "BloxClips - Marvel Contest of Champions",
+  "genre": [
+    "gaming"
+  ],
+  "cr_campaign_id": "a6a8334d-0430-4f01-bf53-cc6abef7068d",
+  "cr_url": "https://contentrewards.com/c/campaigns/a6a8334d-0430-4f01-bf53-cc6abef7068d",
+  "brief_url": "https://docs.google.com/document/d/1KTCz91DPgJ7BJ1ONaAVq7hOJ3sNY5jUV6ezE6mP7aAQ",
+  "pay_per_1k": 2,
+  "min_views": 1000,
+  "platforms": [
+    "tiktok",
+    "instagram",
+    "youtube"
+  ],
+  "length_s": [
+    15,
+    60
+  ],
+  "audio": "original",
+  "required_tags": [
+    "#mcoc"
+  ],
+  "needs_ad": false,
+  "banned_words": [],
+  "out_dir": "automation/campaigns/mcoc/out"
+}

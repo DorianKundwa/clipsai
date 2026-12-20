@@ -1,0 +1,83 @@
+[
+  {
+    "src": "src/modi.mp4",
+    "start": 414.5,
+    "end": 455.8,
+    "hook": "His husband's watch\ndoesn't tell the time",
+    "out": "modi_01_whoop.mp4",
+    "crop": "900:1080:590:0",
+    "hook_y": 0.06,
+    "captions": [
+      [
+        414.9,
+        416.0,
+        "Millennials don't wear watches"
+      ],
+      [
+        416.2,
+        418.8,
+        "In the summer we're on the beach"
+      ],
+      [
+        418.9,
+        420.8,
+        "I see Leo wearing a black watch"
+      ],
+      [
+        421.8,
+        424.4,
+        "Leo, what time is it?"
+      ],
+      [
+        426.0,
+        427.6,
+        "It doesn't tell you the time"
+      ],
+      [
+        429.1,
+        430.9,
+        "Your watch doesn't tell the time?"
+      ],
+      [
+        431.1,
+        432.8,
+        "It's not a watch, it's a Whoop"
+      ],
+      [
+        434.5,
+        436.4,
+        "What does your Whoop tell you?"
+      ],
+      [
+        437.8,
+        439.4,
+        "It tells you how you're doing"
+      ],
+      [
+        439.6,
+        441.3,
+        "Like how you're actually doing"
+      ],
+      [
+        442.6,
+        444.1,
+        "I look at my wrist"
+      ],
+      [
+        444.3,
+        445.5,
+        "I see a gold Rolex"
+      ],
+      [
+        445.9,
+        447.2,
+        "I know I'm doing good"
+      ],
+      [
+        452.6,
+        455.2,
+        "And I also know what time it is"
+      ]
+    ]
+  }
+]

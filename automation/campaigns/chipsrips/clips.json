@@ -1,0 +1,20 @@
+[
+  {
+    "src": "src/fj1ucy1W0dY.mp4",
+    "start": 33.3,
+    "end": 65.9,
+    "hook": "He begged for one good player\nand then pulled this",
+    "out": "chips_01_begged.mp4",
+    "crop": "1080:1080:420:0",
+    "hook_y": 0.07
+  },
+  {
+    "src": "src/fj1ucy1W0dY.mp4",
+    "start": 125.0,
+    "end": 171.2,
+    "hook": "This box was loading\nfor something massive",
+    "out": "chips_02_massive.mp4",
+    "crop": "1080:1080:420:0",
+    "hook_y": 0.07
+  }
+]

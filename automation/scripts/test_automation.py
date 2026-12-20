@@ -1,4 +1,5 @@
 """Run: python automation/scripts/test_automation.py"""
+from check import genre_problem
 from post import tiktok_url, workspace_for
 
 LISTING = {"workspaces": [
@@ -16,4 +17,8 @@ for platform, name in [("instagram", "gamecutz.daily"), ("tiktok", "missing")]:
 
 assert tiktok_url("a", "7720537542914870000", ["7270194969430805766", "7720537542914870580"]).endswith("/7720537542914870580")
 assert tiktok_url("a", "7720537542914870000", []).endswith("/7720537542914870000")
+MUSIC_PAGE = {"name": "Mellow Muse", "fits": ["music"]}
+assert genre_problem({"genre": ["music"]}, MUSIC_PAGE) == []
+assert genre_problem({"genre": ["gaming"]}, MUSIC_PAGE)
+assert genre_problem({}, MUSIC_PAGE)
 print("ok")

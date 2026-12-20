@@ -57,6 +57,10 @@ automation/
 - **Skip campaigns whose budget is almost used up** (Dorian, 2026-12-20), so clips do not go unpaid. Read the Budget box on
   the campaign page before cutting and again right before posting. Working limit: at least $500 and at least 25% of the
   budget left. This also applies to replacements and step-ups.
+- **A page only gets clips of its own genre** (Dorian, 2026-12-20), so it does not attract the wrong audience. Fill `genre` in
+  `campaign.json`; `check.py` refuses a clip whose genre is not in the page's `fits` list in `accounts.json`. Stepping up in
+  views never excuses a genre mismatch.
+- **Look at newly posted campaigns in every run** (Dorian, 2026-12-20): https://contentrewards.com/c/discover?section=new&sort=newest
 - **When a campaign has a problem, look for a replacement** that fits the rule above, instead of only skipping it.
   **When a campaign's clips get few views, switch to another one** (Dorian, 2026-12-19). Compare views per campaign in
   `ledger.csv` before cutting new clips.
@@ -131,10 +135,9 @@ The loop runs once a day, not continuously. Each run tries to use every account 
 - **When:** one run in slot A, started at 21:00 UTC+2 by the scheduled task `daily-clipping-run` in the Claude
   app. The PC and the app must be on.
 - **Target and cap:** 1 campaign post per run on every account in `accounts.json` whose `cr_linked` is true and
-  `via` is not `none` (17 accounts on 2026-12-18). Never more than 1 post per account per run. Use as many campaigns
+  `via` is not `none` (16 accounts on 2026-12-20). Never more than 1 post per account per run. Use as many campaigns
   as that takes, usually 4 to 6.
-- **Skip an account for the day** when no open campaign fits its niche or pays it. Do not fill it with an
-  off-niche or non-campaign clip. Report which accounts were skipped and why.
+- **No page ends a run empty.** When nothing at 1,000 views fits a page's genre, step up in views, never out of genre.
 - **Order:** post and submit the clips that are ready first. Then render and post clips for accounts that have none,
   until 00:30. Then render the next run's batch, matched to pages by the niche table.
 - **Per campaign:** respect the brief's limit on posts per video and per creator, and use a different moment for
@@ -156,10 +159,16 @@ Dorian starts runs from the project chat since 2026-12-19; the 9 PM scheduled ta
 
 Next run: no finished clip is waiting, so render first. Sources on disk (git-ignored):
 
+- `campaigns/mcoc/src` (gaming): ten approved videos. Unused: Top5, Nostalgia, Abilities, AnniversaryTrailer and three
+  creator clips.
+- `campaigns/chipsrips/src` (sports cards, YouTube only so far): three long videos and five shorts, two moments used.
+- `campaigns/laboratory/src/steve.mp4` (podcast): four moments used, see `clips.json`.
+- `campaigns/modi/src/modi.mp4` (comedy): one moment used.
+- `campaigns/akademiks/src` (streamer): eight clips, two used. This campaign does not take YouTube.
+- `campaigns/colorblind_audiotree/src/audiotree.mp4` (music): the used ranges are in `clips.json` and `plan.json`.
 - `campaigns/cloudgirl/src`: the whole folder. Used: Recording Song 1 at 3.8-16.2 s and 33.2-45.2 s, Singing Scene at
   44.1-56.1 s. The trailer, Meet Providence and the other booth videos are unused.
-- `campaigns/sega/src`: one street fight video, used 10.5-32 s. Dorian is downloading the rest of the folder into
-  `Documents` (zip files there).
+- `campaigns/sega/src`: one street fight video, used 10.5-32 s. The full folder is `sega.zip` (960 MB) in Downloads.
 - `campaigns/vicity/src`: two music videos. Used: Him Special 19-35.6 s and 98.6-115.6 s, Icyy 88-104.6 s and
   131.6-145.2 s.
 - `campaigns/codmz/src` (TikTok only for now): `trailer.mp4` is mostly used, `worldbuilder.mp4` 56-95 s and
