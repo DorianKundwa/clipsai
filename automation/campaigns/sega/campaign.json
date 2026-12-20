@@ -22,5 +22,12 @@
   ],
   "needs_ad": true,
   "banned_words": [],
-  "out_dir": "automation/campaigns/sega/out"
+  "out_dir": "automation/campaigns/sega/out",
+  "proof_required": "no",
+  "proof_details": "Nothing stated on the campaign page or in the brief.",
+  "budget": {
+    "left": 19877,
+    "total": 20000,
+    "checked_utc": "2026-12-20T17:30:00Z"
+  }
 }

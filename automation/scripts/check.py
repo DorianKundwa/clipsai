@@ -6,11 +6,12 @@ Checks the plan entry for that file against campaign.json: length range, audio r
 caption, banned words, the account allowed for the platform, and the ledger, which
 refuses any file whose hash was already posted anywhere.
 """
+import datetime as dt
 import json
 import subprocess
 import sys
 
-from common import accounts, campaign, ledger_rows, sha256
+from common import accounts, campaign, ledger_rows, now_utc, sha256
 
 START_MIN_VIEWS = 1000  # Dorian, 2026-12-19: start here, step up only when nothing fits the page
 
@@ -35,6 +36,19 @@ def genre_problem(cfg: dict, acct: "dict | None") -> "list[str]":
     return []
 
 
+def budget_problem(budget: "dict | None", now: str) -> "list[str]":
+    """Dorian, 2026-12-20: no clips for campaigns whose budget is almost used up. "left" is null for a shared prize pool."""
+    if not budget:
+        return ["no budget saved: read the campaign page, then run submissions.py budget <slug> <left> <total>"]
+    age = dt.datetime.fromisoformat(now.rstrip("Z")) - dt.datetime.fromisoformat(budget["checked_utc"].rstrip("Z"))
+    if age > dt.timedelta(hours=6):
+        return ["the saved budget is over 6 hours old: read the campaign page again"]
+    left = budget["left"]
+    if left is not None and (left < 500 or left < budget["total"] * 0.25):
+        return [f"budget almost used up: ${left:,.0f} of ${budget['total']:,.0f} left"]
+    return []
+
+
 def problems(slug: str, file_name: str) -> "list[str]":
     cfg, plan, out = campaign(slug)
     entry = next((p for p in plan if p["file"] == file_name), None)
@@ -55,6 +69,9 @@ def problems(slug: str, file_name: str) -> "list[str]":
         errs.append(f"{entry['account']} is not confirmed linked on Content Rewards")
 
     errs += genre_problem(cfg, acct)
+    errs += budget_problem(cfg.get("budget"), now_utc())
+    if not cfg.get("proof_required"):
+        errs.append("campaign.json does not say whether the campaign wants proof (proof_required)")
 
     duration, has_audio = probe(path)
     lo, hi = cfg.get("length_s", [0, 1e9])

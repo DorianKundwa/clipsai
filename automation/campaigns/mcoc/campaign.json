@@ -23,5 +23,12 @@
   ],
   "needs_ad": false,
   "banned_words": [],
-  "out_dir": "automation/campaigns/mcoc/out"
+  "out_dir": "automation/campaigns/mcoc/out",
+  "proof_required": "no",
+  "proof_details": "Nothing stated on the campaign page or in the brief.",
+  "budget": {
+    "left": 2316,
+    "total": 6000,
+    "checked_utc": "2026-12-20T17:30:00Z"
+  }
 }

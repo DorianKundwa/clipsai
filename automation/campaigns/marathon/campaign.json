@@ -30,5 +30,12 @@
     "for free"
   ],
   "out_dir": "automation/campaigns/marathon/out",
-  "layout": "blurfit"
+  "layout": "blurfit",
+  "proof_required": "no",
+  "proof_details": "Nothing stated on the campaign page or in the brief.",
+  "budget": {
+    "left": 634,
+    "total": 1543,
+    "checked_utc": "2026-12-20T17:30:00Z"
+  }
 }

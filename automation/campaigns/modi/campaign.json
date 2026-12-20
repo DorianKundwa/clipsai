@@ -26,5 +26,12 @@
   ],
   "needs_ad": true,
   "banned_words": [],
-  "out_dir": "automation/campaigns/modi/out"
+  "out_dir": "automation/campaigns/modi/out",
+  "proof_required": "no",
+  "proof_details": "Nothing stated on the campaign page or in the brief.",
+  "budget": {
+    "left": 909,
+    "total": 1000,
+    "checked_utc": "2026-12-20T17:30:00Z"
+  }
 }

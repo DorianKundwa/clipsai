@@ -23,5 +23,7 @@
   ],
   "needs_ad": false,
   "banned_words": [],
-  "out_dir": "outputs/mumford_stapleton_campaign"
+  "out_dir": "outputs/mumford_stapleton_campaign",
+  "proof_required": "yes",
+  "proof_details": "After 1,500 views, send a screen recording of that single video's analytics (watch time, view graphs, locations) to the analytics submission form channel."
 }

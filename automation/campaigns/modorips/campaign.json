@@ -27,5 +27,16 @@
     "free money",
     "guaranteed"
   ],
-  "out_dir": "automation/campaigns/modorips/out"
+  "out_dir": "automation/campaigns/modorips/out",
+  "proof_required": "yes",
+  "proof_details": "Submit video demographics when the clip hits the minimum payout.",
+  "budget": {
+    "left": 119677,
+    "total": 120000,
+    "checked_utc": "2026-12-20T17:30:00Z"
+  },
+  "min_views_by_platform": {
+    "tiktok": 1500,
+    "instagram": 1500
+  }
 }

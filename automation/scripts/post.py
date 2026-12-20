@@ -9,6 +9,7 @@ import subprocess
 import sys
 import time
 
+import submissions
 from check import problems
 from common import AUTO, ROOT, accounts, campaign, ledger_append, ledger_update, now_utc, sha256
 
@@ -85,11 +86,17 @@ def post_indiepost(acct, path, entry) -> str:
     return f"indiepost:{post_id}"
 
 
+def budget_text(budget: dict) -> str:
+    if budget["left"] is None:
+        return f"shared ${budget['total']:,.0f} pool"
+    return f"${budget['left']:,.0f} of ${budget['total']:,.0f}"
+
+
 def main(slug: str, file_name: str) -> None:
     errs = problems(slug, file_name)
     if errs:
         sys.exit("check failed:\n  " + "\n  ".join(errs))
-    _, plan, out = campaign(slug)
+    cfg, plan, out = campaign(slug)
     entry = next(p for p in plan if p["file"] == file_name)
     acct = accounts()[entry["account"]]
     path = out / file_name
@@ -97,12 +104,16 @@ def main(slug: str, file_name: str) -> None:
     url = post_youtube(acct, path, entry, cover) if acct["via"] == "repostflow" else post_indiepost(acct, path, entry)
     # Logged even when only an IndiePost id is known, so the hash check still blocks a re-post.
     ledger_append({"posted_at_utc": now_utc(), "campaign": slug, "file": file_name,
-                   "sha256": sha256(path), "account": entry["account"], "url": url})
+                   "sha256": sha256(path), "account": entry["account"], "url": url,
+                   "notes": entry.get("note", ""), "budget_left": budget_text(cfg["budget"]),
+                   "budget_checked_utc": cfg["budget"]["checked_utc"]})
+    submissions.build()
     print(url)
 
 
 if __name__ == "__main__":
     if sys.argv[1] == "--submitted":
         print("logged" if ledger_update(sys.argv[2], submitted_at_utc=now_utc()) else "url not in ledger")
+        submissions.build()
     else:
         main(sys.argv[1], sys.argv[2])

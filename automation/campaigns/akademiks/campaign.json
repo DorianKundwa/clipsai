@@ -24,5 +24,12 @@
   ],
   "needs_ad": true,
   "banned_words": [],
-  "out_dir": "automation/campaigns/akademiks/out"
+  "out_dir": "automation/campaigns/akademiks/out",
+  "proof_required": "on request",
+  "proof_details": "Keep the post analytics available for review.",
+  "budget": {
+    "left": 20000,
+    "total": 20000,
+    "checked_utc": "2026-12-20T17:30:00Z"
+  }
 }

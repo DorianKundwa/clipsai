@@ -29,5 +29,12 @@
     "odds",
     "betting"
   ],
-  "out_dir": "automation/campaigns/bkb/out"
+  "out_dir": "automation/campaigns/bkb/out",
+  "proof_required": "not checked",
+  "proof_details": "The campaign page says nothing; the PDF brief was not checked again for this.",
+  "budget": {
+    "left": 0,
+    "total": 2000,
+    "checked_utc": "2026-12-20T17:30:00Z"
+  }
 }

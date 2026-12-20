@@ -72,6 +72,17 @@ automation/
 - Keep posts public for the campaign's retention window.
 - Dorian has pre-approved posting and joining campaigns (2026-12-17).
 
+## Submission log
+
+`automation/SUBMISSIONS.csv` has one row per posted clip: campaign, page, link, post and submit times, proof needed and its
+status, view threshold, views, budget when checked, and notes. `post.py` rebuilds it, so do not edit it by hand.
+
+- Fill `proof_required` (`yes`, `no` or `on request`) and `proof_details` in `campaign.json` when setting up a campaign.
+- Save the budget with `python automation/scripts/submissions.py budget <slug> <left> <total>`. `check.py` refuses a clip when
+  the saved budget is over 6 hours old or almost used up. Set `left` to null by hand for a shared prize pool.
+- Use `submissions.py views <url> <count>` and `submissions.py proof <url>` for view counts and sent proof.
+- Put the reason for a replacement in the `note` field of the clip's `plan.json` entry.
+
 ## Posting schedule
 
 Content Rewards needs the link within 30 minutes of posting, so a clip is uploaded at its
@@ -156,6 +167,12 @@ The loop runs once a day, not continuously. Each run tries to use every account 
   is time to get the link before the 30-minute window closes.
 
 Dorian starts runs from the project chat since 2026-12-19; the 9 PM scheduled task is paused.
+
+Paused by Dorian on 2026-12-20 at 19:46 UTC+2, before anything was cut. Wait for their go before starting. Plan so far:
+The Laboratory is out ($248 left). Its replacement for the podcast pages is Mo Gawdat on Global Southing, already joined:
+https://contentrewards.com/c/campaigns/d19077f3-1249-4292-8cd8-efd0a01542bd ($2/1K, $3 minimum, so 1,500 views; $1,211 of
+$1,949 left). Clip only https://www.youtube.com/watch?v=Qi5IFEi1xrE, captions on, 10 s or longer, their logo in a corner for the
+whole clip (zip on the campaign page), @globalsouthing or the episode link in the caption. Akademiks ends on 2026-12-21.
 
 Next run: no finished clip is waiting, so render first. Sources on disk (git-ignored):
 

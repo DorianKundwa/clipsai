@@ -24,5 +24,12 @@
     "always check reddit",
     "don't waste your money"
   ],
-  "out_dir": "outputs/reddit_reviews_campaign"
+  "out_dir": "outputs/reddit_reviews_campaign",
+  "proof_required": "no",
+  "proof_details": "Nothing stated on the campaign page or in the brief.",
+  "budget": {
+    "left": 8891,
+    "total": 10500,
+    "checked_utc": "2026-12-20T17:30:00Z"
+  }
 }

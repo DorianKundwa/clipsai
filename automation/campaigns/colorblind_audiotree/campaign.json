@@ -23,5 +23,12 @@
   "out_dir": "outputs/colorblind_audiotree_campaign_v2",
   "genre": [
     "music"
-  ]
+  ],
+  "proof_required": "no",
+  "proof_details": "Nothing stated on the campaign page or in the brief.",
+  "budget": {
+    "left": null,
+    "total": 1000,
+    "checked_utc": "2026-12-20T17:30:00Z"
+  }
 }

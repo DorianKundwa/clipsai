@@ -8,7 +8,8 @@ from pathlib import Path
 AUTO = Path(__file__).resolve().parent.parent
 ROOT = AUTO.parent
 LEDGER = AUTO / "ledger.csv"
-FIELDS = ["posted_at_utc", "campaign", "file", "sha256", "account", "url", "submitted_at_utc", "views", "notes"]
+FIELDS = ["posted_at_utc", "campaign", "file", "sha256", "account", "url", "submitted_at_utc", "views", "notes",
+          "budget_left", "budget_checked_utc", "proof_sent_at_utc"]
 
 
 def now_utc() -> str:

@@ -26,5 +26,12 @@
   ],
   "needs_ad": true,
   "banned_words": [],
-  "out_dir": "automation/campaigns/chipsrips/out"
+  "out_dir": "automation/campaigns/chipsrips/out",
+  "proof_required": "no",
+  "proof_details": "Nothing stated on the campaign page or in the brief.",
+  "budget": {
+    "left": 1450,
+    "total": 2000,
+    "checked_utc": "2026-12-20T17:30:00Z"
+  }
 }
