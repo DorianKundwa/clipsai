@@ -23,7 +23,7 @@ Checked on 2026-12-19:
 | Campaign | Platforms | Min views | Result | id |
 |----------|-----------|-----------|--------|----|
 | Vi City - Music Video Clipping | TT, IG, YT | 2,000 | joined, posting on the music pages (step-up) | 7d797272-04cd-4b0e-9be7-1f9d05ea20e6 |
-| BKB Highlights - ASG Clips | TT, IG, YT | 1,000 | joined, posting; only $198 was left | 1753e992-020d-4224-81ab-503bc5a72516 |
+| BKB Highlights - ASG Clips | TT, IG, YT | 1,000 | do not use: budget almost gone, only $198 was left | 1753e992-020d-4224-81ab-503bc5a72516 |
 | Reddit Reviews - Clipping Culture | TT, IG, YT | 1,000 | new story kits on Frame.io, but the download needs a save dialog; last clip got 11 views | 2b32d783-7b45-40ac-b7aa-127f000e09fa |
 | Countdown NYE '26 - Artist Influence | TT, IG | 1,000 | not joined, brief not read, $1,798 left | 66e35ada-546a-4fb6-be9e-9974798c03f3 |
 | Will Clarke, EDC, John Summit & PAWSA | TT, IG | 1,000 | not joined, briefs not read | 508cacc7..., 816157c7..., 2d8e403b... |

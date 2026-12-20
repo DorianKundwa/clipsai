@@ -54,6 +54,9 @@ automation/
   Work it out per platform: minimum payout divided by the rate per view ($2.25 at $1.50/1K is 1,500 views). Put the
   highest result across the platforms we use in `min_views`. Over 1,000, `check.py` refuses the campaign unless
   `campaign.json` has a `step_up_reason` that says why nothing cheaper fitted.
+- **Skip campaigns whose budget is almost used up** (Dorian, 2026-12-20), so clips do not go unpaid. Read the Budget box on
+  the campaign page before cutting and again right before posting. Working limit: at least $500 and at least 25% of the
+  budget left. This also applies to replacements and step-ups.
 - **When a campaign has a problem, look for a replacement** that fits the rule above, instead of only skipping it.
   **When a campaign's clips get few views, switch to another one** (Dorian, 2026-12-19). Compare views per campaign in
   `ledger.csv` before cutting new clips.
@@ -161,7 +164,7 @@ Next run: no finished clip is waiting, so render first. Sources on disk (git-ign
   131.6-145.2 s.
 - `campaigns/codmz/src` (TikTok only for now): `trailer.mp4` is mostly used, `worldbuilder.mp4` 56-95 s and
   `fromtheward7.mp4` 200-234 s and 257-330 s are unused.
-- `campaigns/bkb/src`: spivey and angulo are unused (angulo has a lot of blood), but the budget is nearly gone.
+- `campaigns/bkb/src`: spivey and angulo are unused, but do not use BKB any more: its budget is nearly gone.
 - `campaigns/reddit/src`: the official story kit, saved by Dorian on 2026-12-19.
 
 Beast Games still said "Quota exceeded" on Google Drive on 2026-12-19. A file can answer a small range request and still
