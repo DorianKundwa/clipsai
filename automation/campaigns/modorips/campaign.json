@@ -31,12 +31,17 @@
   "proof_required": "yes",
   "proof_details": "Submit video demographics when the clip hits the minimum payout.",
   "budget": {
-    "left": 119677,
-    "total": 120000,
-    "checked_utc": "2026-12-20T17:30:00Z"
+    "left": 119337.38,
+    "total": 120000.0,
+    "checked_utc": "2026-12-21T19:49:35Z"
   },
   "min_views_by_platform": {
     "tiktok": 1500,
     "instagram": 1500
-  }
+  },
+  "genre": [
+    "general",
+    "entertainment"
+  ],
+  "step_up_reason": "2026-12-21: no general campaign workable at 1,000 views (ZURU Drive over download quota, LAUD needs draft approval, Dean Frost needs a dedicated fan page, Mad Honey needs voice-over); same niche as Chips Rips, which got 1,236 views on yt_humanexe"
 }

@@ -1,0 +1,22 @@
+{
+  "name": "Prospering Fortnite",
+  "genre": ["streamer", "gaming"],
+  "cr_campaign_id": "5dd14cc9-fb9f-4e96-8927-110e90f9e6ad",
+  "cr_url": "https://contentrewards.com/c/campaigns/5dd14cc9-fb9f-4e96-8927-110e90f9e6ad",
+  "brief_url": "",
+  "pay_per_1k": 1.0,
+  "min_views": 1500,
+  "step_up_reason": "2026-12-21: no streamer campaign workable at 1,000 views (Irubyana needs draft approval, Akademiks under 25% budget, Don's Raids pays $0.50/1K from YouTube VOD lists only)",
+  "budget": {"left": 607, "total": 2000, "checked_utc": "2026-12-21T20:18:35Z"},
+  "proof_required": "no",
+  "proof_details": "Nothing stated on the campaign page. 2% engagement and 40% Tier 1 needed for approval.",
+  "layout": "center",
+  "platforms": ["youtube", "tiktok", "instagram"],
+  "length_s": [10, 60],
+  "audio": "original",
+  "required_tags": ["@jprospering"],
+  "needs_ad": false,
+  "banned_words": [],
+  "notes": "Source: campaign Drive folder. Tag @jprospering (TikTok), @prosperingfn (IG), @TimeToProsperTv (YT).",
+  "out_dir": "automation/campaigns/prospering/out"
+}

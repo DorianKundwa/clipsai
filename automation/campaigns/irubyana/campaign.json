@@ -1,0 +1,21 @@
+{
+  "name": "Irubyana Twitch Clips",
+  "genre": ["streamer"],
+  "cr_campaign_id": "d8f10d9f-5207-4268-8069-b6da45a23b67",
+  "cr_url": "https://contentrewards.com/c/campaigns/d8f10d9f-5207-4268-8069-b6da45a23b67",
+  "brief_url": "",
+  "pay_per_1k": 1.0,
+  "min_views": 1000,
+  "budget": {"left": 1914.58, "total": 2000, "checked_utc": "2026-12-21T20:08:15Z"},
+  "proof_required": "no",
+  "proof_details": "Nothing stated on the campaign page.",
+  "layout": "blurfit",
+  "platforms": ["tiktok", "instagram", "youtube", "x"],
+  "length_s": [15, 60],
+  "audio": "original",
+  "required_tags": ["@Irubyana", "#irubyana", "#twitch"],
+  "needs_ad": false,
+  "banned_words": [],
+  "notes": "Source: Irubyana's own Twitch channel (clips/VODs). Short, high-energy 15-60 s. Skip suggestive party moments.",
+  "out_dir": "automation/campaigns/irubyana/out"
+}

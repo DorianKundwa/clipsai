@@ -1,44 +1,65 @@
 [
-  {
-    "src": "src/MCOC_Variants.mp4",
-    "start": 0,
-    "end": 46.4,
-    "hook": "How many of these\nhave you played?",
-    "out": "mcoc_01_variants.mp4"
-  },
-  {
-    "src": "src/MCOC_Hulk_Variants.mp4",
-    "start": 0,
-    "end": 42.9,
-    "hook": "Which Hulk are\nyou picking?",
-    "out": "mcoc_02_hulk.mp4"
-  },
-  {
-    "src": "src/MCOC_Unique_Characters.mp4",
-    "start": 0,
-    "end": 27.9,
-    "hook": "Bet you missed\nnumber 2",
-    "out": "mcoc_03_unique.mp4"
-  },
-  {
-    "src": "src/Top5Angle_Video1_MCOCChannel.mp4",
-    "start": 0,
-    "end": 39.2,
-    "hook": "Number 3 is\nJ. Jonah Jameson?!",
-    "out": "mcoc_04_top5.mp4"
-  },
-  {
-    "src": "src/NostalgiaAngle_Video1_MCOCChannel.mp4",
-    "start": 0,
-    "end": 47.2,
-    "hook": "Who else remembers\nplaying this?",
-    "out": "mcoc_05_nostalgia.mp4"
-  },
-  {
-    "src": "src/AbilitiesBroughtToLifeAngle_Video2_MCOCChannel.mp4",
-    "start": 0,
-    "end": 33.9,
-    "hook": "Knull's special attacks\ncame straight from the comics",
-    "out": "mcoc_06_knull.mp4"
-  }
+ {
+  "src": "src/MCOC_Variants.mp4",
+  "start": 0,
+  "end": 46.4,
+  "hook": "How many of these\nhave you played?",
+  "out": "mcoc_01_variants.mp4"
+ },
+ {
+  "src": "src/MCOC_Hulk_Variants.mp4",
+  "start": 0,
+  "end": 42.9,
+  "hook": "Which Hulk are\nyou picking?",
+  "out": "mcoc_02_hulk.mp4"
+ },
+ {
+  "src": "src/MCOC_Unique_Characters.mp4",
+  "start": 0,
+  "end": 27.9,
+  "hook": "Bet you missed\nnumber 2",
+  "out": "mcoc_03_unique.mp4"
+ },
+ {
+  "src": "src/Top5Angle_Video1_MCOCChannel.mp4",
+  "start": 0,
+  "end": 39.2,
+  "hook": "Number 3 is\nJ. Jonah Jameson?!",
+  "out": "mcoc_04_top5.mp4"
+ },
+ {
+  "src": "src/NostalgiaAngle_Video1_MCOCChannel.mp4",
+  "start": 0,
+  "end": 47.2,
+  "hook": "Who else remembers\nplaying this?",
+  "out": "mcoc_05_nostalgia.mp4"
+ },
+ {
+  "src": "src/AbilitiesBroughtToLifeAngle_Video2_MCOCChannel.mp4",
+  "start": 0,
+  "end": 33.9,
+  "hook": "Knull's special attacks\ncame straight from the comics",
+  "out": "mcoc_06_knull.mp4"
+ },
+ {
+  "src": "src/AnniversaryTrailer.mp4",
+  "start": 0,
+  "end": 45.2,
+  "hook": "Doctor Doom is\ncoming for MCOC",
+  "out": "mcoc_07_doom.mp4"
+ },
+ {
+  "src": "src/UGC_Clip1_Lagacy.mp4",
+  "start": 0,
+  "end": 58.0,
+  "hook": "Apocalypse is\nfinally getting buffed",
+  "out": "mcoc_08_apocalypse.mp4"
+ },
+ {
+  "src": "src/UGC_Clip2_Nick136.mp4",
+  "start": 0,
+  "end": 50.8,
+  "hook": "Their reaction to\n7-Star Hercules",
+  "out": "mcoc_09_hercules.mp4"
+ }
 ]

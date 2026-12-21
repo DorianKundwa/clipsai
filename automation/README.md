@@ -139,6 +139,16 @@ Each new account must be linked in Content Rewards Settings > Accounts before it
 
 New pages need no warm-up posts: every post is a campaign clip that gets submitted (Dorian, 2026-12-18).
 
+## Music pages (Dorian, 2026-12-20)
+
+If the music pages' clips get few views, move them to another music campaign and keep switching, run by
+run, until one gets views. Keep the genre match and the 1K-view rule with step-up. 2026-12-21: moved from
+Colorblind (0-342 views) to Allen Stone (yt_morninglyrics, yt_instrumental) and Santa Santana
+(yt_mellowmuse, yt_lyrics).
+
+Read the whole campaign page before posting: "Drafts require pre-approval" campaigns are skipped
+(Irubyana was posted once before this was seen and was not submitted).
+
 ## Daily run and cap
 
 The loop runs once a day, not continuously. Each run tries to use every account (Dorian, 2026-12-18).

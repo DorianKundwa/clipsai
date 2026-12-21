@@ -1,0 +1,58 @@
+[
+ {
+  "src": "src/d1.mp4",
+  "start": 0,
+  "end": 40.5,
+  "hook": "how is this\na live vocal",
+  "out": "allen_01_dreams.mp4",
+  "captions": [
+   [
+    0,
+    40.5,
+    "Allen Stone - Dreams (live)"
+   ]
+  ]
+ },
+ {
+  "src": "src/d2.mp4",
+  "start": 0,
+  "end": 30.3,
+  "hook": "POV: you just\ndiscovered Allen Stone",
+  "out": "allen_02_dreams.mp4",
+  "captions": [
+   [
+    0,
+    30.3,
+    "Allen Stone - Dreams (live)"
+   ]
+  ]
+ },
+ {
+  "src": "src/d3.mp4",
+  "start": 0,
+  "end": 59.0,
+  "hook": "they really don't\nsing like this anymore",
+  "out": "allen_03_dreams.mp4",
+  "captions": [
+   [
+    0,
+    59.0,
+    "Allen Stone - Dreams (live)"
+   ]
+  ]
+ },
+ {
+  "src": "src/d4.mp4",
+  "start": 0,
+  "end": 38.8,
+  "hook": "best live vocalist\nyou haven't heard yet",
+  "out": "allen_04_dreams.mp4",
+  "captions": [
+   [
+    0,
+    38.8,
+    "Allen Stone - Dreams (live)"
+   ]
+  ]
+ }
+]

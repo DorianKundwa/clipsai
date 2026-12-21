@@ -1,0 +1,6 @@
+[
+ {"src": "src/giving.mp4", "start": 0, "end": 38.4, "hook": "She handed out roses\nto drivers in traffic", "out": "iru_01_roses.mp4"},
+ {"src": "src/insane.mp4", "start": 0, "end": 43.6, "hook": "A live sax player\nat the party", "out": "iru_02_sax.mp4"},
+ {"src": "src/rainbow.mp4", "start": 0, "end": 30.0, "hook": "Live on stream\nwith Irubyana", "out": "iru_03_live.mp4"},
+ {"src": "src/first.mp4", "start": 0, "end": 30.0, "hook": "Halloween party\nlive on stream", "out": "iru_04_halloween.mp4"}
+]
