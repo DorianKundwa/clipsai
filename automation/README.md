@@ -159,6 +159,9 @@ The loop runs once a day, not continuously. Each run tries to use every account 
   `via` is not `none` (16 accounts on 2026-12-20). Never more than 1 post per account per run. Use as many campaigns
   as that takes, usually 4 to 6.
 - **No page ends a run empty.** When nothing at 1,000 views fits a page's genre, step up in views, never out of genre.
+- **Report first (Dorian, 2026-12-22):** before every run, run `python automation/scripts/report.py`, read the
+  statuses on the Content Rewards Submissions page (approved, rejected, anything it asks for) and the totals on Earnings, and send Dorian that
+  report in the project chat, starting with any clip that needs analytics. Then start the run.
 - **Order:** post and submit the clips that are ready first. Then render and post clips for accounts that have none,
   until 00:30. Then render the next run's batch, matched to pages by the niche table.
 - **Per campaign:** respect the brief's limit on posts per video and per creator, and use a different moment for

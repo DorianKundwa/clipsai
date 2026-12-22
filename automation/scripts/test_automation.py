@@ -32,4 +32,10 @@ assert local("2026-12-20T23:30:00Z") == "2026-12-21 01:30" and local("2026-12-16
 assert proof_status("yes", "1500", 1500, "").startswith("DUE")
 assert proof_status("yes", "1499", 1500, "").startswith("not yet")
 assert proof_status("yes", "", 1500, "") == "views not checked yet"
+from report import report
+ROW = {"Campaign": "c", "Page": "p", "Post link": "u", "Proof details": "d", "Submitted (UTC+2)": "x",
+       "Views so far": "1600", "Views to get paid": 1500, "Proof status": "DUE: send analytics",
+       "Budget left when checked": "$1 of $2"}
+out = report([ROW, {**ROW, "Views so far": "", "Proof status": "views not checked yet"}])
+assert "Analytics to send: 1" in out and "c | 2 | 1600 | 1600 | 1 | 1 | $1 of $2" in out
 print("ok")
