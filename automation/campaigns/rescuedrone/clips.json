@@ -1,0 +1,26 @@
+[
+  {
+    "src": "src/mix_rescue.mp4",
+    "start": 0,
+    "end": 28.4,
+    "hook": "your drone is their only hope",
+    "out": "drone_01_rescue.mp4",
+    "crop": "1540:854:190:0"
+  },
+  {
+    "src": "src/mix_fire.mp4",
+    "start": 0,
+    "end": 32.1,
+    "hook": "firefighting, but you're a drone",
+    "out": "drone_02_fire.mp4",
+    "crop": "1540:854:190:0"
+  },
+  {
+    "src": "src/mix_fly.mp4",
+    "start": 0,
+    "end": 29.3,
+    "hook": "flying through a storm like this",
+    "out": "drone_03_storm.mp4",
+    "crop": "1540:854:190:0"
+  }
+]

@@ -23,8 +23,12 @@
   "proof_required": "no",
   "proof_details": "Nothing stated on the campaign page or in the brief.",
   "budget": {
-    "left": 21368,
+    "left": 19135,
     "total": 27333,
-    "checked_utc": "2026-12-20T17:30:00Z"
-  }
+    "checked_utc": "2026-12-22T12:09:45Z"
+  },
+  "genre": [
+    "entertainment",
+    "podcast"
+  ]
 }

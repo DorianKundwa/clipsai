@@ -1,0 +1,38 @@
+{
+  "name": "ClipFarm x Higgsfield (20VC podcast)",
+  "genre": [
+    "podcast"
+  ],
+  "cr_campaign_id": "1ccf8238-ca36-4ff3-a6d1-76956d865ada",
+  "cr_url": "https://contentrewards.com/c/campaigns/1ccf8238-ca36-4ff3-a6d1-76956d865ada",
+  "brief_url": "https://docs.google.com/document/d/1QSSHUWVnnPPe0Mtaltvq7IjM0RbgiCJiEDAIjuBGm9M",
+  "pay_per_1k": 1.0,
+  "min_views": 1000,
+  "layout": "blurfit",
+  "platforms": [
+    "youtube",
+    "instagram"
+  ],
+  "length_s": [
+    30,
+    60
+  ],
+  "audio": "original",
+  "required_tags": [
+    "@HiggsfieldAI",
+    "@20VC"
+  ],
+  "logo": "src/wm_white.png",
+  "logo_w": 640,
+  "logo_xy": "(W-w)/2:H*0.06",
+  "proof_required": "yes",
+  "proof_details": "Ticket with analytics after the clip hits minimum payout; 40%+ of views from US, UK, CA, AU.",
+  "budget": {
+    "left": 1896,
+    "total": 4000,
+    "checked_utc": "2026-12-22T12:09:45Z"
+  },
+  "out_dir": "automation/campaigns/higgsfield/out",
+  "banned_words": [],
+  "needs_ad": false
+}

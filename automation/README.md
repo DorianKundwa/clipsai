@@ -178,6 +178,10 @@ The loop runs once a day, not continuously. Each run tries to use every account 
 
 Dorian starts runs from the project chat since 2026-12-19; the 9 PM scheduled task is paused.
 
+Run of 2026-12-22 (afternoon): 16 clips posted and submitted, one per page. Music moved to Mumford & Sons, gaming to Rescue Drone Simulator,
+general pages to Dune Awakening (a step-up to 1,334 views). MCOC dropped (under 25% budget left), Chips Rips skipped (now a deposit-bonus 18+ promo).
+YouTube uploads for Lyrics and ur instrumental failed once on a DNS error and worked on retry.
+
 Run of 2026-12-20 evening (resumed at 22:09 UTC+2): 16 clips, one per page. The Laboratory was replaced by Mo Gawdat on
 Global Southing for the podcast pages: https://contentrewards.com/c/campaigns/d19077f3-1249-4292-8cd8-efd0a01542bd ($2/1K,
 1,500 views; $1,205 of $1,949 left). Clip only https://www.youtube.com/watch?v=Qi5IFEi1xrE, captions on, 10 s or longer, their

@@ -1,0 +1,101 @@
+[
+  {
+    "src": "src/Meet_Providence_Clip_9x16.mp4",
+    "start": 0,
+    "end": 42.0,
+    "hook": "meet Providence",
+    "out": "cloud_03_providence.mp4",
+    "layout": "blurfit",
+    "hook_y": 0.66
+  },
+  {
+    "src": "src/Faith_Delaney_Recording_Song_2.mp4",
+    "start": 0,
+    "end": 30.0,
+    "hook": "the voice behind Cloud Girl",
+    "out": "cloud_04_song.mp4",
+    "layout": "blurfit",
+    "captions": [
+      [
+        0.0,
+        0.54,
+        "I'm floating in the"
+      ],
+      [
+        0.54,
+        0.88,
+        "sky,"
+      ],
+      [
+        0.88,
+        2.6,
+        "a feeling of bliss"
+      ],
+      [
+        2.6,
+        3.87,
+        "is my oldest dream,"
+      ],
+      [
+        4.04,
+        5.55,
+        "and my deepest desire"
+      ],
+      [
+        9.66,
+        11.58,
+        "Never thought I would"
+      ],
+      [
+        11.58,
+        12.13,
+        "be,"
+      ],
+      [
+        12.24,
+        13.49,
+        "singing it"
+      ],
+      [
+        16.47,
+        17.73,
+        "in so strong I"
+      ],
+      [
+        17.73,
+        19.79,
+        "could almost forget how"
+      ],
+      [
+        19.79,
+        20.62,
+        "grumpy"
+      ],
+      [
+        24.34,
+        25.44,
+        "Now I'm like a"
+      ],
+      [
+        25.44,
+        25.99,
+        "bird,"
+      ],
+      [
+        26.16,
+        27.3,
+        "I'm darting on a"
+      ],
+      [
+        27.3,
+        29.4,
+        "mong the trees High"
+      ],
+      [
+        29.4,
+        30.0,
+        "high up,"
+      ]
+    ]
+  }
+]

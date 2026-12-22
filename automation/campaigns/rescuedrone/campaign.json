@@ -1,0 +1,35 @@
+{
+  "name": "Rescue Drone Simulator: Second Chance",
+  "genre": [
+    "gaming"
+  ],
+  "cr_campaign_id": "bca8247f-c57c-419f-bca6-e5e5f370653c",
+  "cr_url": "https://contentrewards.com/c/campaigns/bca8247f-c57c-419f-bca6-e5e5f370653c",
+  "brief_url": "https://app.notion.com/p/4368e335832381d7b1a4c16c5db1ba2b",
+  "pay_per_1k": 1.0,
+  "min_views": 1000,
+  "layout": "blurfit",
+  "platforms": [
+    "youtube",
+    "tiktok",
+    "instagram"
+  ],
+  "length_s": [
+    15,
+    60
+  ],
+  "audio": "original",
+  "required_tags": [
+    "Rescue Drone Simulator"
+  ],
+  "needs_ad": true,
+  "proof_required": "on request",
+  "proof_details": "40% of viewers from US, CA, UK, AU combined.",
+  "budget": {
+    "left": 997,
+    "total": 1000,
+    "checked_utc": "2026-12-22T12:09:45Z"
+  },
+  "out_dir": "automation/campaigns/rescuedrone/out",
+  "banned_words": []
+}

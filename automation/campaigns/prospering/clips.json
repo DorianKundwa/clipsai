@@ -1,1 +1,27 @@
-[{"src": "src/r5.mp4", "start": 0, "end": 30, "hook": "The whole lobby\nwanted them gone", "out": "pros_01_lobby.mp4"}]
+[
+  {
+    "src": "src/r5.mp4",
+    "start": 0,
+    "end": 30,
+    "hook": "The whole lobby\nwanted them gone",
+    "out": "pros_01_lobby.mp4"
+  },
+  {
+    "src": "src/r1.mp4",
+    "start": 0,
+    "end": 21.9,
+    "hook": "he had one shot left",
+    "out": "pros_02_onehit.mp4",
+    "layout": "blurfit",
+    "hook_y": 0.03
+  },
+  {
+    "src": "src/r2.mp4",
+    "start": 0,
+    "end": 20.5,
+    "hook": "watch his face at the end",
+    "out": "pros_03_reaction.mp4",
+    "layout": "blurfit",
+    "hook_y": 0.03
+  }
+]

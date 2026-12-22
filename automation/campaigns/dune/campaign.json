@@ -1,0 +1,40 @@
+{
+  "name": "ClipFarm x Dune: Awakening Wave 2",
+  "genre": [
+    "general",
+    "entertainment",
+    "gaming"
+  ],
+  "cr_campaign_id": "2f60ac08-22f0-4143-ac1d-6c63083eb2d0",
+  "cr_url": "https://contentrewards.com/c/campaigns/2f60ac08-22f0-4143-ac1d-6c63083eb2d0",
+  "brief_url": "https://docs.google.com/document/d/1bTEjpSRVIMTYKzetRgj3Uk2pUO3CxM9pPvyZQ9-lqJs",
+  "pay_per_1k": 1.5,
+  "min_views": 1334,
+  "step_up_reason": "2026-12-22: no general-page campaign usable at 1,000 views (ZURU pages need 10k followers, Mad Honey needs a voice-over and bio link, Paris Films needs approval, Samsung ends 23 Dec)",
+  "layout": "blurfit",
+  "platforms": [
+    "youtube",
+    "tiktok",
+    "instagram"
+  ],
+  "length_s": [
+    15,
+    60
+  ],
+  "audio": "original",
+  "required_tags": [
+    "Now up to 50% off. Blood and Ice expansion free.",
+    "#DuneAwakening",
+    "#BloodAndIce"
+  ],
+  "needs_ad": true,
+  "proof_required": "yes",
+  "proof_details": "Ticket with analytics once stats load; 50%+ of views from US, UK, CA, AU.",
+  "budget": {
+    "left": 20540,
+    "total": 22400,
+    "checked_utc": "2026-12-22T12:09:45Z"
+  },
+  "out_dir": "automation/campaigns/dune/out",
+  "banned_words": []
+}

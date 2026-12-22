@@ -1,0 +1,30 @@
+[
+  {
+    "src": "src/cma.mp4",
+    "start": 64.0,
+    "end": 86.0,
+    "hook": "wait for chris stapleton",
+    "out": "mum_09_enter.mp4"
+  },
+  {
+    "src": "src/cma.mp4",
+    "start": 98.0,
+    "end": 122.0,
+    "hook": "two voices. one stage.",
+    "out": "mum_10_two.mp4"
+  },
+  {
+    "src": "src/cma.mp4",
+    "start": 120.0,
+    "end": 146.0,
+    "hook": "then the horns hit",
+    "out": "mum_11_horns.mp4"
+  },
+  {
+    "src": "src/cma.mp4",
+    "start": 22.0,
+    "end": 46.0,
+    "hook": "london meets nashville",
+    "out": "mum_12_london.mp4"
+  }
+]
