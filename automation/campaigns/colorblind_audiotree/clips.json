@@ -75,5 +75,12 @@
     "end": 1160,
     "hook": "this voice\nin one take",
     "out": "v5_04_1134.mp4"
+  },
+  {
+    "src": "src/audiotree.mp4",
+    "start": 1300,
+    "end": 1326,
+    "hook": "no filter,\njust voice",
+    "out": "v6_01_1300.mp4"
   }
 ]

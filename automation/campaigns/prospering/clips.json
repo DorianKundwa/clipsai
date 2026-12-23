@@ -100,5 +100,12 @@
     "end": 50,
     "hook": "how it ends",
     "out": "pros_14_finish.mp4"
+  },
+  {
+    "src": "src/r20.mp4",
+    "start": 0,
+    "end": 30,
+    "hook": "he really\ntried that",
+    "out": "pros_15_clutch.mp4"
   }
 ]

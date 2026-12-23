@@ -46,5 +46,19 @@
     "hook": "search and rescue at night",
     "out": "drone_06_night.mp4",
     "crop": "1540:854:190:0"
+  },
+  {
+    "src": "src/mix_fire.mp4",
+    "start": 9,
+    "end": 30,
+    "hook": "fire from\nthe drone cam",
+    "out": "drone_07_blaze.mp4"
+  },
+  {
+    "src": "src/mix_rescue.mp4",
+    "start": 8,
+    "end": 28,
+    "hook": "find them\nin time",
+    "out": "drone_08_save.mp4"
   }
 ]

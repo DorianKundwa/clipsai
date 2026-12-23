@@ -27,8 +27,8 @@
   "proof_required": "no",
   "proof_details": "Nothing stated on the campaign page or in the brief.",
   "budget": {
-    "left": null,
-    "total": 1000,
-    "checked_utc": "2026-12-22T22:05:06Z"
+    "left": 1000.0,
+    "total": 1000.0,
+    "checked_utc": "2026-12-23T22:19:04Z"
   }
 }

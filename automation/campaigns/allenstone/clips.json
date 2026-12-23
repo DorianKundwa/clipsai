@@ -110,5 +110,12 @@
         "Allen Stone - Dreams (live)"
       ]
     ]
+  },
+  {
+    "src": "src/d3.mp4",
+    "start": 14,
+    "end": 42,
+    "hook": "listen to\nthat voice",
+    "out": "allen_09_voice.mp4"
   }
 ]

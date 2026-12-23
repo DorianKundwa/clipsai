@@ -92,5 +92,29 @@
     "hook": "everyone in\nthe room felt it",
     "out": "modo_12_crowd.mp4",
     "crop": "1620:1080:0:0"
+  },
+  {
+    "src": "src/modo_1080.mp4",
+    "start": 40,
+    "end": 54,
+    "hook": "wait for\nthe pull",
+    "crop": "1620:1080:0:0",
+    "out": "modo_13_reveal.mp4"
+  },
+  {
+    "src": "src/modo_1080.mp4",
+    "start": 92,
+    "end": 106,
+    "hook": "listen to\nthis room",
+    "crop": "1620:1080:0:0",
+    "out": "modo_14_loud.mp4"
+  },
+  {
+    "src": "src/modo_1080.mp4",
+    "start": 126,
+    "end": 142,
+    "hook": "this pull\nbroke them",
+    "crop": "1620:1080:0:0",
+    "out": "modo_15_hype.mp4"
   }
 ]

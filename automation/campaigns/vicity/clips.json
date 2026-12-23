@@ -90,5 +90,13 @@
     "hook": "the night half\nof this video",
     "out": "vicity_18_night.mp4",
     "crop": "1440:1080:240:0"
+  },
+  {
+    "src": "src/oioqaYWt2IY.mp4",
+    "start": 60,
+    "end": 77,
+    "hook": "that hook\nthough",
+    "crop": "1440:1080:240:0",
+    "out": "vicity_19_hook.mp4"
   }
 ]

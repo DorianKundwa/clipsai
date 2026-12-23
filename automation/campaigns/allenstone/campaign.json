@@ -9,9 +9,9 @@
   "pay_per_1k": 1.5,
   "min_views": 1000,
   "budget": {
-    "left": 608.52,
+    "left": 605.0,
     "total": 1100.0,
-    "checked_utc": "2026-12-23T12:10:59Z"
+    "checked_utc": "2026-12-23T22:19:03Z"
   },
   "proof_required": "yes",
   "proof_details": "After 2,000 views: screen-record video-level analytics (watch time, all view graphs, locations) and send to the analytics submission form channel.",

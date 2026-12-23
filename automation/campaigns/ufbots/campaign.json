@@ -39,8 +39,8 @@
   "proof_required": "no",
   "proof_details": "Nothing stated in the brief pages read.",
   "budget": {
-    "left": 1934.55,
-    "total": 5000,
-    "checked_utc": "2026-12-23T12:00:00Z"
+    "left": 1600.0,
+    "total": 5000.0,
+    "checked_utc": "2026-12-23T22:19:06Z"
   }
 }

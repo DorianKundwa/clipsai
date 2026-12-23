@@ -147,5 +147,20 @@
     "hook": "one more take",
     "out": "cloud_10_take.mp4",
     "layout": "blurfit"
+  },
+  {
+    "src": "src/Cloud_Girl_Trailer_9x16.mp4",
+    "start": 20,
+    "end": 48,
+    "hook": "a new one\nfor the kids",
+    "out": "cloud_11_trailer.mp4"
+  },
+  {
+    "src": "src/Faith_GIRL_Luc_Bossi.mp4",
+    "start": 30,
+    "end": 58,
+    "hook": "inside the\nrecording session",
+    "layout": "blurfit",
+    "out": "cloud_12_booth.mp4"
   }
 ]
