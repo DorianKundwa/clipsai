@@ -97,5 +97,23 @@
         "high up,"
       ]
     ]
+  },
+  {
+    "src": "src/Cloud_Girl_Providence_Singing_Scene.mp4",
+    "start": 0,
+    "end": 42,
+    "hook": "she sings above the clouds",
+    "out": "cloud_05_sing.mp4",
+    "layout": "blurfit",
+    "crop": "1920:800:0:140"
+  },
+  {
+    "src": "src/Cloud_Girl_Flying.mp4",
+    "start": 0,
+    "end": 20,
+    "hook": "flying without a permit",
+    "out": "cloud_06_chopper.mp4",
+    "layout": "blurfit",
+    "crop": "1920:800:0:140"
   }
 ]

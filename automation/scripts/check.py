@@ -49,6 +49,12 @@ def budget_problem(budget: "dict | None", now: str) -> "list[str]":
     return []
 
 
+def closed_problem(cfg: dict) -> "list[str]":
+    """A campaign can stay active and stop taking new clips (submissionsClosedAt in the campaign API)."""
+    at = cfg.get("submissions_closed")
+    return [f"campaign closed to new clips at {at}"] if at else []
+
+
 def problems(slug: str, file_name: str) -> "list[str]":
     cfg, plan, out = campaign(slug)
     entry = next((p for p in plan if p["file"] == file_name), None)
@@ -70,6 +76,7 @@ def problems(slug: str, file_name: str) -> "list[str]":
 
     errs += genre_problem(cfg, acct)
     errs += budget_problem(cfg.get("budget"), now_utc())
+    errs += closed_problem(cfg)
     if not cfg.get("proof_required"):
         errs.append("campaign.json does not say whether the campaign wants proof (proof_required)")
 

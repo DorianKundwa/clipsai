@@ -6,5 +6,13 @@
     "hook": "why did they go so narrow?",
     "out": "higgs_01_why.mp4",
     "hook_y": 0.17
+  },
+  {
+    "src": "src/h2.mp4",
+    "start": 0,
+    "end": 33.4,
+    "hook": "$30K on AI in a week",
+    "out": "higgs_02_spend.mp4",
+    "hook_y": 0.22
   }
 ]

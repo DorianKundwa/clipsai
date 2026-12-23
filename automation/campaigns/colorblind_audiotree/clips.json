@@ -47,5 +47,33 @@
     "end": 1003,
     "hook": "this part live\nhits different",
     "out": "v4_04_978.mp4"
+  },
+  {
+    "src": "src/audiotree.mp4",
+    "start": 442,
+    "end": 468,
+    "hook": "listen to him\nhold that note",
+    "out": "v5_01_442.mp4"
+  },
+  {
+    "src": "src/audiotree.mp4",
+    "start": 686,
+    "end": 712,
+    "hook": "the drums\ncome alive here",
+    "out": "v5_02_686.mp4"
+  },
+  {
+    "src": "src/audiotree.mp4",
+    "start": 756,
+    "end": 782,
+    "hook": "he means\nevery word",
+    "out": "v5_03_756.mp4"
+  },
+  {
+    "src": "src/audiotree.mp4",
+    "start": 1134,
+    "end": 1160,
+    "hook": "this voice\nin one take",
+    "out": "v5_04_1134.mp4"
   }
 ]

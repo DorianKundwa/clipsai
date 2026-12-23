@@ -31,10 +31,11 @@
   "proof_required": "yes",
   "proof_details": "Ticket with analytics once stats load; 50%+ of views from US, UK, CA, AU.",
   "budget": {
-    "left": 20540,
-    "total": 22400,
-    "checked_utc": "2026-12-22T12:09:45Z"
+    "left": 20472.74,
+    "total": 22400.0,
+    "checked_utc": "2026-12-22T23:00:51Z"
   },
   "out_dir": "automation/campaigns/dune/out",
-  "banned_words": []
+  "banned_words": [],
+  "submissions_closed": "2026-12-22T22:00:03Z"
 }

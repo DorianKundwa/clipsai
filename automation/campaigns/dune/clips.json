@@ -26,5 +26,33 @@
     "end": 128.0,
     "hook": "don't just watch Dune. play it",
     "out": "dune_04_raid.mp4"
+  },
+  {
+    "src": "src/building.mp4",
+    "start": 96,
+    "end": 126,
+    "hook": "build a fortress in the desert",
+    "out": "dune_05_base.mp4"
+  },
+  {
+    "src": "src/building.mp4",
+    "start": 116,
+    "end": 146,
+    "hook": "pick your ride on Arrakis",
+    "out": "dune_06_rides.mp4"
+  },
+  {
+    "src": "src/sandbox.mp4",
+    "start": 98,
+    "end": 128.5,
+    "hook": "abilities change every fight",
+    "out": "dune_07_abilities.mp4"
+  },
+  {
+    "src": "src/building.mp4",
+    "start": 192,
+    "end": 222,
+    "hook": "your base, block by block",
+    "out": "dune_08_blocks.mp4"
   }
 ]

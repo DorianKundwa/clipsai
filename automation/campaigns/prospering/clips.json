@@ -23,5 +23,26 @@
     "out": "pros_03_reaction.mp4",
     "layout": "blurfit",
     "hook_y": 0.03
+  },
+  {
+    "src": "src/r7.mp4",
+    "start": 0,
+    "end": 33,
+    "hook": "santa came\nwith a scope",
+    "out": "pros_06_santa.mp4"
+  },
+  {
+    "src": "src/r8.mp4",
+    "start": 0,
+    "end": 32.8,
+    "hook": "sniping from inside the storm",
+    "out": "pros_04_storm.mp4"
+  },
+  {
+    "src": "src/r9.mp4",
+    "start": 0,
+    "end": 21.5,
+    "hook": "8 HP and still pushing",
+    "out": "pros_05_lowhp.mp4"
   }
 ]

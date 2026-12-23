@@ -1,5 +1,5 @@
 """Run: python automation/scripts/test_automation.py"""
-from check import budget_problem, genre_problem
+from check import budget_problem, closed_problem, genre_problem
 from post import tiktok_url, workspace_for
 from submissions import local, proof_status
 
@@ -23,6 +23,7 @@ assert genre_problem({"genre": ["music"]}, MUSIC_PAGE) == []
 assert genre_problem({"genre": ["gaming"]}, MUSIC_PAGE)
 assert genre_problem({}, MUSIC_PAGE)
 NOW = "2026-12-20T18:00:00Z"
+assert closed_problem({}) == [] and closed_problem({"submissions_closed": "2026-12-22T22:00Z"})
 assert budget_problem({"left": 909, "total": 1000, "checked_utc": NOW}, NOW) == []
 assert budget_problem({"left": None, "total": 1000, "checked_utc": NOW}, NOW) == []
 for bad in (None, {"left": 248, "total": 1000, "checked_utc": NOW}, {"left": 600, "total": 6000, "checked_utc": NOW},

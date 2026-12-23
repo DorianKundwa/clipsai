@@ -22,5 +22,29 @@
     "hook": "flying through a storm like this",
     "out": "drone_03_storm.mp4",
     "crop": "1540:854:190:0"
+  },
+  {
+    "src": "src/katofire.mp4",
+    "start": 0,
+    "end": 18.8,
+    "hook": "can you beat this blaze?",
+    "out": "drone_04_blaze.mp4",
+    "crop": "1540:854:190:0"
+  },
+  {
+    "src": "src/mix_statue.mp4",
+    "start": 0,
+    "end": 26.5,
+    "hook": "flying past lady liberty",
+    "out": "drone_05_statue.mp4",
+    "crop": "1540:854:190:0"
+  },
+  {
+    "src": "src/mix_night.mp4",
+    "start": 0,
+    "end": 21.0,
+    "hook": "search and rescue at night",
+    "out": "drone_06_night.mp4",
+    "crop": "1540:854:190:0"
   }
 ]

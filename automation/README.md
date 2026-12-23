@@ -181,6 +181,11 @@ The loop runs once a day, not continuously. Each run tries to use every account 
 
 Dorian starts runs from the project chat since 2026-12-19; the 9 PM scheduled task is paused.
 
+Run of 2026-12-23 (1 to 2 AM UTC+2): 16 clips posted, 13 submitted. Dune closed to new clips an hour before posting,
+so its 3 YouTube clips cannot be submitted; its TikTok page got a Prospering clip instead. Music moved off Mumford & Sons
+back to Colorblind (no untried music campaign was postable). Before posting, check each campaign's `submissionsClosedAt`
+in the campaign API; when set, add `submissions_closed` to its campaign.json so check.py refuses its clips.
+
 Run of 2026-12-22 (afternoon): 16 clips posted and submitted, one per page. Music moved to Mumford & Sons, gaming to Rescue Drone Simulator,
 general pages to Dune Awakening (a step-up to 1,334 views). MCOC dropped (under 25% budget left), Chips Rips skipped (now a deposit-bonus 18+ promo).
 YouTube uploads for Lyrics and ur instrumental failed once on a DNS error and worked on retry.
