@@ -255,3 +255,10 @@ return an upload URL ... duplicate". Give the file a new name and remux it (`ffm
 
 Instagram through IndiePost took about 7 minutes per Reel that evening, so post Reels one after another and submit each
 as soon as it shows on the public profile.
+
+## Run notes: 2026-12-24 night (UTC+2)
+
+- 14 posted and submitted, first run of the one-clip test.
+- Tyr skipped: its brief asks for comments from a second account that the posting account answers (fake interest).
+- ZURU and Bunch O Balloons footage hit Google Drive "Quota exceeded"; retry next run.
+- The Content Rewards submit form preselects the newest TikTok or Instagram post even when it belongs to another campaign. Check the tiles before pressing Submit.
