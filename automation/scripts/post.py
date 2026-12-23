@@ -53,7 +53,7 @@ def recent_tiktoks(username: str) -> "list[str]":
 def post_indiepost(acct, path, entry) -> str:
     sys.path.insert(0, str(ROOT))
     from clipsai.config import load_env
-    from clipsai.publish.indiepost import IndiePostClient, extract_external_ids
+    from clipsai.publish.indiepost import IndiePostClient, IndiePostError, extract_external_ids
     from clipsai.publish.models import PlatformOptions
 
     load_env()
@@ -69,8 +69,13 @@ def post_indiepost(acct, path, entry) -> str:
     # IG/TT publish asynchronously; wait up to 10 minutes for the platform post id.
     # IndiePost returns externalPostId, not a URL, and TikTok ids can come back rounded,
     # so the Content Rewards submit dialog (which lists recent posts) is the reliable link source.
-    for _ in range(40):
-        got = client.get_post(post_id) if post_id else res
+    # Polls every 30s: the free plan allows 600 API requests a day.
+    for _ in range(20):
+        try:
+            got = client.get_post(post_id) if post_id else res
+        except IndiePostError as exc:  # already published, so the ledger must still record it
+            print(f"status check failed: {exc}", file=sys.stderr)
+            break
         posts = [p for g in [got] for p in (g.get("posts") or [])] if isinstance(got, dict) else []
         failed = [p.get("lastError") for p in posts if p.get("status") == "failed"]
         if failed:
@@ -82,7 +87,7 @@ def post_indiepost(acct, path, entry) -> str:
             if acct["platform"] == "youtube":
                 return f"https://youtube.com/shorts/{ids[0]}"
             return next((u for u in extract_external_ids(got) if u.startswith("http")), f"instagram:{ids[0]}")
-        time.sleep(15)
+        time.sleep(30)
     return f"indiepost:{post_id}"
 
 

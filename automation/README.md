@@ -186,6 +186,11 @@ so its 3 YouTube clips cannot be submitted; its TikTok page got a Prospering cli
 back to Colorblind (no untried music campaign was postable). Before posting, check each campaign's `submissionsClosedAt`
 in the campaign API; when set, add `submissions_closed` to its campaign.json so check.py refuses its clips.
 
+Run of 2026-12-23 (6 to 8 AM UTC+2): 16 clips posted, 15 submitted. CoD DMZ pays Instagram by follower country
+($0 under 100 followers), so its campaign.json now allows TikTok only; give ig_gamecutz another campaign. IndiePost's
+free plan allows 600 API requests a day (resets 10 AM UTC+2); the last post hit it after publishing. post.py now polls
+half as often and still logs the post when the status check fails.
+
 Run of 2026-12-22 (afternoon): 16 clips posted and submitted, one per page. Music moved to Mumford & Sons, gaming to Rescue Drone Simulator,
 general pages to Dune Awakening (a step-up to 1,334 views). MCOC dropped (under 25% budget left), Chips Rips skipped (now a deposit-bonus 18+ promo).
 YouTube uploads for Lyrics and ur instrumental failed once on a DNS error and worked on retry.

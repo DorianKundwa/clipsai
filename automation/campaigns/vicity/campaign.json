@@ -26,8 +26,11 @@
   "proof_required": "no",
   "proof_details": "Nothing stated on the campaign page or in the brief.",
   "budget": {
-    "left": 817,
-    "total": 1000,
-    "checked_utc": "2026-12-20T17:30:00Z"
-  }
+    "left": 816.74,
+    "total": 1000.0,
+    "checked_utc": "2026-12-23T04:32:24Z"
+  },
+  "genre": [
+    "music"
+  ]
 }

@@ -198,5 +198,21 @@
         "was the spread of all the\ndifferent things people liked"
       ]
     ]
+  },
+  {
+    "src": "src/trailer.mp4",
+    "start": 5,
+    "end": 25.8,
+    "hook": "DMZ is back",
+    "out": "codmz_07_extract.mp4",
+    "layout": "blurfit"
+  },
+  {
+    "src": "src/worldbuilder.mp4",
+    "start": 64,
+    "end": 94,
+    "hook": "the DMZ briefing",
+    "out": "codmz_08_intel.mp4",
+    "layout": "blurfit"
   }
 ]

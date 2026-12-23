@@ -44,5 +44,40 @@
     "end": 21.5,
     "hook": "8 HP and still pushing",
     "out": "pros_05_lowhp.mp4"
+  },
+  {
+    "src": "src/r15.mp4",
+    "start": 0,
+    "end": 45,
+    "hook": "one scope, whole city",
+    "out": "pros_07_scope.mp4"
+  },
+  {
+    "src": "src/r16.mp4",
+    "start": 0,
+    "end": 45,
+    "hook": "push him or wait?",
+    "out": "pros_08_tree.mp4"
+  },
+  {
+    "src": "src/r17.mp4",
+    "start": 0,
+    "end": 45,
+    "hook": "building the loadout",
+    "out": "pros_09_loadout.mp4"
+  },
+  {
+    "src": "src/r18.mp4",
+    "start": 0,
+    "end": 40,
+    "hook": "watch this route",
+    "out": "pros_10_drop.mp4"
+  },
+  {
+    "src": "src/r19.mp4",
+    "start": 0,
+    "end": 45,
+    "hook": "the truck getaway",
+    "out": "pros_11_truck.mp4"
   }
 ]

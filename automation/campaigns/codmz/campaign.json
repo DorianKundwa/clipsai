@@ -6,8 +6,7 @@
   "pay_per_1k": 2.0,
   "min_views": 1000,
   "platforms": [
-    "tiktok",
-    "instagram"
+    "tiktok"
   ],
   "length_s": [
     10,
@@ -28,8 +27,11 @@
   "proof_required": "no",
   "proof_details": "Nothing stated on the campaign page or in the brief.",
   "budget": {
-    "left": 14585,
-    "total": 17000,
-    "checked_utc": "2026-12-20T17:30:00Z"
-  }
+    "left": 8697.2,
+    "total": 17000.0,
+    "checked_utc": "2026-12-23T04:32:26Z"
+  },
+  "genre": [
+    "gaming"
+  ]
 }

@@ -31,9 +31,9 @@
   "proof_required": "yes",
   "proof_details": "Submit video demographics when the clip hits the minimum payout.",
   "budget": {
-    "left": 119337.38,
+    "left": 118799.29,
     "total": 120000.0,
-    "checked_utc": "2026-12-21T19:49:35Z"
+    "checked_utc": "2026-12-23T04:32:27Z"
   },
   "min_views_by_platform": {
     "tiktok": 1500,

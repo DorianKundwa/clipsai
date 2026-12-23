@@ -115,5 +115,21 @@
     "out": "cloud_06_chopper.mp4",
     "layout": "blurfit",
     "crop": "1920:800:0:140"
+  },
+  {
+    "src": "src/Cloud_Girl_Trailer_9x16.mp4",
+    "start": 0,
+    "end": 40,
+    "hook": "a girl made for the sky",
+    "out": "cloud_07_trailer.mp4",
+    "layout": "blurfit"
+  },
+  {
+    "src": "src/Faith_Delaney_Recording_Song_1.mp4",
+    "start": 0,
+    "end": 30,
+    "hook": "inside the recording booth",
+    "out": "cloud_08_booth.mp4",
+    "layout": "blurfit"
   }
 ]

@@ -58,5 +58,37 @@
         "Vi City - Icyy"
       ]
     ]
+  },
+  {
+    "src": "src/3ZJvmRAxCR0.mp4",
+    "start": 46,
+    "end": 63,
+    "hook": "press play\nafter midnight",
+    "out": "vicity_15_garage.mp4",
+    "crop": "1440:1080:240:0"
+  },
+  {
+    "src": "src/oioqaYWt2IY.mp4",
+    "start": 30,
+    "end": 47,
+    "hook": "pool day\nsoundtrack",
+    "out": "vicity_16_pool.mp4",
+    "crop": "1440:1080:240:0"
+  },
+  {
+    "src": "src/3ZJvmRAxCR0.mp4",
+    "start": 72,
+    "end": 89,
+    "hook": "this one is for\nlate walks home",
+    "out": "vicity_17_lights.mp4",
+    "crop": "1440:1080:240:0"
+  },
+  {
+    "src": "src/oioqaYWt2IY.mp4",
+    "start": 152,
+    "end": 169,
+    "hook": "the night half\nof this video",
+    "out": "vicity_18_night.mp4",
+    "crop": "1440:1080:240:0"
   }
 ]
