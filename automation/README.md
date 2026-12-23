@@ -49,6 +49,7 @@ automation/
 
 ## Standing rules
 
+- Pick campaigns by CPM (dorian, 2026-12-23): list open campaigns highest pay per 1K first and give each page the best-paying one it qualifies for (genre, followers, audience country, approval, budget, payout views at or near 1K).
 - **Every active page gets at least one clip in every run** (Dorian, 2026-12-19). Start with campaigns that pay at 1,000
   views or fewer. If none fits a page, raise the bar step by step (1,500, then 2,500, and so on) until one fits.
   Work it out per platform: minimum payout divided by the rate per view ($2.25 at $1.50/1K is 1,500 views). Put the
