@@ -19,7 +19,7 @@
     "src": "src/s5400.mp4",
     "start": 10,
     "end": 34,
-    "hook": "the team behind\nthe robot fights",
+    "hook": "the team behind\nUltimate Bots",
     "crop": "1350:1080:570:0",
     "out": "bots_03_round.mp4"
   },
@@ -27,7 +27,7 @@
     "src": "src/s9000.mp4",
     "start": 20,
     "end": 44,
-    "hook": "robot fight talk\nat TwitchCon",
+    "hook": "Ultimate Bots\nat TwitchCon",
     "crop": "1350:1080:570:0",
     "out": "bots_04_clash.mp4"
   }
