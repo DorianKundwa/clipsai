@@ -55,6 +55,19 @@ def closed_problem(cfg: dict) -> "list[str]":
     return [f"campaign closed to new clips at {at}"] if at else []
 
 
+def page_problem(key: str, acct: "dict | None", rows: "list[dict]", now: str) -> "list[str]":
+    """Test from 2026-12-23 (Dorian): one clip per page per day (UTC+2), and paused pages get none."""
+    def day(t: str) -> str:
+        return (dt.datetime.fromisoformat(t.rstrip("Z")) + dt.timedelta(hours=2)).date().isoformat()
+    errs = []
+    until = (acct or {}).get("paused_until")
+    if until and day(now) < until:
+        errs.append(f"{key} is paused until {until}")
+    if any(r["account"] == key and r["posted_at_utc"] and day(r["posted_at_utc"]) == day(now) for r in rows):
+        errs.append(f"{key} already has a clip today")
+    return errs
+
+
 def problems(slug: str, file_name: str) -> "list[str]":
     cfg, plan, out = campaign(slug)
     entry = next((p for p in plan if p["file"] == file_name), None)
@@ -77,6 +90,7 @@ def problems(slug: str, file_name: str) -> "list[str]":
     errs += genre_problem(cfg, acct)
     errs += budget_problem(cfg.get("budget"), now_utc())
     errs += closed_problem(cfg)
+    errs += page_problem(entry["account"], acct, ledger_rows(), now_utc())
     if not cfg.get("proof_required"):
         errs.append("campaign.json does not say whether the campaign wants proof (proof_required)")
 

@@ -49,6 +49,10 @@ automation/
 
 ## Standing rules
 
+- **Test from 2026-12-23 (dorian):** one clip per page per day (UTC+2). GameCutz Daily YouTube and TJRClips are paused
+  until 2026-12-31 (`paused_until` in `accounts.json`), so they are exempt from the every-page rule. Human EXE, 404 Funny
+  and MIAMI Boy get the gameplay and reaction campaigns. Each music channel gets a different artist, opening on the
+  strongest vocal moment. `check.py` enforces the daily limit and the pause. Compare views on 2026-12-31.
 - Pick campaigns by CPM (dorian, 2026-12-23): list open campaigns highest pay per 1K first and give each page the best-paying one it qualifies for (genre, followers, audience country, approval, budget, payout views at or near 1K).
 - **Every active page gets at least one clip in every run** (Dorian, 2026-12-19). Start with campaigns that pay at 1,000
   views or fewer. If none fits a page, raise the bar step by step (1,500, then 2,500, and so on) until one fits.

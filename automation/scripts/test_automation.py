@@ -1,5 +1,5 @@
 """Run: python automation/scripts/test_automation.py"""
-from check import budget_problem, closed_problem, genre_problem
+from check import budget_problem, closed_problem, genre_problem, page_problem
 from post import tiktok_url, workspace_for
 from submissions import local, proof_status
 
@@ -23,6 +23,11 @@ assert genre_problem({"genre": ["music"]}, MUSIC_PAGE) == []
 assert genre_problem({"genre": ["gaming"]}, MUSIC_PAGE)
 assert genre_problem({}, MUSIC_PAGE)
 NOW = "2026-12-20T18:00:00Z"
+POSTED = [{"account": "p", "posted_at_utc": "2026-12-19T23:00:00Z"}]
+assert page_problem("p", {}, POSTED, NOW) and not page_problem("q", {}, POSTED, NOW)  # 01:00 UTC+2 counts as the 20th
+assert not page_problem("p", {}, POSTED, "2026-12-20T23:00:00Z")
+assert page_problem("q", {"paused_until": "2026-12-31"}, [], NOW)
+assert not page_problem("q", {"paused_until": "2026-12-31"}, [], "2026-12-30T23:00:00Z")
 assert closed_problem({}) == [] and closed_problem({"submissions_closed": "2026-12-22T22:00Z"})
 assert budget_problem({"left": 909, "total": 1000, "checked_utc": NOW}, NOW) == []
 assert budget_problem({"left": None, "total": 1000, "checked_utc": NOW}, NOW) == []
