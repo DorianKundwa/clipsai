@@ -1,0 +1,18 @@
+[
+  {
+    "src": "src/s1800.mp4",
+    "start": 4,
+    "end": 26,
+    "hook": "a human is controlling\nthis robot live",
+    "out": "bots_01_boxing.mp4",
+    "crop": "1350:1080:570:0"
+  },
+  {
+    "src": "src/s1800.mp4",
+    "start": 46,
+    "end": 70,
+    "hook": "this robot's\nfootwork is unreal",
+    "out": "bots_02_footwork.mp4",
+    "crop": "1350:1080:570:0"
+  }
+]

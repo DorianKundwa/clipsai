@@ -76,5 +76,21 @@
     "hook": "hand them the mic\nafter a pull",
     "out": "modo_10_mic.mp4",
     "crop": "1620:1080:0:0"
+  },
+  {
+    "src": "src/modo_1080.mp4",
+    "start": 61.9,
+    "end": 73.8,
+    "hook": "yellow hoodie,\nfull volume",
+    "out": "modo_11_hoodie.mp4",
+    "crop": "1620:1080:0:0"
+  },
+  {
+    "src": "src/modo_1080.mp4",
+    "start": 88.2,
+    "end": 103.3,
+    "hook": "everyone in\nthe room felt it",
+    "out": "modo_12_crowd.mp4",
+    "crop": "1620:1080:0:0"
   }
 ]

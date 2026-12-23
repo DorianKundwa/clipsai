@@ -187,6 +187,12 @@ so its 3 YouTube clips cannot be submitted; its TikTok page got a Prospering cli
 back to Colorblind (no untried music campaign was postable). Before posting, check each campaign's `submissionsClosedAt`
 in the campaign API; when set, add `submissions_closed` to its campaign.json so check.py refuses its clips.
 
+Run of 2026-12-23 (afternoon, first CPM-ranked run): 16 clips posted and submitted. Added Ultimate Bots ($2,
+streamer TikToks; joined). Music moved to Allen Stone (the 22 December Mumford clips got 62 views in total).
+Clip Influence campaigns (ZURU, Bunch O Balloons, MINNEE, $2.50-3) need a 10,000-follower page or admin approval.
+Dorian asked for this run after the morning one, so each page got a third post that day. To rank by CPM, read
+`/api/campaign/campaigns/discover` (all pages) and drop applications, draft approval, sounds, face and link-in-bio.
+
 Run of 2026-12-23 (6 to 8 AM UTC+2): 16 clips posted, 15 submitted. CoD DMZ pays Instagram by follower country
 ($0 under 100 followers), so its campaign.json now allows TikTok only; give ig_gamecutz another campaign. IndiePost's
 free plan allows 600 API requests a day (resets 10 AM UTC+2); the last post hit it after publishing. post.py now polls

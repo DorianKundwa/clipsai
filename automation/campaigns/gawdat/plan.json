@@ -1,44 +1,51 @@
 [
- {
-  "file": "gawdat_01_vinyl.mp4",
-  "cover": "gawdat_01_vinyl_cover.jpg",
-  "account": "tt_podbites",
-  "title": "Mo Gawdat on why AI could do to software what CDs did to vinyl",
-  "caption": "Ex-Google X chief business officer Mo Gawdat on the replacement cycle coming for software.\nFull episode: @globalsouthing\n#mogawdat #ai #podcast #globalsouth #tech"
- },
- {
-  "file": "gawdat_02_problems.mp4",
-  "cover": "gawdat_02_problems_cover.jpg",
-  "account": "ig_podbites",
-  "title": "Mo Gawdat: some tech creates the problem it sells you",
-  "caption": "Mo Gawdat on building tech first and convincing people they need it later.\nFull episode on @globalsouthing\n#mogawdat #ai #podcast #globalsouth #startups"
- },
- {
-  "file": "gawdat_03_equalizer.mp4",
-  "cover": "gawdat_03_equalizer_cover.jpg",
-  "account": "yt_tjrclips",
-  "title": "Mo Gawdat: AI is the ultimate equalizer #shorts",
-  "caption": "Mo Gawdat on Global Southing: AI as the ultimate democracy of intelligence.\nFull episode: https://www.youtube.com/watch?v=Qi5IFEi1xrE\n@globalsouthing #mogawdat #ai #podcast #globalsouth #shorts"
- },
- {
-  "file": "gawdat_04_deepseek.mp4",
-  "cover": "gawdat_04_deepseek_cover.jpg",
-  "account": "tt_podbites",
-  "title": "Mo Gawdat on Stargate vs DeepSeek",
-  "caption": "Ex-Google X chief business officer Mo Gawdat on the $500 billion Stargate deal and DeepSeek two weeks later.\nFull episode: @globalsouthing\n#mogawdat #ai #deepseek #podcast #globalsouth"
- },
- {
-  "file": "gawdat_05_office.mp4",
-  "cover": "gawdat_05_office_cover.jpg",
-  "account": "ig_podbites",
-  "title": "Mo Gawdat: a national office suite, free for everyone",
-  "caption": "Mo Gawdat on why a nation could build its own office software and give it away free.\nFull episode on @globalsouthing\n#mogawdat #ai #podcast #globalsouth #tech"
- },
- {
-  "file": "gawdat_06_math.mp4",
-  "cover": "gawdat_06_math_cover.jpg",
-  "account": "yt_tjrclips",
-  "title": "Mo Gawdat: replacing workers with AI, the math doesn't add up #shorts",
-  "caption": "Mo Gawdat on Global Southing: if AI takes the jobs, who pays the $5 trillion?\nFull episode: https://www.youtube.com/watch?v=Qi5IFEi1xrE\n@globalsouthing #mogawdat #ai #jobs #podcast #shorts"
- }
+  {
+    "file": "gawdat_01_vinyl.mp4",
+    "cover": "gawdat_01_vinyl_cover.jpg",
+    "account": "tt_podbites",
+    "title": "Mo Gawdat on why AI could do to software what CDs did to vinyl",
+    "caption": "Ex-Google X chief business officer Mo Gawdat on the replacement cycle coming for software.\nFull episode: @globalsouthing\n#mogawdat #ai #podcast #globalsouth #tech"
+  },
+  {
+    "file": "gawdat_02_problems.mp4",
+    "cover": "gawdat_02_problems_cover.jpg",
+    "account": "ig_podbites",
+    "title": "Mo Gawdat: some tech creates the problem it sells you",
+    "caption": "Mo Gawdat on building tech first and convincing people they need it later.\nFull episode on @globalsouthing\n#mogawdat #ai #podcast #globalsouth #startups"
+  },
+  {
+    "file": "gawdat_03_equalizer.mp4",
+    "cover": "gawdat_03_equalizer_cover.jpg",
+    "account": "yt_tjrclips",
+    "title": "Mo Gawdat: AI is the ultimate equalizer #shorts",
+    "caption": "Mo Gawdat on Global Southing: AI as the ultimate democracy of intelligence.\nFull episode: https://www.youtube.com/watch?v=Qi5IFEi1xrE\n@globalsouthing #mogawdat #ai #podcast #globalsouth #shorts"
+  },
+  {
+    "file": "gawdat_04_deepseek.mp4",
+    "cover": "gawdat_04_deepseek_cover.jpg",
+    "account": "tt_podbites",
+    "title": "Mo Gawdat on Stargate vs DeepSeek",
+    "caption": "Ex-Google X chief business officer Mo Gawdat on the $500 billion Stargate deal and DeepSeek two weeks later.\nFull episode: @globalsouthing\n#mogawdat #ai #deepseek #podcast #globalsouth"
+  },
+  {
+    "file": "gawdat_05_office.mp4",
+    "cover": "gawdat_05_office_cover.jpg",
+    "account": "ig_podbites",
+    "title": "Mo Gawdat: a national office suite, free for everyone",
+    "caption": "Mo Gawdat on why a nation could build its own office software and give it away free.\nFull episode on @globalsouthing\n#mogawdat #ai #podcast #globalsouth #tech"
+  },
+  {
+    "file": "gawdat_06_math.mp4",
+    "cover": "gawdat_06_math_cover.jpg",
+    "account": "yt_tjrclips",
+    "title": "Mo Gawdat: replacing workers with AI, the math doesn't add up #shorts",
+    "caption": "Mo Gawdat on Global Southing: if AI takes the jobs, who pays the $5 trillion?\nFull episode: https://www.youtube.com/watch?v=Qi5IFEi1xrE\n@globalsouthing #mogawdat #ai #jobs #podcast #shorts"
+  },
+  {
+    "file": "gawdat_07_race.mp4",
+    "cover": "gawdat_07_race_cover.jpg",
+    "account": "yt_tjrclips",
+    "title": "Mo Gawdat: how China plays the AI race #shorts",
+    "caption": "Mo Gawdat on Global Southing: China is not trying to win the frontier model race.\nFull episode: https://www.youtube.com/watch?v=Qi5IFEi1xrE\n@globalsouthing #mogawdat #ai #china #podcast #shorts"
+  }
 ]

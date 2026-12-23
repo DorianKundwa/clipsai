@@ -79,5 +79,26 @@
     "end": 45,
     "hook": "the truck getaway",
     "out": "pros_11_truck.mp4"
+  },
+  {
+    "src": "src/r3.mp4",
+    "start": 0,
+    "end": 20.9,
+    "hook": "no way this\nworked",
+    "out": "pros_12_gg.mp4"
+  },
+  {
+    "src": "src/r6.mp4",
+    "start": 0,
+    "end": 25,
+    "hook": "watch the\nset up",
+    "out": "pros_13_start.mp4"
+  },
+  {
+    "src": "src/r6.mp4",
+    "start": 25,
+    "end": 50,
+    "hook": "how it ends",
+    "out": "pros_14_finish.mp4"
   }
 ]

@@ -131,5 +131,21 @@
     "hook": "inside the recording booth",
     "out": "cloud_08_booth.mp4",
     "layout": "blurfit"
+  },
+  {
+    "src": "src/Faith_Delaney_GIRL_Luc_Bossi.mp4",
+    "start": 0,
+    "end": 30,
+    "hook": "recording the\nsong for the film",
+    "out": "cloud_09_song.mp4",
+    "layout": "blurfit"
+  },
+  {
+    "src": "src/Faith_recording_4_Luc_Bossi.mp4",
+    "start": 0,
+    "end": 30,
+    "hook": "one more take",
+    "out": "cloud_10_take.mp4",
+    "layout": "blurfit"
   }
 ]

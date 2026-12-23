@@ -214,5 +214,13 @@
     "hook": "the DMZ briefing",
     "out": "codmz_08_intel.mp4",
     "layout": "blurfit"
+  },
+  {
+    "src": "src/fromtheward7.mp4",
+    "start": 257.5,
+    "end": 287,
+    "hook": "the devs on DMZ",
+    "out": "codmz_09_devs.mp4",
+    "layout": "blurfit"
   }
 ]

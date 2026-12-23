@@ -13,5 +13,12 @@
     "end": 56,
     "hook": "one against\nthe whole dock",
     "out": "sega_02_crowd.mp4"
+  },
+  {
+    "src": "src/random_street_fight_1.mp4",
+    "start": 56.2,
+    "end": 76.5,
+    "hook": "after the\nstreet fight",
+    "out": "sega_03_after.mp4"
   }
 ]
