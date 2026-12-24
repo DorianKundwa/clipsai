@@ -8,6 +8,7 @@ refuses any file whose hash was already posted anywhere.
 """
 import datetime as dt
 import json
+import os
 import subprocess
 import sys
 
@@ -63,7 +64,8 @@ def page_problem(key: str, acct: "dict | None", rows: "list[dict]", now: str) ->
     until = (acct or {}).get("paused_until")
     if until and day(now) < until:
         errs.append(f"{key} is paused until {until}")
-    if any(r["account"] == key and r["posted_at_utc"] and day(r["posted_at_utc"]) == day(now) for r in rows):
+    # Dorian, 2026-12-24 ("losen the daily limit"): EXTRA_CLIP_DAY=YYYY-MM-DD allows a second clip on that day only
+    if os.environ.get("EXTRA_CLIP_DAY") != day(now) and any(r["account"] == key and r["posted_at_utc"] and day(r["posted_at_utc"]) == day(now) for r in rows):
         errs.append(f"{key} already has a clip today")
     return errs
 
