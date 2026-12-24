@@ -114,5 +114,12 @@
     "end": 21,
     "hook": "too\nconfident?",
     "out": "pros_16_push.mp4"
+  },
+  {
+    "src": "src/r18.mp4",
+    "start": 40,
+    "end": 62,
+    "hook": "did he really\njust do that?",
+    "out": "pros_17_again.mp4"
   }
 ]

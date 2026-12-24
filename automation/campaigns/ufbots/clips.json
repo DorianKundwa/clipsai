@@ -46,5 +46,21 @@
     "hook": "a robot on\nthe show floor",
     "crop": "1350:1080:285:0",
     "out": "bots_06_floor.mp4"
+  },
+  {
+    "src": "src/s5400.mp4",
+    "start": 40,
+    "end": 64,
+    "hook": "the robot booth\nat TwitchCon",
+    "crop": "1350:1080:285:0",
+    "out": "bots_09_crowd.mp4"
+  },
+  {
+    "src": "src/s9000.mp4",
+    "start": 48,
+    "end": 72,
+    "hook": "meet the\nrobot crew",
+    "crop": "1350:1080:285:0",
+    "out": "bots_10_gloves.mp4"
   }
 ]

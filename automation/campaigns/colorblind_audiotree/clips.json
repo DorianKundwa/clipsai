@@ -89,5 +89,12 @@
     "end": 1446,
     "hook": "live and\nunpolished",
     "out": "v6_02_1420.mp4"
+  },
+  {
+    "src": "src/audiotree.mp4",
+    "start": 494,
+    "end": 520,
+    "hook": "no studio\ntricks",
+    "out": "v6_03_1520.mp4"
   }
 ]

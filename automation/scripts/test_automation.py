@@ -23,7 +23,8 @@ assert genre_problem({"genre": ["music"]}, MUSIC_PAGE) == []
 assert genre_problem({"genre": ["gaming"]}, MUSIC_PAGE)
 assert genre_problem({}, MUSIC_PAGE)
 NOW = "2026-12-20T18:00:00Z"
-POSTED = [{"account": "p", "posted_at_utc": "2026-12-19T23:00:00Z"}]
+POSTED = [{"account": "p", "posted_at_utc": "2026-12-19T23:00:00Z"}] * 3
+assert not page_problem("p", {}, POSTED[:2], NOW)
 assert page_problem("p", {}, POSTED, NOW) and not page_problem("q", {}, POSTED, NOW)  # 01:00 UTC+2 counts as the 20th
 assert not page_problem("p", {}, POSTED, "2026-12-20T23:00:00Z")
 assert page_problem("q", {"paused_until": "2026-12-31"}, [], NOW)

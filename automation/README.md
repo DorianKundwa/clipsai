@@ -49,7 +49,7 @@ automation/
 
 ## Standing rules
 
-- **Test from 2026-12-23 (dorian):** one clip per page per day (UTC+2). GameCutz Daily YouTube and TJRClips are paused
+- **From 2026-12-24 (dorian):** 3 runs a day, so 3 clips per page per day (UTC+2). This ends the one-clip test. GameCutz Daily YouTube and TJRClips are paused
   until 2026-12-31 (`paused_until` in `accounts.json`), so they are exempt from the every-page rule. Human EXE, 404 Funny
   and MIAMI Boy get the gameplay and reaction campaigns. Each music channel gets a different artist, opening on the
   strongest vocal moment. `check.py` enforces the daily limit and the pause. Compare views on 2026-12-31.
@@ -100,7 +100,7 @@ is CAT minus 7 hours.
 | B | 01:00-03:00 | 6-8 PM ET | US weekday evening, the most common Shorts and Reels peak |
 | C | Fri night into Sat, 23:00-02:00 | Fri 4-7 PM ET | strongest single Shorts window in SocialPilot's 301k-video study |
 
-- Up to 2 posts per account per day, at least 3 hours apart, in different slots.
+- 3 posts per account per day (dorian, 2026-12-24), at least 3 hours apart. Daily runs (UTC+2): 01:00, 14:00, 19:00.
 - TikTok does best on Saturday and Monday and worst on Wednesday (Buffer 2026).
 - Instagram does best on weekdays around 6 PM local and on Thursday mornings (Buffer 2026).
 - These are starting points. After a week, check each account's own analytics and move

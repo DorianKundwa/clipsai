@@ -26,5 +26,12 @@
     "end": 46.0,
     "hook": "london meets nashville",
     "out": "mum_12_london.mp4"
+  },
+  {
+    "src": "src/cma.mp4",
+    "start": 146,
+    "end": 170,
+    "hook": "two voices,\none stage",
+    "out": "mum_16_chorus.mp4"
   }
 ]

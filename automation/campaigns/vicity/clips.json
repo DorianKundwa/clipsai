@@ -106,5 +106,13 @@
     "hook": "this mood\nall night",
     "crop": "1440:1080:240:0",
     "out": "vicity_20_mood.mp4"
+  },
+  {
+    "src": "src/oioqaYWt2IY.mp4",
+    "start": 108,
+    "end": 127.5,
+    "hook": "play this\none late",
+    "crop": "1440:1080:240:0",
+    "out": "vicity_21_late.mp4"
   }
 ]

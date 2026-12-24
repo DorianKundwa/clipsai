@@ -81,5 +81,40 @@
     "end": 26,
     "hook": "look who is\nstill standing",
     "out": "drone_11_statue.mp4"
+  },
+  {
+    "src": "src/mix2_city.mp4",
+    "start": 0,
+    "end": 15.8,
+    "hook": "flying into\nthe storm",
+    "out": "drone_12_storm.mp4"
+  },
+  {
+    "src": "src/mix2_rescue.mp4",
+    "start": 0,
+    "end": 19.5,
+    "hook": "follow the\nradar",
+    "out": "drone_13_radar.mp4"
+  },
+  {
+    "src": "src/mix2_rain.mp4",
+    "start": 0,
+    "end": 16.8,
+    "hook": "rain will not\nstop us",
+    "out": "drone_14_rain.mp4"
+  },
+  {
+    "src": "src/mix2_rocks.mp4",
+    "start": 0,
+    "end": 18,
+    "hook": "mind the\nrocks",
+    "out": "drone_15_rocks.mp4"
+  },
+  {
+    "src": "src/mix_rescue.mp4",
+    "start": 3,
+    "end": 19,
+    "hook": "anyone\nout there?",
+    "out": "drone_16_search.mp4"
   }
 ]

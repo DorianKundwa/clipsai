@@ -124,5 +124,12 @@
     "end": 36,
     "hook": "soul, the\nold way",
     "out": "allen_10_soul.mp4"
+  },
+  {
+    "src": "src/d4.mp4",
+    "start": 6,
+    "end": 32,
+    "hook": "hear that\nvoice",
+    "out": "allen_11_live.mp4"
   }
 ]

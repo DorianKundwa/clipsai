@@ -8,7 +8,6 @@ refuses any file whose hash was already posted anywhere.
 """
 import datetime as dt
 import json
-import os
 import subprocess
 import sys
 
@@ -57,16 +56,15 @@ def closed_problem(cfg: dict) -> "list[str]":
 
 
 def page_problem(key: str, acct: "dict | None", rows: "list[dict]", now: str) -> "list[str]":
-    """Test from 2026-12-23 (Dorian): one clip per page per day (UTC+2), and paused pages get none."""
+    """Dorian: paused pages get no clips. From 2026-12-24: 3 runs, so 3 clips per page per day (UTC+2)."""
     def day(t: str) -> str:
         return (dt.datetime.fromisoformat(t.rstrip("Z")) + dt.timedelta(hours=2)).date().isoformat()
     errs = []
     until = (acct or {}).get("paused_until")
     if until and day(now) < until:
         errs.append(f"{key} is paused until {until}")
-    # Dorian, 2026-12-24 ("losen the daily limit"): EXTRA_CLIP_DAY=YYYY-MM-DD allows a second clip on that day only
-    if os.environ.get("EXTRA_CLIP_DAY") != day(now) and any(r["account"] == key and r["posted_at_utc"] and day(r["posted_at_utc"]) == day(now) for r in rows):
-        errs.append(f"{key} already has a clip today")
+    if sum(r["account"] == key and bool(r["posted_at_utc"]) and day(r["posted_at_utc"]) == day(now) for r in rows) >= 3:
+        errs.append(f"{key} already has 3 clips today")
     return errs
 
 

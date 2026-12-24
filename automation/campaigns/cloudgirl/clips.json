@@ -178,5 +178,21 @@
     "hook": "a first look at\nthis scene",
     "layout": "blurfit",
     "out": "cloud_14_song.mp4"
+  },
+  {
+    "src": "src/Meet_Providence_Clip_9x16.mp4",
+    "start": 42,
+    "end": 70,
+    "hook": "meet\nProvidence",
+    "layout": "blurfit",
+    "out": "cloud_15_meet.mp4"
+  },
+  {
+    "src": "src/Cloud_Girl_Trailer_9x16.mp4",
+    "start": 50,
+    "end": 78,
+    "hook": "look at\nthat face",
+    "layout": "blurfit",
+    "out": "cloud_16_trailer.mp4"
   }
 ]
