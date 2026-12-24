@@ -54,6 +54,7 @@ automation/
   and MIAMI Boy get the gameplay and reaction campaigns. Each music channel gets a different artist, opening on the
   strongest vocal moment. `check.py` enforces the daily limit and the pause. Compare views on 2026-12-31.
 - Pick campaigns by CPM (dorian, 2026-12-23): list open campaigns highest pay per 1K first and give each page the best-paying one it qualifies for (genre, followers, audience country, approval, budget, payout views at or near 1K).
+- **Captions and hashtags (dorian, 2026-12-24):** where the brief does not specify them, use search words that match the video type and audience, to reach a general audience. What the brief specifies, including required tags and `#ad`, stays as written.
 - **Every active page gets at least one clip in every run** (Dorian, 2026-12-19). Start with campaigns that pay at 1,000
   views or fewer. If none fits a page, raise the bar step by step (1,500, then 2,500, and so on) until one fits.
   Work it out per platform: minimum payout divided by the rate per view ($2.25 at $1.50/1K is 1,500 views). Put the
