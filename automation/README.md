@@ -257,6 +257,11 @@ return an upload URL ... duplicate". Give the file a new name and remux it (`ffm
 Instagram through IndiePost took about 7 minutes per Reel that evening, so post Reels one after another and submit each
 as soon as it shows on the public profile.
 
+## Run notes: 2026-12-25 01:00 (UTC+2)
+
+- Content Rewards was signed out in the built-in browser (it redirected to the login page), so nothing was
+  posted: a clip cannot be submitted without the sign-in. Views were refreshed (169 of 170 links).
+
 ## Run notes: 2026-12-24 night (UTC+2)
 
 - 14 posted and submitted, first run of the one-clip test.
