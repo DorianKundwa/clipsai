@@ -1,0 +1,39 @@
+{
+  "name": "OneState RP Mobile Game (US + Tier-1)",
+  "cr_campaign_id": "230962d1-0850-4b0f-8381-afcdaf42c1af",
+  "cr_url": "https://contentrewards.com/c/campaigns/230962d1-0850-4b0f-8381-afcdaf42c1af",
+  "brief_url": "https://ugcninja.notion.site/OneState-Tier-1-brief-December-26-Whop-431918452151800fb73bd0862e66ae4c",
+  "pay_per_1k": 2,
+  "min_views": 1000,
+  "platforms": [
+    "youtube",
+    "instagram",
+    "tiktok"
+  ],
+  "genre": [
+    "gaming",
+    "general"
+  ],
+  "length_s": [
+    8,
+    60
+  ],
+  "audio": "original",
+  "required_tags": [
+    "#onestatemove14",
+    "#OneState",
+    "ONESTATE19"
+  ],
+  "needs_ad": true,
+  "banned_words": [
+    "GTA"
+  ],
+  "out_dir": "automation/campaigns/onestate/out",
+  "proof_required": "no",
+  "proof_details": "Nothing stated in the brief. 40% of viewers must be Tier-1.",
+  "budget": {
+    "left": 900.0,
+    "total": 1000.0,
+    "checked_utc": "2026-12-24T10:28:56Z"
+  }
+}

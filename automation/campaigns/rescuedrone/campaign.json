@@ -1,7 +1,8 @@
 {
   "name": "Rescue Drone Simulator: Second Chance",
   "genre": [
-    "gaming"
+    "gaming",
+    "general"
   ],
   "cr_campaign_id": "bca8247f-c57c-419f-bca6-e5e5f370653c",
   "cr_url": "https://contentrewards.com/c/campaigns/bca8247f-c57c-419f-bca6-e5e5f370653c",
@@ -26,9 +27,9 @@
   "proof_required": "on request",
   "proof_details": "40% of viewers from US, CA, UK, AU combined.",
   "budget": {
-    "left": 993.0,
+    "left": 989.0,
     "total": 1000.0,
-    "checked_utc": "2026-12-23T22:19:07Z"
+    "checked_utc": "2026-12-24T10:29:06Z"
   },
   "out_dir": "automation/campaigns/rescuedrone/out",
   "banned_words": []

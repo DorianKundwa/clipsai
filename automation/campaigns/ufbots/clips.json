@@ -30,5 +30,21 @@
     "hook": "Ultimate Bots\nat TwitchCon",
     "crop": "1350:1080:570:0",
     "out": "bots_04_clash.mp4"
+  },
+  {
+    "src": "src/s12600.mp4",
+    "start": 18,
+    "end": 42,
+    "hook": "robot boxing\nwarm up",
+    "crop": "1350:1080:285:0",
+    "out": "bots_05_robot.mp4"
+  },
+  {
+    "src": "src/s19800.mp4",
+    "start": 20,
+    "end": 44,
+    "hook": "a robot on\nthe show floor",
+    "crop": "1350:1080:285:0",
+    "out": "bots_06_floor.mp4"
   }
 ]

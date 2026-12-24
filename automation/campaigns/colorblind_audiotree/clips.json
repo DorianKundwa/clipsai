@@ -82,5 +82,12 @@
     "end": 1326,
     "hook": "no filter,\njust voice",
     "out": "v6_01_1300.mp4"
+  },
+  {
+    "src": "src/audiotree.mp4",
+    "start": 1420,
+    "end": 1446,
+    "hook": "live and\nunpolished",
+    "out": "v6_02_1420.mp4"
   }
 ]

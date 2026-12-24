@@ -98,5 +98,13 @@
     "hook": "that hook\nthough",
     "crop": "1440:1080:240:0",
     "out": "vicity_19_hook.mp4"
+  },
+  {
+    "src": "src/3ZJvmRAxCR0.mp4",
+    "start": 116,
+    "end": 133,
+    "hook": "this mood\nall night",
+    "crop": "1440:1080:240:0",
+    "out": "vicity_20_mood.mp4"
   }
 ]

@@ -117,5 +117,12 @@
     "end": 42,
     "hook": "listen to\nthat voice",
     "out": "allen_09_voice.mp4"
+  },
+  {
+    "src": "src/d1.mp4",
+    "start": 8,
+    "end": 36,
+    "hook": "soul, the\nold way",
+    "out": "allen_10_soul.mp4"
   }
 ]

@@ -162,5 +162,21 @@
     "hook": "inside the\nrecording session",
     "layout": "blurfit",
     "out": "cloud_12_booth.mp4"
+  },
+  {
+    "src": "src/Cloud_Girl_Flying.mp4",
+    "start": 0,
+    "end": 30,
+    "hook": "she can\nactually fly",
+    "layout": "blurfit",
+    "out": "cloud_13_flying.mp4"
+  },
+  {
+    "src": "src/Cloud_Girl_Providence_Singing_Scene.mp4",
+    "start": 20,
+    "end": 50,
+    "hook": "a first look at\nthis scene",
+    "layout": "blurfit",
+    "out": "cloud_14_song.mp4"
   }
 ]

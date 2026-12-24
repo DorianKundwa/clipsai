@@ -60,5 +60,26 @@
     "end": 28,
     "hook": "find them\nin time",
     "out": "drone_08_save.mp4"
+  },
+  {
+    "src": "src/mix_fly.mp4",
+    "start": 7,
+    "end": 28,
+    "hook": "the city from\na rescue drone",
+    "out": "drone_09_city.mp4"
+  },
+  {
+    "src": "src/mix_night.mp4",
+    "start": 2,
+    "end": 21,
+    "hook": "night shift\nrescue",
+    "out": "drone_10_night.mp4"
+  },
+  {
+    "src": "src/mix_statue.mp4",
+    "start": 6,
+    "end": 26,
+    "hook": "look who is\nstill standing",
+    "out": "drone_11_statue.mp4"
   }
 ]
