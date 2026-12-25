@@ -271,6 +271,10 @@ as soon as it shows on the public profile.
 
 ## Brief check (2026-12-25)
 
+Standing rule, before any clip for a campaign: read the full brief and every linked page. Decide whether it suits our
+pages (minimum payout views, budget left, audience and engagement needs, hand work). Write its rules into the `brief`
+block and the private rules doc. If a rule is unclear or sources conflict, list it under `unresolved` and do not post.
+
 A campaign cannot be posted until `campaign.json` has a `brief` block listing every requirement from the full brief
 (see `scripts/brief.py`), re-read within the last 24 hours. `check.py`, which `post.py` runs before every upload,
 fails a clip that misses a tag, length or frame rate, or has a rule nobody confirmed (`confirmed` in the plan entry,

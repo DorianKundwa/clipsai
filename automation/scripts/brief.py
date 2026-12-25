@@ -6,6 +6,7 @@
           "min_fps": 60,
           "clip": {"banner": "promo banner on screen"},        # plan entry "confirmed": ["banner"]
           "page": {"bio_link": "Steam link in the bio"},        # accounts.json "confirmed": ["<slug>:bio_link"]
+          "unresolved": ["two sources disagree on X"],            # any entry blocks the campaign
           "after": ["submit analytics at 1,500 views"]}         # cannot be checked before posting
 
 A rule nobody has confirmed fails the clip.
@@ -21,6 +22,7 @@ def problems(slug, cfg, entry, acct, duration, fps, now) -> "list[str]":
     age = dt.datetime.fromisoformat(now.rstrip("Z")) - dt.datetime.fromisoformat(brief["read_utc"].rstrip("Z"))
     if age > dt.timedelta(hours=24):
         errs.append("the full brief was last read over 24 hours ago: read it again, briefs change")
+    errs += [f"unresolved rule, do not post until settled: {u}" for u in brief.get("unresolved", [])]
     platform = (acct or {}).get("platform")
     low = f"{entry.get('title', '')}\n{entry.get('caption', '')}".lower()
     errs += [f"missing {platform} tag {t}" for t in brief.get("platform_tags", {}).get(platform, []) if t.lower() not in low]
