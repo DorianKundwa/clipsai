@@ -35,5 +35,18 @@
     "left": 4937.0,
     "total": 12431.0,
     "checked_utc": "2026-12-25T14:07:19Z"
+  },
+  "brief": {
+    "read_utc": "2026-12-25T19:26:08Z",
+    "clip": {
+      "footage": "only footage from the campaign folder",
+      "text": "on-screen text on the clip",
+      "audio": "live audio only, no added music",
+      "once": "posted once per platform"
+    },
+    "after": [
+      "send video analytics at 1,500 views",
+      "0.9% engagement (0.8% Shorts)"
+    ]
   }
 }

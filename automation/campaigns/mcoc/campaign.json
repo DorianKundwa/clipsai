@@ -30,5 +30,34 @@
     "left": 1904.25,
     "total": 6000.0,
     "checked_utc": "2026-12-21T19:55:05Z"
+  },
+  "brief": {
+    "read_utc": "2026-12-25T19:26:08Z",
+    "length_s": {
+      "tiktok": [
+        15,
+        1000000000.0
+      ],
+      "instagram": [
+        15,
+        1000000000.0
+      ],
+      "youtube": [
+        30,
+        1000000000.0
+      ]
+    },
+    "clip": {
+      "footage": "only footage from the campaign folder",
+      "text": "on-screen text hook naming the game or caption does",
+      "audio": "original audio kept, no voiceover",
+      "pve": "no PvP angle or profanity"
+    },
+    "page": {
+      "gaming": "recent posts are mostly about games"
+    },
+    "after": [
+      "1% engagement"
+    ]
   }
 }

@@ -30,5 +30,12 @@
     "left": 1000.0,
     "total": 1000.0,
     "checked_utc": "2026-12-25T14:07:20Z"
+  },
+  "brief": {
+    "read_utc": "2026-12-25T19:26:08Z",
+    "clip": {
+      "footage": "only footage from the campaign folder",
+      "hook": "high energy hook"
+    }
   }
 }

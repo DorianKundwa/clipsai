@@ -20,13 +20,21 @@
   ],
   "audio": "original",
   "required_tags": [
-    "#onestatemove14",
     "#OneState",
-    "ONESTATE19"
+    "#SocialRolePlay",
+    "#onestatemove14",
+    "#fyp",
+    "#rp",
+    "#mobilegaming"
   ],
   "needs_ad": true,
   "banned_words": [
-    "GTA"
+    "GTA",
+    "redeem",
+    "$",
+    "reward",
+    "free cash",
+    "free money"
   ],
   "out_dir": "automation/campaigns/onestate/out",
   "proof_required": "no",
@@ -35,5 +43,19 @@
     "left": 854.0,
     "total": 1000.0,
     "checked_utc": "2026-12-25T14:07:15Z"
+  },
+  "brief": {
+    "read_utc": "2026-12-25T19:26:08Z",
+    "min_fps": 60,
+    "clip": {
+      "footage": "only footage from the campaign folder",
+      "banner": "animated promo code banner of the post's format on screen",
+      "logo": "new OneState logo on screen",
+      "clean": "no lag, loading screen, tutorial or bugs",
+      "no_money": "no rewards or money in on-screen text or voice"
+    },
+    "after": [
+      "40% US or Tier-1 viewers"
+    ]
   }
 }

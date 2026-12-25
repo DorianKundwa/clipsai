@@ -30,5 +30,17 @@
   "genre": [
     "entertainment",
     "podcast"
-  ]
+  ],
+  "brief": {
+    "read_utc": "2026-12-25T19:26:08Z",
+    "clip": {
+      "footage": "only footage from the campaign folder",
+      "end_card": "logos, titles and dates kept; trailer trims keep the end card",
+      "audio": "no added music, effects or voiceover",
+      "no_ai": "no AI edits"
+    },
+    "after": [
+      "40% US views, 0.2% engagement, likes visible, 30 days"
+    ]
+  }
 }

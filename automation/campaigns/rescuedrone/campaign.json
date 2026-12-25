@@ -22,7 +22,8 @@
   "audio": "original",
   "required_tags": [
     "Rescue Drone Simulator",
-    "@rescuedronesim"
+    "@rescuedronesim",
+    "#RescueDroneSimulator"
   ],
   "needs_ad": true,
   "proof_required": "on request",
@@ -34,5 +35,19 @@
   },
   "out_dir": "automation/campaigns/rescuedrone/out",
   "banned_words": [],
-  "notes": "Brief also asks for the Steam link in the account bio where supported; skip this campaign unless dorian sets it (2026-12-25)."
+  "notes": "Brief also asks for the Steam link in the account bio where supported; skip this campaign unless dorian sets it (2026-12-25).",
+  "brief": {
+    "read_utc": "2026-12-25T19:26:08Z",
+    "platform_tags": {},
+    "clip": {
+      "footage": "only footage from the campaign folder"
+    },
+    "page": {
+      "bio_link": "Steam page link in the account profile (where links are clickable)"
+    },
+    "after": [
+      "pin a question-and-reply comment",
+      "40% Tier 1 viewers"
+    ]
+  }
 }

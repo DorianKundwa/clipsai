@@ -45,4 +45,16 @@ ROW = {"Campaign": "c", "Page": "p", "Post link": "u", "Proof details": "d", "Su
        "Budget left when checked": "$1 of $2"}
 out = report([ROW, {**ROW, "Views so far": "", "Proof status": "views not checked yet"}])
 assert "Analytics to send: 1" in out and "c | 2 | 1600 | 1600 | 1 | 1 | $1 of $2" in out
+import brief
+from verify import wanted
+CFG = {"brief": {"read_utc": NOW, "platform_tags": {"instagram": ["@x"]}, "length_s": {"youtube": [30, 60]},
+                 "min_fps": 60, "clip": {"banner": "b"}, "page": {"bio": "p"}}}
+GOOD = {"caption": "@x hi", "confirmed": ["banner"]}
+IG = {"platform": "instagram", "confirmed": ["s:bio"]}
+assert brief.problems("s", CFG, GOOD, IG, 20, 60, NOW) == []
+assert len(brief.problems("s", CFG, {}, {"platform": "instagram"}, 20, 30, NOW)) == 4  # tag, fps, clip, page
+assert brief.problems("s", CFG, GOOD, {**IG, "platform": "youtube"}, 20, 60, NOW)  # too short for Shorts
+assert brief.problems("s", {}, GOOD, IG, 20, 60, NOW)
+assert brief.problems("s", CFG, GOOD, IG, 20, 60, "2026-12-22T00:00:00Z")  # stale
+assert wanted({"required_tags": ["#a"], "needs_ad": True, **CFG}, "instagram") == ["#a", "@x", "#ad"]
 print("ok")

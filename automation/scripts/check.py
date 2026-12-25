@@ -11,19 +11,22 @@ import json
 import subprocess
 import sys
 
+import brief
 from common import accounts, campaign, ledger_rows, now_utc, sha256
 
 START_MIN_VIEWS = 1000  # Dorian, 2026-12-19: start here, step up only when nothing fits the page
 
 
-def probe(path) -> "tuple[float, bool]":
+def probe(path) -> "tuple[float, bool, float]":
     out = subprocess.run(
-        ["ffprobe", "-v", "error", "-show_entries", "format=duration:stream=codec_type", "-of", "json", str(path)],
+        ["ffprobe", "-v", "error", "-show_entries", "format=duration:stream=codec_type,r_frame_rate", "-of", "json", str(path)],
         capture_output=True, text=True, check=True,
     ).stdout
     info = json.loads(out)
     has_audio = any(s.get("codec_type") == "audio" for s in info.get("streams", []))
-    return float(info["format"]["duration"]), has_audio
+    rate = next((s["r_frame_rate"] for s in info.get("streams", []) if s.get("codec_type") == "video"), "0/1")
+    num, den = rate.split("/")
+    return float(info["format"]["duration"]), has_audio, int(num) / max(int(den), 1)
 
 
 def genre_problem(cfg: dict, acct: "dict | None") -> "list[str]":
@@ -94,7 +97,8 @@ def problems(slug: str, file_name: str) -> "list[str]":
     if not cfg.get("proof_required"):
         errs.append("campaign.json does not say whether the campaign wants proof (proof_required)")
 
-    duration, has_audio = probe(path)
+    duration, has_audio, fps = probe(path)
+    errs += brief.problems(slug, cfg, entry, acct, duration, fps, now_utc())
     lo, hi = cfg.get("length_s", [0, 1e9])
     if not lo <= duration <= hi:
         errs.append(f"length {duration:.1f}s outside {lo}-{hi}s")

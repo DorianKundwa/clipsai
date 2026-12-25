@@ -268,3 +268,14 @@ as soon as it shows on the public profile.
 - Tyr skipped: its brief asks for comments from a second account that the posting account answers (fake interest).
 - ZURU and Bunch O Balloons footage hit Google Drive "Quota exceeded"; retry next run.
 - The Content Rewards submit form preselects the newest TikTok or Instagram post even when it belongs to another campaign. Check the tiles before pressing Submit.
+
+## Brief check (2026-12-25)
+
+A campaign cannot be posted until `campaign.json` has a `brief` block listing every requirement from the full brief
+(see `scripts/brief.py`), re-read within the last 24 hours. `check.py`, which `post.py` runs before every upload,
+fails a clip that misses a tag, length or frame rate, or has a rule nobody confirmed (`confirmed` in the plan entry,
+or in `accounts.json` for page rules such as a bio link). Confirm a rule only after looking at the clip or page.
+
+After posting and before submitting, run `python automation/scripts/verify.py <slug> <file> <url>`. It reads the
+live YouTube or TikTok caption. Instagram cannot be read without a sign-in: open the post in the browser.
+A page whose clip fails gets another qualifying campaign, or the report says why it was skipped.

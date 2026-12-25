@@ -32,5 +32,17 @@
   "needs_ad": false,
   "banned_words": [],
   "notes": "Approved Dropbox folder only (Dreams Live Solo Cutdowns). On-screen text required on every clip. Same clip once per platform.",
-  "out_dir": "automation/campaigns/allenstone/out"
+  "out_dir": "automation/campaigns/allenstone/out",
+  "brief": {
+    "read_utc": "2026-12-25T19:26:08Z",
+    "clip": {
+      "footage": "only footage from the campaign folder",
+      "text": "on-screen text on the clip, true to what is shown",
+      "once": "posted once per platform"
+    },
+    "after": [
+      "send video analytics at 2,000 views",
+      "0.9% engagement (0.8% Shorts)"
+    ]
+  }
 }

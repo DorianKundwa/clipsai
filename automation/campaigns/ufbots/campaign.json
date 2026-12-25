@@ -42,5 +42,14 @@
     "left": 1427.0,
     "total": 5000.0,
     "checked_utc": "2026-12-25T14:07:17Z"
+  },
+  "brief": {
+    "read_utc": "2026-12-25T19:26:08Z",
+    "clip": {
+      "footage": "only footage from the campaign folder",
+      "hook": "hook text on screen in the first 2 seconds",
+      "wording": "on-screen text and audio never say fight, battle, combat, brawl, war, UFC or MMA",
+      "edit": "an edit, not a raw stream chunk"
+    }
   }
 }

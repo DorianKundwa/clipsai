@@ -43,5 +43,23 @@
     "general",
     "entertainment"
   ],
-  "step_up_reason": "2026-12-21: no general campaign workable at 1,000 views (ZURU Drive over download quota, LAUD needs draft approval, Dean Frost needs a dedicated fan page, Mad Honey needs voice-over); same niche as Chips Rips, which got 1,236 views on yt_humanexe"
+  "step_up_reason": "2026-12-21: no general campaign workable at 1,000 views (ZURU Drive over download quota, LAUD needs draft approval, Dean Frost needs a dedicated fan page, Mad Honey needs voice-over); same niche as Chips Rips, which got 1,236 views on yt_humanexe",
+  "brief": {
+    "read_utc": "2026-12-25T19:26:08Z",
+    "platform_tags": {
+      "instagram": [
+        "@modorips"
+      ]
+    },
+    "clip": {
+      "footage": "only footage from the campaign folder",
+      "rip": "shows a card rip and the reaction",
+      "fresh": "clip, hook and caption not repeated"
+    },
+    "after": [
+      "send video demographics at min payout",
+      "open a Whop or Discord ticket for approval",
+      "0.5% engagement, likes visible, 30 days"
+    ]
+  }
 }

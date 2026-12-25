@@ -25,7 +25,8 @@
   "required_tags": [
     "Now up to 50% off. Blood and Ice expansion free.",
     "#DuneAwakening",
-    "#BloodAndIce"
+    "#BloodAndIce",
+    "#DunePartThree"
   ],
   "needs_ad": true,
   "proof_required": "yes",
@@ -37,5 +38,28 @@
   },
   "out_dir": "automation/campaigns/dune/out",
   "banned_words": [],
-  "submissions_closed": "2026-12-22T22:00:03Z"
+  "submissions_closed": "2026-12-22T22:00:03Z",
+  "brief": {
+    "read_utc": "2026-12-25T19:26:08Z",
+    "platform_tags": {
+      "tiktok": [
+        "@duneawakening"
+      ],
+      "instagram": [
+        "@duneawakening"
+      ],
+      "youtube": [
+        "@Funcom"
+      ]
+    },
+    "clip": {
+      "footage": "only footage from the campaign folder",
+      "start": "starts on a strong game moment, offer not in the first seconds",
+      "film": "official trailer footage under 30%, no spoilers"
+    },
+    "after": [
+      "send demographics at min payout",
+      "50% US/UK/CA/AU, 0.5% engagement"
+    ]
+  }
 }

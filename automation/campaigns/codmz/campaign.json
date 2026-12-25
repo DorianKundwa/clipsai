@@ -33,5 +33,18 @@
   },
   "genre": [
     "gaming"
-  ]
+  ],
+  "brief": {
+    "read_utc": "2026-12-25T19:26:08Z",
+    "clip": {
+      "footage": "only footage from the campaign folder",
+      "text": "on-screen text on the clip",
+      "ad_line": "#Ad on its own line as the first hashtag, at most 3 more, all about DMZ",
+      "no_music": "no added music or AI voice",
+      "no_endcard": "no end card or 'Early Access'"
+    },
+    "after": [
+      "0.5% engagement, likes visible, 30 days"
+    ]
+  }
 }

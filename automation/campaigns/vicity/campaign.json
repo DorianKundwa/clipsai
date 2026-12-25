@@ -32,5 +32,13 @@
   },
   "genre": [
     "music"
-  ]
+  ],
+  "brief": {
+    "read_utc": "2026-12-25T19:26:08Z",
+    "clip": {
+      "footage": "only footage from the campaign folder",
+      "audio": "original song clearly audible",
+      "fresh": "not an identical repeat of another clip"
+    }
+  }
 }
