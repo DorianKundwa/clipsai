@@ -285,3 +285,6 @@ or in `accounts.json` for page rules such as a bio link). Confirm a rule only af
 After posting and before submitting, run `python automation/scripts/verify.py <slug> <file> <url>`. It reads the
 live YouTube or TikTok caption. Instagram cannot be read without a sign-in: open the post in the browser.
 A page whose clip fails gets another qualifying campaign, or the report says why it was skipped.
+
+Submit within 30 minutes: Content Rewards refuses a post older than that. Upload one clip (or one short batch), read the
+caption back and submit it before uploading the next. Never upload a whole run first (2026-12-25: 8 clips lost).
