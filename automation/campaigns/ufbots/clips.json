@@ -78,5 +78,21 @@
     "hook": "robots at\nTwitchCon",
     "crop": "1350:1080:285:0",
     "out": "bots_12_show.mp4"
+  },
+  {
+    "src": "src/s1800.mp4",
+    "start": 66,
+    "end": 90,
+    "hook": "it actually\nmoves like that",
+    "crop": "1350:1080:285:0",
+    "out": "bots_13_step.mp4"
+  },
+  {
+    "src": "src/s12600.mp4",
+    "start": 46,
+    "end": 70,
+    "hook": "your next\nopponent",
+    "crop": "1350:1080:285:0",
+    "out": "bots_14_ring.mp4"
   }
 ]

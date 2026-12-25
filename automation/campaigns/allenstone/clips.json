@@ -138,5 +138,24 @@
     "end": 28,
     "hook": "real soul\nsinging",
     "out": "allen_12_dreams.mp4"
+  },
+  {
+    "src": "src/d3.mp4",
+    "start": 44,
+    "end": 60,
+    "hook": "Sunday morning\nsoul",
+    "captions": [
+      [
+        44,
+        51,
+        "your dreams"
+      ],
+      [
+        51,
+        57,
+        "oh, your dreams"
+      ]
+    ],
+    "out": "allen_13_dreams.mp4"
   }
 ]

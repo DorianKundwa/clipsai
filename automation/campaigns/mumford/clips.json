@@ -40,5 +40,12 @@
     "end": 188,
     "hook": "what a\nfinish",
     "out": "mum_17_encore.mp4"
+  },
+  {
+    "src": "src/cma.mp4",
+    "start": 46,
+    "end": 64,
+    "hook": "for the long\ndrive home",
+    "out": "mum_18_drive.mp4"
   }
 ]

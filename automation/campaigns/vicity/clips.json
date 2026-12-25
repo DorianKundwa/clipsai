@@ -122,5 +122,13 @@
     "hook": "night drive\nsong",
     "crop": "1440:1080:240:0",
     "out": "vicity_22_vibe.mp4"
+  },
+  {
+    "src": "src/3ZJvmRAxCR0.mp4",
+    "start": 6,
+    "end": 18.8,
+    "hook": "2 AM and still\nawake",
+    "crop": "1440:1080:240:0",
+    "out": "vicity_23_2am.mp4"
   }
 ]

@@ -128,5 +128,19 @@
     "end": 50,
     "hook": "way too\nclose",
     "out": "pros_18_close.mp4"
+  },
+  {
+    "src": "src/r36.mp4",
+    "start": 0,
+    "end": 30,
+    "hook": "sneaky mode\nactivated",
+    "out": "pros_19_tree.mp4"
+  },
+  {
+    "src": "src/r38.mp4",
+    "start": 0,
+    "end": 30,
+    "hook": "one more\nfight",
+    "out": "pros_20_storm.mp4"
   }
 ]

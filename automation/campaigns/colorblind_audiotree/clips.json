@@ -103,5 +103,12 @@
     "end": 614,
     "hook": "these vocals\nare live",
     "out": "v6_04_0590.mp4"
+  },
+  {
+    "src": "src/audiotree.mp4",
+    "start": 614,
+    "end": 636,
+    "hook": "for your 3 AM\nthoughts",
+    "out": "v6_05_0614.mp4"
   }
 ]
