@@ -132,5 +132,26 @@
     "hook": "best seat in\nthe house",
     "crop": "1620:1080:0:0",
     "out": "modo_14_cheer.mp4"
+  },
+  {
+    "src": "src/modo_1080.mp4",
+    "start": 44,
+    "end": 60,
+    "hook": "the whole\ntheater froze",
+    "out": "modo_19_froze.mp4"
+  },
+  {
+    "src": "src/modo_1080.mp4",
+    "start": 112,
+    "end": 128,
+    "hook": "that pull\nthough",
+    "out": "modo_20_pull.mp4"
+  },
+  {
+    "src": "src/modo_1080.mp4",
+    "start": 20,
+    "end": 36,
+    "hook": "one more\nrip",
+    "out": "modo_21_rip.mp4"
   }
 ]

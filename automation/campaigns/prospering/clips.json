@@ -142,5 +142,26 @@
     "end": 30,
     "hook": "one more\nfight",
     "out": "pros_20_storm.mp4"
+  },
+  {
+    "src": "src/r35.mp4",
+    "start": 0,
+    "end": 30,
+    "hook": "that glow\nthough",
+    "out": "pros_20_car.mp4"
+  },
+  {
+    "src": "src/r37.mp4",
+    "start": 0,
+    "end": 40,
+    "hook": "hiding behind\na tree",
+    "out": "pros_21_tree.mp4"
+  },
+  {
+    "src": "src/r40.mp4",
+    "start": 0,
+    "end": 40,
+    "hook": "he said that\nwas crazy",
+    "out": "pros_22_crazy.mp4"
   }
 ]

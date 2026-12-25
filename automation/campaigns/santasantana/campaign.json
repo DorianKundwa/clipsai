@@ -1,21 +1,47 @@
 {
   "name": "Santa Santana (Leave One Light On) Clips",
-  "genre": ["music"],
+  "genre": [
+    "music"
+  ],
   "cr_campaign_id": "2fcd372d-9f3e-45a5-81d7-0b7385442a7d",
   "cr_url": "https://contentrewards.com/c/campaigns/2fcd372d-9f3e-45a5-81d7-0b7385442a7d",
   "brief_url": "",
   "pay_per_1k": 1.5,
   "min_views": 1000,
-  "budget": {"left": 1130.31, "total": 1300, "checked_utc": "2026-12-21T19:34:04Z"},
+  "budget": {
+    "left": 708.0,
+    "total": 1300.0,
+    "checked_utc": "2026-12-25T20:48:29Z"
+  },
   "proof_required": "no",
   "proof_details": "Nothing stated on the campaign page.",
   "layout": "blurfit",
-  "platforms": ["youtube", "facebook", "tiktok"],
-  "length_s": [10, 60],
+  "platforms": [
+    "youtube",
+    "facebook",
+    "tiktok"
+  ],
+  "length_s": [
+    10,
+    60
+  ],
   "audio": "original",
-  "required_tags": ["Banana Santana", "Santa Santana"],
+  "required_tags": [
+    "Banana Santana",
+    "Santa Santana"
+  ],
   "needs_ad": true,
   "banned_words": [],
   "notes": "Only the Santa Santana song. Name artist and song in the caption, point to official YouTube/TikTok/bananasantana.com, disclose promo. Source: campaign mp4 + official music video F4_SqKdFx8Y.",
-  "out_dir": "automation/campaigns/santasantana/out"
+  "out_dir": "automation/campaigns/santasantana/out",
+  "brief": {
+    "read_utc": "2026-12-25T20:36:35Z",
+    "clip": {
+      "audio": "song audible, no other music",
+      "footage": "only the campaign video"
+    },
+    "after": [
+      "organic views only"
+    ]
+  }
 }

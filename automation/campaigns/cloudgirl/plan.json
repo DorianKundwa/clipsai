@@ -136,5 +136,31 @@
     "account": "ig_podbites",
     "title": "",
     "caption": "Meet the world of Cloud Girl, in theaters January 8. @vivakidsfilms #CloudGirl #animation #familymovie #newmovie #trailer"
+  },
+  {
+    "file": "cloud_21_born.mp4",
+    "cover": "cloud_21_born_cover.jpg",
+    "account": "tt_podbites",
+    "title": "",
+    "caption": "She was born for this. Cloud Girl, in theaters January 8! @vivakidsfilms #CloudGirl #animation #familymovie #newmovie #singing",
+    "confirmed": [
+      "footage",
+      "end_card",
+      "audio",
+      "no_ai"
+    ]
+  },
+  {
+    "file": "cloud_22_guess.mp4",
+    "cover": "cloud_22_guess_cover.jpg",
+    "account": "ig_podbites",
+    "title": "",
+    "caption": "Can you guess who she plays in Cloud Girl? Drop your guess in the comments! In theaters January 8! #CloudGirl #animation #familymovie #newmovie #singing",
+    "confirmed": [
+      "footage",
+      "end_card",
+      "audio",
+      "no_ai"
+    ]
   }
 ]

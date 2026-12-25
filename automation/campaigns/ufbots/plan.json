@@ -82,5 +82,31 @@
     "account": "tt_streamhighlights",
     "title": "",
     "caption": "Watching a robot get ready at TwitchCon. Follow @ufbots on Instagram #UltimateBots #robotboxing #robots #twitchcon #streamer"
+  },
+  {
+    "file": "bots_21_box.mp4",
+    "cover": "bots_21_box_cover.jpg",
+    "account": "tt_streamhighlights",
+    "title": "",
+    "caption": "Robot boxing is a real thing. Follow @ufbots on Instagram #UltimateBots #robots #robotics #tech",
+    "confirmed": [
+      "footage",
+      "hook",
+      "wording",
+      "edit"
+    ]
+  },
+  {
+    "file": "bots_22_gym.mp4",
+    "cover": "bots_22_gym_cover.jpg",
+    "account": "tt_xrwclipper",
+    "title": "",
+    "caption": "Inside a robot boxing gym. Follow @ufbots on Instagram #UltimateBots #robots #robotics #future",
+    "confirmed": [
+      "footage",
+      "hook",
+      "wording",
+      "edit"
+    ]
   }
 ]

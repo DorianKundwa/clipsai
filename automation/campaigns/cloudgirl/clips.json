@@ -226,5 +226,21 @@
     "hook": "family movie\nnight pick",
     "layout": "blurfit",
     "out": "cloud_20_meet.mp4"
+  },
+  {
+    "src": "src/Faith_Delaney_Recording_Song_2.mp4",
+    "start": 32,
+    "end": 50,
+    "hook": "she was born\nfor this",
+    "out": "cloud_21_born.mp4",
+    "layout": "blurfit"
+  },
+  {
+    "src": "src/Faith_recording_2_Luc_Bossi.mp4",
+    "start": 0,
+    "end": 14.5,
+    "hook": "guess who\nshe plays",
+    "out": "cloud_22_guess.mp4",
+    "layout": "blurfit"
   }
 ]

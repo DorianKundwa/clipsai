@@ -94,5 +94,19 @@
     "hook": "your next\nopponent",
     "crop": "1350:1080:285:0",
     "out": "bots_14_ring.mp4"
+  },
+  {
+    "src": "src/s16200.mp4",
+    "start": 10,
+    "end": 28,
+    "hook": "robot boxing,\nlive",
+    "out": "bots_21_box.mp4"
+  },
+  {
+    "src": "src/s19800.mp4",
+    "start": 0,
+    "end": 18,
+    "hook": "a gym for\nrobots",
+    "out": "bots_22_gym.mp4"
   }
 ]

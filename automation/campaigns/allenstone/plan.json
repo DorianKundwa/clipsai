@@ -89,5 +89,17 @@
     "account": "yt_instrumental",
     "title": "Sunday morning soul | Allen Stone #shorts",
     "caption": "Allen Stone, live.\n#Allenstone #soulmusic #livevocals #singer #newmusic #shorts"
+  },
+  {
+    "file": "allen_14_sleep.mp4",
+    "cover": "allen_14_sleep_cover.jpg",
+    "account": "yt_instrumental",
+    "title": "Can't sleep? Play this | Allen Stone #shorts",
+    "caption": "Allen Stone, live.\n#Allenstone #soulmusic #livevocals #singer #newmusic #shorts",
+    "confirmed": [
+      "footage",
+      "text",
+      "once"
+    ]
   }
 ]

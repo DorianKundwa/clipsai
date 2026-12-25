@@ -75,5 +75,18 @@
     "account": "yt_mellowmuse",
     "title": "For the long drive home | Mumford & Sons x Chris Stapleton #shorts",
     "caption": "Mumford & Sons with Chris Stapleton, live at the CMAs.\n#mumfordandsons #chrisstapleton #cmas #performance #countrymusic #folkrock #livemusic #shorts"
+  },
+  {
+    "file": "mum_19_voices.mp4",
+    "cover": "mum_19_voices_cover.jpg",
+    "account": "yt_mellowmuse",
+    "title": "Wait for the voices | Mumford & Sons x Chris Stapleton #shorts",
+    "caption": "Mumford & Sons with Chris Stapleton, live at the CMAs.\n#mumfordandsons #chrisstapleton #cmas #performance #countrymusic #folkrock #livemusic #shorts",
+    "confirmed": [
+      "footage",
+      "text",
+      "audio",
+      "once"
+    ]
   }
 ]
