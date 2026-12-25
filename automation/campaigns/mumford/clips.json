@@ -33,5 +33,12 @@
     "end": 170,
     "hook": "two voices,\none stage",
     "out": "mum_16_chorus.mp4"
+  },
+  {
+    "src": "src/cma.mp4",
+    "start": 168,
+    "end": 188,
+    "hook": "what a\nfinish",
+    "out": "mum_17_encore.mp4"
   }
 ]

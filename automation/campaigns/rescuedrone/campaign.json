@@ -27,9 +27,9 @@
   "proof_required": "on request",
   "proof_details": "40% of viewers from US, CA, UK, AU combined.",
   "budget": {
-    "left": 989.0,
+    "left": 986.0,
     "total": 1000.0,
-    "checked_utc": "2026-12-24T18:09:30Z"
+    "checked_utc": "2026-12-25T03:31:37Z"
   },
   "out_dir": "automation/campaigns/rescuedrone/out",
   "banned_words": []

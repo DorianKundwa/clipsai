@@ -114,5 +114,13 @@
     "hook": "play this\none late",
     "crop": "1440:1080:240:0",
     "out": "vicity_21_late.mp4"
+  },
+  {
+    "src": "src/oioqaYWt2IY.mp4",
+    "start": 169,
+    "end": 188.5,
+    "hook": "night drive\nsong",
+    "crop": "1440:1080:240:0",
+    "out": "vicity_22_vibe.mp4"
   }
 ]

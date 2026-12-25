@@ -194,5 +194,21 @@
     "hook": "look at\nthat face",
     "layout": "blurfit",
     "out": "cloud_16_trailer.mp4"
+  },
+  {
+    "src": "src/Faith_Delaney_Recording_Song_1.mp4",
+    "start": 30,
+    "end": 58,
+    "hook": "the voice\nbehind it",
+    "layout": "blurfit",
+    "out": "cloud_17_song.mp4"
+  },
+  {
+    "src": "src/Faith_recording_1_Luc_Bossi_Shortened.mp4",
+    "start": 0,
+    "end": 28,
+    "hook": "studio day",
+    "layout": "blurfit",
+    "out": "cloud_18_studio.mp4"
   }
 ]

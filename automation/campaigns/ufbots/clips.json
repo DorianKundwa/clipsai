@@ -62,5 +62,21 @@
     "hook": "meet the\nrobot crew",
     "crop": "1350:1080:285:0",
     "out": "bots_10_gloves.mp4"
+  },
+  {
+    "src": "src/s16200.mp4",
+    "start": 44,
+    "end": 68,
+    "hook": "would you step\nin the ring?",
+    "crop": "1350:1080:285:0",
+    "out": "bots_11_talk.mp4"
+  },
+  {
+    "src": "src/s19800.mp4",
+    "start": 44,
+    "end": 68,
+    "hook": "robots at\nTwitchCon",
+    "crop": "1350:1080:285:0",
+    "out": "bots_12_show.mp4"
   }
 ]

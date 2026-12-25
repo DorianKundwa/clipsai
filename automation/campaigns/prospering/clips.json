@@ -121,5 +121,12 @@
     "end": 62,
     "hook": "did he really\njust do that?",
     "out": "pros_17_again.mp4"
+  },
+  {
+    "src": "src/r7.mp4",
+    "start": 33,
+    "end": 50,
+    "hook": "way too\nclose",
+    "out": "pros_18_close.mp4"
   }
 ]
