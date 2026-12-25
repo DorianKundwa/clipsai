@@ -60,6 +60,11 @@
     "after": [
       "send demographics at min payout",
       "50% US/UK/CA/AU, 0.5% engagement"
+    ],
+    "dedicated": [
+      "gaming",
+      "film",
+      "meme"
     ]
   }
 }

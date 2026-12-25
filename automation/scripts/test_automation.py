@@ -57,5 +57,6 @@ assert brief.problems("s", CFG, GOOD, {**IG, "platform": "youtube"}, 20, 60, NOW
 assert brief.problems("s", {}, GOOD, IG, 20, 60, NOW)
 assert brief.problems("s", CFG, GOOD, IG, 20, 60, "2026-12-22T00:00:00Z")  # stale
 assert brief.problems("s", {"brief": {**CFG["brief"], "unresolved": ["x"]}}, GOOD, IG, 20, 60, NOW)
+assert brief.problems("s", {"brief": {**CFG["brief"], "dedicated": ["music"]}}, GOOD, {**IG, "fits": ["general"]}, 20, 60, NOW)
 assert wanted({"required_tags": ["#a"], "needs_ad": True, **CFG}, "instagram") == ["#a", "@x", "#ad"]
 print("ok")

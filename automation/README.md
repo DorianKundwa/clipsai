@@ -274,6 +274,8 @@ as soon as it shows on the public profile.
 Standing rule, before any clip for a campaign: read the full brief and every linked page. Decide whether it suits our
 pages (minimum payout views, budget left, audience and engagement needs, hand work). Write its rules into the `brief`
 block and the private rules doc. If a rule is unclear or sources conflict, list it under `unresolved` and do not post.
+If a brief needs a dedicated or theme page we do not have, list its genres under `dedicated`, skip it and tell Dorian
+which page is needed, with the account requirements (age, posts, followers).
 
 A campaign cannot be posted until `campaign.json` has a `brief` block listing every requirement from the full brief
 (see `scripts/brief.py`), re-read within the last 24 hours. `check.py`, which `post.py` runs before every upload,
