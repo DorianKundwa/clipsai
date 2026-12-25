@@ -21,7 +21,8 @@
   ],
   "audio": "original",
   "required_tags": [
-    "Rescue Drone Simulator"
+    "Rescue Drone Simulator",
+    "@rescuedronesim"
   ],
   "needs_ad": true,
   "proof_required": "on request",
@@ -32,5 +33,6 @@
     "checked_utc": "2026-12-25T03:31:37Z"
   },
   "out_dir": "automation/campaigns/rescuedrone/out",
-  "banned_words": []
+  "banned_words": [],
+  "notes": "Brief also asks for the Steam link in the account bio where supported; skip this campaign unless dorian sets it (2026-12-25)."
 }
