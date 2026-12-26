@@ -211,5 +211,41 @@
       ]
     ],
     "cap_y": 700
+  },
+  {
+    "src": "src/r36.mp4",
+    "start": 32,
+    "end": 50,
+    "hook": "THIS ONE'S FOR\nTHE DOUBTERS",
+    "out": "pros_25_doubters.mp4",
+    "boxes": [
+      [
+        1080,
+        1920,
+        0,
+        0,
+        1920
+      ]
+    ],
+    "captions": false,
+    "hook_y": 700
+  },
+  {
+    "src": "src/r40.mp4",
+    "start": 40,
+    "end": 57,
+    "hook": "HE SAW HIM\nFIRST",
+    "out": "pros_26_scope.mp4",
+    "boxes": [
+      [
+        1080,
+        1920,
+        0,
+        0,
+        1920
+      ]
+    ],
+    "captions": false,
+    "hook_y": 700
   }
 ]

@@ -20,19 +20,16 @@
     60
   ],
   "audio": "original",
-  "required_tags": [
-    "@HiggsfieldAI",
-    "@20VC"
-  ],
+  "required_tags": [],
   "logo": "src/wm_white.png",
   "logo_w": 640,
   "logo_xy": "(W-w)/2:H*0.06",
   "proof_required": "yes",
   "proof_details": "Ticket with analytics after the clip hits minimum payout; 40%+ of views from US, UK, CA, AU.",
   "budget": {
-    "left": 1848.0,
+    "left": 1841.0,
     "total": 4000.0,
-    "checked_utc": "2026-12-26T06:38:28Z"
+    "checked_utc": "2026-12-26T14:21:10Z"
   },
   "out_dir": "automation/campaigns/higgsfield/out",
   "banned_words": [],
@@ -47,7 +44,17 @@
     },
     "after": [
       "ticket with analytics at minimum payout; 40%+ of views from US, UK, CA, AU (Human EXE audience not yet known)"
-    ]
+    ],
+    "platform_tags": {
+      "youtube": [
+        "@HiggsfieldAI",
+        "@20VC"
+      ],
+      "instagram": [
+        "@higgsfield.ai",
+        "@20vchq"
+      ]
+    }
   },
   "joined": true
 }

@@ -178,5 +178,12 @@
     ],
     "cap_y": 1100,
     "captions": false
+  },
+  {
+    "src": "src/modo_1080.mp4",
+    "start": 30,
+    "end": 48,
+    "hook": "PIKACHU VS\nONE PACK",
+    "out": "modo_23_pack.mp4"
   }
 ]
