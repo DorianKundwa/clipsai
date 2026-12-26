@@ -52,6 +52,13 @@ def budget_problem(budget: "dict | None", now: str) -> "list[str]":
     return []
 
 
+def cap_problem(cfg: dict, acct: "dict | None") -> "list[str]":
+    """Dorian, 2026-12-26: a page near 1K views only gets campaigns that pay by then. No step-up override."""
+    cap = (acct or {}).get("max_min_views")
+    need = cfg.get("min_views_by_platform", {}).get((acct or {}).get("platform"), cfg.get("min_views", 0))
+    return [f"{acct['name']} only takes campaigns paying by {cap} views, this one needs {need}"] if cap and need > cap else []
+
+
 def closed_problem(cfg: dict) -> "list[str]":
     """A campaign can stay active and stop taking new clips (submissionsClosedAt in the campaign API)."""
     at = cfg.get("submissions_closed")
@@ -91,6 +98,7 @@ def problems(slug: str, file_name: str) -> "list[str]":
         errs.append(f"{entry['account']} is not confirmed linked on Content Rewards")
 
     errs += genre_problem(cfg, acct)
+    errs += cap_problem(cfg, acct)
     errs += budget_problem(cfg.get("budget"), now_utc())
     errs += closed_problem(cfg)
     errs += page_problem(entry["account"], acct, ledger_rows(), now_utc())

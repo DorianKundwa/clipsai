@@ -288,3 +288,9 @@ A page whose clip fails gets another qualifying campaign, or the report says why
 
 Submit within 30 minutes: Content Rewards refuses a post older than that. Upload one clip (or one short batch), read the
 caption back and submit it before uploading the next. Never upload a whole run first (2026-12-25: 8 clips lost).
+
+Run order (Dorian, 2026-12-26):
+1. Search for new campaigns first (new ones appear daily).
+2. Read the full brief. Pages with `max_min_views` in accounts.json get only campaigns paying by that; none means no clip.
+3. Show a sample of any new edit style before posting it.
+4. Per clip: metadata, rule check, post, submit the link. Then the next clip.
