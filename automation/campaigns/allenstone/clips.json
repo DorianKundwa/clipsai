@@ -1,0 +1,177 @@
+[
+  {
+    "src": "src/d1.mp4",
+    "start": 0,
+    "end": 40.5,
+    "hook": "how is this\na live vocal",
+    "out": "allen_01_dreams.mp4",
+    "captions": [
+      [
+        0,
+        40.5,
+        "Allen Stone - Dreams (live)"
+      ]
+    ]
+  },
+  {
+    "src": "src/d2.mp4",
+    "start": 0,
+    "end": 30.3,
+    "hook": "POV: you just\ndiscovered Allen Stone",
+    "out": "allen_02_dreams.mp4",
+    "captions": [
+      [
+        0,
+        30.3,
+        "Allen Stone - Dreams (live)"
+      ]
+    ]
+  },
+  {
+    "src": "src/d3.mp4",
+    "start": 0,
+    "end": 59.0,
+    "hook": "they really don't\nsing like this anymore",
+    "out": "allen_03_dreams.mp4",
+    "captions": [
+      [
+        0,
+        59.0,
+        "Allen Stone - Dreams (live)"
+      ]
+    ]
+  },
+  {
+    "src": "src/d4.mp4",
+    "start": 0,
+    "end": 38.8,
+    "hook": "best live vocalist\nyou haven't heard yet",
+    "out": "allen_04_dreams.mp4",
+    "captions": [
+      [
+        0,
+        38.8,
+        "Allen Stone - Dreams (live)"
+      ]
+    ]
+  },
+  {
+    "src": "src/d1.mp4",
+    "start": 18,
+    "end": 40.5,
+    "hook": "wait for\nthe second half",
+    "out": "allen_05_second.mp4",
+    "captions": [
+      [
+        18,
+        40.5,
+        "Allen Stone - Dreams (live)"
+      ]
+    ]
+  },
+  {
+    "src": "src/d2.mp4",
+    "start": 8,
+    "end": 30.3,
+    "hook": "this is what a real\nvoice sounds like",
+    "out": "allen_06_real.mp4",
+    "captions": [
+      [
+        8,
+        30.3,
+        "Allen Stone - Dreams (live)"
+      ]
+    ]
+  },
+  {
+    "src": "src/d3.mp4",
+    "start": 30,
+    "end": 59,
+    "hook": "soul music is\nalive and well",
+    "out": "allen_07_soul.mp4",
+    "captions": [
+      [
+        30,
+        59,
+        "Allen Stone - Dreams (live)"
+      ]
+    ]
+  },
+  {
+    "src": "src/d4.mp4",
+    "start": 12,
+    "end": 38.8,
+    "hook": "every note of\nthis is live",
+    "out": "allen_08_live.mp4",
+    "captions": [
+      [
+        12,
+        38.8,
+        "Allen Stone - Dreams (live)"
+      ]
+    ]
+  },
+  {
+    "src": "src/d3.mp4",
+    "start": 14,
+    "end": 42,
+    "hook": "listen to\nthat voice",
+    "out": "allen_09_voice.mp4"
+  },
+  {
+    "src": "src/d1.mp4",
+    "start": 8,
+    "end": 36,
+    "hook": "soul, the\nold way",
+    "out": "allen_10_soul.mp4"
+  },
+  {
+    "src": "src/d4.mp4",
+    "start": 6,
+    "end": 32,
+    "hook": "hear that\nvoice",
+    "out": "allen_11_live.mp4"
+  },
+  {
+    "src": "src/d2.mp4",
+    "start": 4,
+    "end": 28,
+    "hook": "real soul\nsinging",
+    "out": "allen_12_dreams.mp4"
+  },
+  {
+    "src": "src/d3.mp4",
+    "start": 44,
+    "end": 60,
+    "hook": "Sunday morning\nsoul",
+    "captions": [
+      [
+        44,
+        51,
+        "your dreams"
+      ],
+      [
+        51,
+        57,
+        "oh, your dreams"
+      ]
+    ],
+    "out": "allen_13_dreams.mp4"
+  },
+  {
+    "src": "src/d1.mp4",
+    "start": 4,
+    "end": 24,
+    "hook": "can't sleep?\nplay this",
+    "out": "allen_14_sleep.mp4"
+  },
+  {
+    "src": "src/d2.mp4",
+    "start": 12,
+    "end": 30,
+    "hook": "FOR THE LATE NIGHT\nOVERTHINKERS",
+    "out": "allen_15_flowers.mp4",
+    "captions": false,
+    "hook_y": 1500
+  }
+]

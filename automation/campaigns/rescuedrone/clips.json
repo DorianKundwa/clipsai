@@ -1,0 +1,155 @@
+[
+  {
+    "src": "src/mix_rescue.mp4",
+    "start": 0,
+    "end": 28.4,
+    "hook": "your drone is their only hope",
+    "out": "drone_01_rescue.mp4",
+    "crop": "1540:854:190:0"
+  },
+  {
+    "src": "src/mix_fire.mp4",
+    "start": 0,
+    "end": 32.1,
+    "hook": "firefighting, but you're a drone",
+    "out": "drone_02_fire.mp4",
+    "crop": "1540:854:190:0"
+  },
+  {
+    "src": "src/mix_fly.mp4",
+    "start": 0,
+    "end": 29.3,
+    "hook": "flying through a storm like this",
+    "out": "drone_03_storm.mp4",
+    "crop": "1540:854:190:0"
+  },
+  {
+    "src": "src/katofire.mp4",
+    "start": 0,
+    "end": 18.8,
+    "hook": "can you beat this blaze?",
+    "out": "drone_04_blaze.mp4",
+    "crop": "1540:854:190:0"
+  },
+  {
+    "src": "src/mix_statue.mp4",
+    "start": 0,
+    "end": 26.5,
+    "hook": "flying past lady liberty",
+    "out": "drone_05_statue.mp4",
+    "crop": "1540:854:190:0"
+  },
+  {
+    "src": "src/mix_night.mp4",
+    "start": 0,
+    "end": 21.0,
+    "hook": "search and rescue at night",
+    "out": "drone_06_night.mp4",
+    "crop": "1540:854:190:0"
+  },
+  {
+    "src": "src/mix_fire.mp4",
+    "start": 9,
+    "end": 30,
+    "hook": "fire from\nthe drone cam",
+    "out": "drone_07_blaze.mp4"
+  },
+  {
+    "src": "src/mix_rescue.mp4",
+    "start": 8,
+    "end": 28,
+    "hook": "find them\nin time",
+    "out": "drone_08_save.mp4"
+  },
+  {
+    "src": "src/mix_fly.mp4",
+    "start": 7,
+    "end": 28,
+    "hook": "the city from\na rescue drone",
+    "out": "drone_09_city.mp4"
+  },
+  {
+    "src": "src/mix_night.mp4",
+    "start": 2,
+    "end": 21,
+    "hook": "night shift\nrescue",
+    "out": "drone_10_night.mp4"
+  },
+  {
+    "src": "src/mix_statue.mp4",
+    "start": 6,
+    "end": 26,
+    "hook": "look who is\nstill standing",
+    "out": "drone_11_statue.mp4"
+  },
+  {
+    "src": "src/mix2_city.mp4",
+    "start": 0,
+    "end": 15.8,
+    "hook": "flying into\nthe storm",
+    "out": "drone_12_storm.mp4"
+  },
+  {
+    "src": "src/mix2_rescue.mp4",
+    "start": 0,
+    "end": 19.5,
+    "hook": "follow the\nradar",
+    "out": "drone_13_radar.mp4"
+  },
+  {
+    "src": "src/mix2_rain.mp4",
+    "start": 0,
+    "end": 16.8,
+    "hook": "rain will not\nstop us",
+    "out": "drone_14_rain.mp4"
+  },
+  {
+    "src": "src/mix2_rocks.mp4",
+    "start": 0,
+    "end": 18,
+    "hook": "mind the\nrocks",
+    "out": "drone_15_rocks.mp4"
+  },
+  {
+    "src": "src/mix_rescue.mp4",
+    "start": 3,
+    "end": 19,
+    "hook": "anyone\nout there?",
+    "out": "drone_16_search.mp4"
+  },
+  {
+    "src": "src/mix3_tower.mp4",
+    "start": 0,
+    "end": 21.4,
+    "hook": "would you fly\nin this?",
+    "out": "drone_17_tower.mp4"
+  },
+  {
+    "src": "src/mix3_birds.mp4",
+    "start": 0,
+    "end": 19.5,
+    "hook": "watch out for\nthe birds",
+    "out": "drone_18_birds.mp4"
+  },
+  {
+    "src": "src/mix3_fire.mp4",
+    "start": 0,
+    "end": 15.9,
+    "hook": "the city is\non fire",
+    "out": "drone_19_fire.mp4"
+  },
+  {
+    "src": "src/mix3_cave.mp4",
+    "start": 0,
+    "end": 18.6,
+    "hook": "tight squeeze\nahead",
+    "out": "drone_20_cave.mp4"
+  },
+  {
+    "src": "src/mix3_help.mp4",
+    "start": 0,
+    "end": 18.0,
+    "hook": "someone needs\nhelp",
+    "out": "drone_21_help.mp4"
+  }
+]

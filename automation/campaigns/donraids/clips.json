@@ -1,0 +1,71 @@
+[
+  {
+    "src": "src/luigi.mp4",
+    "start": 17,
+    "end": 45,
+    "hook": "A SURPRISE RAID\nHIT HIS STREAM",
+    "out": "don_02_luigi.mp4",
+    "boxes": [
+      [
+        866,
+        770,
+        300,
+        0,
+        960
+      ],
+      [
+        250,
+        222,
+        1670,
+        840,
+        960
+      ]
+    ]
+  },
+  {
+    "src": "src/john.mp4",
+    "start": 1,
+    "end": 30,
+    "hook": "WHO IS\nRAIDING HIM?",
+    "out": "don_03_john.mp4",
+    "boxes": [
+      [
+        405,
+        360,
+        1470,
+        720,
+        960
+      ],
+      [
+        900,
+        800,
+        350,
+        220,
+        960
+      ]
+    ]
+  },
+  {
+    "src": "src/luvstar.mp4",
+    "start": 20,
+    "end": 53,
+    "hook": "HER CHAT\nJUST BROKE",
+    "out": "don_04_luvstar.mp4",
+    "boxes": [
+      [
+        320,
+        285,
+        0,
+        0,
+        960
+      ],
+      [
+        900,
+        800,
+        600,
+        250,
+        960
+      ]
+    ]
+  }
+]

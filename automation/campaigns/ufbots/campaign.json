@@ -1,0 +1,56 @@
+{
+  "name": "ClippedIn - Ultimate Bots TwitchCon",
+  "genre": [
+    "streamer",
+    "entertainment"
+  ],
+  "cr_campaign_id": "16e8fdb7-d383-4f28-af8d-5ac9f3aa75bb",
+  "cr_url": "https://contentrewards.com/c/campaigns/16e8fdb7-d383-4f28-af8d-5ac9f3aa75bb",
+  "brief_url": "https://drive.google.com/file/d/1HJ1CIYtYdszWMt3JSLOMt6GU9buV-3bh/view",
+  "pay_per_1k": 2.0,
+  "min_views": 1000,
+  "platforms": [
+    "tiktok",
+    "instagram"
+  ],
+  "length_s": [
+    7,
+    60
+  ],
+  "audio": "original",
+  "layout": "blurfit",
+  "required_tags": [
+    "@ufbots",
+    "#UltimateBots"
+  ],
+  "needs_ad": false,
+  "banned_words": [
+    "fight",
+    "battle",
+    "combat",
+    "brawl",
+    " war",
+    "destroyed",
+    "killed",
+    "UFC",
+    "MMA"
+  ],
+  "out_dir": "automation/campaigns/ufbots/out",
+  "proof_required": "no",
+  "proof_details": "Nothing stated in the brief pages read.",
+  "budget": {
+    "left": 1256.0,
+    "total": 5000.0,
+    "checked_utc": "2026-12-26T06:38:26Z"
+  },
+  "brief": {
+    "read_utc": "2026-12-25T19:26:08Z",
+    "clip": {
+      "footage": "only footage from the campaign folder",
+      "hook": "hook text on screen in the first 2 seconds",
+      "wording": "on-screen text and audio never say fight, battle, combat, brawl, war, UFC or MMA",
+      "edit": "an edit, not a raw stream chunk"
+    }
+  },
+  "joined": true
+}

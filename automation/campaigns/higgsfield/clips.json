@@ -1,0 +1,93 @@
+[
+  {
+    "src": "src/h1.mp4",
+    "start": 0,
+    "end": 47.6,
+    "hook": "why did they go so narrow?",
+    "out": "higgs_01_why.mp4",
+    "hook_y": 0.17
+  },
+  {
+    "src": "src/h2.mp4",
+    "start": 0,
+    "end": 33.4,
+    "hook": "$30K on AI in a week",
+    "out": "higgs_02_spend.mp4",
+    "hook_y": 0.22
+  },
+  {
+    "src": "src/h5.mp4",
+    "start": 58.9,
+    "end": 100,
+    "hook": "30% GONE IN\nONE MONTH?",
+    "out": "higgs_08_family.mp4",
+    "wm": "src/wm_white.png",
+    "fix": {
+      "Hicksfield": "Higgsfield"
+    }
+  },
+  {
+    "src": "src/h5.mp4",
+    "start": 23.2,
+    "end": 58.9,
+    "hook": "IS AI EATING\nCANVA?",
+    "out": "higgs_09_canva.mp4",
+    "wm": "src/wm_white.png",
+    "fix": {
+      "Hicksfield": "Higgsfield"
+    }
+  },
+  {
+    "src": "src/h11.mp4",
+    "start": 0,
+    "end": 39.1,
+    "hook": "$30K ON AI\nIN ONE WEEK?",
+    "out": "higgs_10_30k.mp4",
+    "wm": "src/wm_white.png",
+    "fix": {
+      "Hicksfield": "Higgsfield",
+      "Astro": "Astra",
+      "core": "Claude"
+    }
+  },
+  {
+    "src": "src/h12.mp4",
+    "start": 15.6,
+    "end": 47.4,
+    "hook": "THEY SHOOK HANDS\nTHEN CUT 30%",
+    "out": "higgs_11_lower.mp4",
+    "wm": "src/wm_white.png",
+    "fix": {
+      "Hicksfield": "Higgsfield",
+      "Astro": "Astra",
+      "core": "Claude"
+    }
+  },
+  {
+    "src": "src/h13.mp4",
+    "start": 0,
+    "end": 49.4,
+    "hook": "AI REPLACING\nSUPPORT? NOPE",
+    "out": "higgs_12_wrong.mp4",
+    "wm": "src/wm_white.png",
+    "fix": {
+      "Hicksfield": "Higgsfield",
+      "Astro": "Astra",
+      "core": "Claude"
+    }
+  },
+  {
+    "src": "src/h14.mp4",
+    "start": 3.6,
+    "end": 50.9,
+    "hook": "CLAUDE OR\nCODEX?",
+    "out": "higgs_13_codex.mp4",
+    "wm": "src/wm_white.png",
+    "fix": {
+      "Hicksfield": "Higgsfield",
+      "core": "Claude",
+      "cloud": "Claude",
+      "Cloud": "Claude"
+    }
+  }
+]

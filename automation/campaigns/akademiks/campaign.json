@@ -1,0 +1,35 @@
+{
+  "name": "GEMZ - DJ Akademiks x Chief Keef auction",
+  "genre": [
+    "streamer"
+  ],
+  "cr_campaign_id": "8aa578ed-35bf-40c1-942b-345fe7594485",
+  "cr_url": "https://contentrewards.com/c/campaigns/8aa578ed-35bf-40c1-942b-345fe7594485",
+  "brief_url": "",
+  "pay_per_1k": 2,
+  "min_views": 500,
+  "layout": "blurfit",
+  "platforms": [
+    "tiktok",
+    "instagram"
+  ],
+  "length_s": [
+    15,
+    60
+  ],
+  "audio": "original",
+  "required_tags": [
+    "DJ Akademiks",
+    "Chief Keef"
+  ],
+  "needs_ad": true,
+  "banned_words": [],
+  "out_dir": "automation/campaigns/akademiks/out",
+  "proof_required": "on request",
+  "proof_details": "Keep the post analytics available for review.",
+  "budget": {
+    "left": 20000.0,
+    "total": 20000.0,
+    "checked_utc": "2026-12-20T20:36:11Z"
+  }
+}

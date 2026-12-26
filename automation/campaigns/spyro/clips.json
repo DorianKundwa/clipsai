@@ -1,0 +1,6 @@
+[
+  {"src": "src/gameplay_reveal.mp4", "start": 2.5, "end": 23.0, "hook": "The new Spyro world\nlooks beautiful", "out": "spyro_01_emestria.mp4"},
+  {"src": "src/gameplay_reveal.mp4", "start": 39.0, "end": 57.0, "hook": "Spyro: A Realm Beyond\nfirst look", "out": "spyro_02_firstlook.mp4"},
+  {"src": "src/gameplay_reveal.mp4", "start": 57.0, "end": 79.0, "hook": "Spyro is back", "out": "spyro_03_back.mp4"},
+  {"src": "src/gameplay_reveal.mp4", "start": 23.0, "end": 39.0, "hook": "Something dark is coming\nto the new Spyro world", "out": "spyro_04_dark.mp4"}
+]

@@ -1,0 +1,37 @@
+{
+  "name": "Digital E-Clipz - The Laboratory with Plaz",
+  "genre": [
+    "podcast",
+    "general"
+  ],
+  "cr_campaign_id": "bc03a68b-b043-4929-bfd0-c4c866a400a8",
+  "cr_url": "https://contentrewards.com/c/campaigns/bc03a68b-b043-4929-bfd0-c4c866a400a8",
+  "brief_url": "https://docs.google.com/document/d/1c0Os0cSA4Qm31L5_x9seo_fjfhvznvVVfijoavhcGqQ",
+  "pay_per_1k": 1,
+  "min_views": 2000,
+  "step_up_reason": "no podcast campaign open at 1,000 or 1,500 views",
+  "layout": "blurfit",
+  "platforms": [
+    "tiktok",
+    "instagram",
+    "youtube"
+  ],
+  "length_s": [
+    10,
+    60
+  ],
+  "audio": "original",
+  "required_tags": [
+    "@thelaboratorywithplaz"
+  ],
+  "needs_ad": false,
+  "banned_words": [],
+  "out_dir": "automation/campaigns/laboratory/out",
+  "proof_required": "no",
+  "proof_details": "Nothing stated on the campaign page or in the brief.",
+  "budget": {
+    "left": 248,
+    "total": 1000,
+    "checked_utc": "2026-12-20T17:30:00Z"
+  }
+}

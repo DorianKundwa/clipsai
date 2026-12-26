@@ -1,0 +1,46 @@
+[
+  {
+    "src": "src/mv.mp4",
+    "start": 3.5,
+    "end": 40.7,
+    "hook": "When Santa needs\na stand-in",
+    "out": "santa_01_keys.mp4",
+    "captions": [
+      [
+        3.5,
+        40.7,
+        "Banana Santana - Santa Santana"
+      ]
+    ]
+  },
+  {
+    "src": "src/mv.mp4",
+    "start": 41.0,
+    "end": 72.0,
+    "hook": "Add this to your\nChristmas playlist",
+    "out": "santa_02_chorus.mp4",
+    "captions": [
+      [
+        41.0,
+        72.0,
+        "Banana Santana - Santa Santana"
+      ]
+    ]
+  },
+  {
+    "src": "src/mv.mp4",
+    "start": 78,
+    "end": 108,
+    "hook": "still in\nChristmas mode?",
+    "out": "santa_03_mode.mp4"
+  },
+  {
+    "src": "src/mv.mp4",
+    "start": 142,
+    "end": 168,
+    "hook": "WAITING UP FOR\nSOMEONE TONIGHT?",
+    "out": "santa_04_light.mp4",
+    "captions": false,
+    "hook_y": 300
+  }
+]

@@ -1,0 +1,153 @@
+[
+  {
+    "src": "src/s1800.mp4",
+    "start": 4,
+    "end": 26,
+    "hook": "a human is controlling\nthis robot live",
+    "out": "bots_01_boxing.mp4",
+    "crop": "1350:1080:570:0"
+  },
+  {
+    "src": "src/s1800.mp4",
+    "start": 46,
+    "end": 70,
+    "hook": "this robot's\nfootwork is unreal",
+    "out": "bots_02_footwork.mp4",
+    "crop": "1350:1080:570:0"
+  },
+  {
+    "src": "src/s5400.mp4",
+    "start": 10,
+    "end": 34,
+    "hook": "the team behind\nUltimate Bots",
+    "crop": "1350:1080:570:0",
+    "out": "bots_03_round.mp4"
+  },
+  {
+    "src": "src/s9000.mp4",
+    "start": 20,
+    "end": 44,
+    "hook": "Ultimate Bots\nat TwitchCon",
+    "crop": "1350:1080:570:0",
+    "out": "bots_04_clash.mp4"
+  },
+  {
+    "src": "src/s12600.mp4",
+    "start": 18,
+    "end": 42,
+    "hook": "robot boxing\nwarm up",
+    "crop": "1350:1080:285:0",
+    "out": "bots_05_robot.mp4"
+  },
+  {
+    "src": "src/s19800.mp4",
+    "start": 20,
+    "end": 44,
+    "hook": "a robot on\nthe show floor",
+    "crop": "1350:1080:285:0",
+    "out": "bots_06_floor.mp4"
+  },
+  {
+    "src": "src/s5400.mp4",
+    "start": 40,
+    "end": 64,
+    "hook": "the robot booth\nat TwitchCon",
+    "crop": "1350:1080:285:0",
+    "out": "bots_09_crowd.mp4"
+  },
+  {
+    "src": "src/s9000.mp4",
+    "start": 48,
+    "end": 72,
+    "hook": "meet the\nrobot crew",
+    "crop": "1350:1080:285:0",
+    "out": "bots_10_gloves.mp4"
+  },
+  {
+    "src": "src/s16200.mp4",
+    "start": 44,
+    "end": 68,
+    "hook": "would you step\nin the ring?",
+    "crop": "1350:1080:285:0",
+    "out": "bots_11_talk.mp4"
+  },
+  {
+    "src": "src/s19800.mp4",
+    "start": 44,
+    "end": 68,
+    "hook": "robots at\nTwitchCon",
+    "crop": "1350:1080:285:0",
+    "out": "bots_12_show.mp4"
+  },
+  {
+    "src": "src/s1800.mp4",
+    "start": 66,
+    "end": 90,
+    "hook": "it actually\nmoves like that",
+    "crop": "1350:1080:285:0",
+    "out": "bots_13_step.mp4"
+  },
+  {
+    "src": "src/s12600.mp4",
+    "start": 46,
+    "end": 70,
+    "hook": "your next\nopponent",
+    "crop": "1350:1080:285:0",
+    "out": "bots_14_ring.mp4"
+  },
+  {
+    "src": "src/s16200.mp4",
+    "start": 10,
+    "end": 28,
+    "hook": "robot boxing,\nlive",
+    "out": "bots_21_box.mp4"
+  },
+  {
+    "src": "src/s19800.mp4",
+    "start": 0,
+    "end": 18,
+    "hook": "a gym for\nrobots",
+    "out": "bots_22_gym.mp4"
+  },
+  {
+    "src": "src/s1800.mp4",
+    "start": 26,
+    "end": 46,
+    "hook": "THIS ROBOT HAS\nBOXING GLOVES",
+    "out": "bots_23_floor.mp4",
+    "boxes": [
+      [
+        608,
+        1080,
+        800,
+        0,
+        1920
+      ]
+    ],
+    "captions": false
+  },
+  {
+    "src": "src/s5400.mp4",
+    "start": 64,
+    "end": 88,
+    "hook": "WHO BUILDS\nTHESE ROBOTS?",
+    "out": "bots_24_booth.mp4"
+  },
+  {
+    "src": "src/s16200.mp4",
+    "start": 28,
+    "end": 44,
+    "hook": "ROBOT BOXING\nWARM UP",
+    "out": "bots_25_tour.mp4",
+    "boxes": [
+      [
+        608,
+        1080,
+        440,
+        0,
+        1920
+      ]
+    ],
+    "captions": false
+  }
+]

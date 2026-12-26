@@ -1,0 +1,57 @@
+{
+  "name": "The Clip Ship - Mumford & Sons x Chris Stapleton live",
+  "cr_campaign_id": "ab601e43-9404-4375-8e1e-2b49db1aef26",
+  "cr_url": "https://contentrewards.com/c/campaigns/ab601e43-9404-4375-8e1e-2b49db1aef26",
+  "brief_url": "https://docs.google.com/document/d/16YcZ5EqoV8yhbcScnm72K9R_gZAdO-sDfcPkwgP9dhw",
+  "pay_per_1k": 2.0,
+  "min_views": 1500,
+  "platforms": [
+    "youtube",
+    "instagram",
+    "tiktok"
+  ],
+  "length_s": [
+    8,
+    60
+  ],
+  "audio": "original",
+  "required_tags": [
+    "#mumfordandsons",
+    "#chrisstapleton",
+    "#cmas",
+    "#performance"
+  ],
+  "needs_ad": false,
+  "banned_words": [],
+  "out_dir": "automation/campaigns/mumford/out",
+  "proof_required": "yes",
+  "proof_details": "After 1,500 views, send a screen recording of that single video's analytics (watch time, view graphs, locations) to the analytics submission form channel.",
+  "genre": [
+    "music"
+  ],
+  "layout": "blurfit",
+  "step_up_reason": "2026-12-26: only two joined music campaigns pay at 1,000 views (Santa Santana, Allen Stone) for four music pages; this one pays at 1500",
+  "budget": {
+    "left": 4905.0,
+    "total": 12431.0,
+    "checked_utc": "2026-12-26T06:16:50Z"
+  },
+  "brief": {
+    "read_utc": "2026-12-25T19:26:08Z",
+    "clip": {
+      "footage": "only footage from the campaign folder",
+      "text": "on-screen text on the clip",
+      "audio": "live audio only, no added music",
+      "once": "posted once per platform"
+    },
+    "after": [
+      "send video analytics at 1,500 views",
+      "0.9% engagement (0.8% Shorts)"
+    ],
+    "dedicated": [
+      "music",
+      "theme"
+    ]
+  },
+  "joined": true
+}

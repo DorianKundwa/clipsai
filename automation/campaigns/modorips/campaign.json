@@ -1,0 +1,66 @@
+{
+  "name": "Clip Farm - Modo Rips",
+  "cr_campaign_id": "20d56579-a0c2-46dd-96d3-3f68df810602",
+  "cr_url": "https://contentrewards.com/c/campaigns/20d56579-a0c2-46dd-96d3-3f68df810602",
+  "brief_url": "https://docs.google.com/document/d/1uHOujAi6Nc5vrwXtKed_YMPeFQmySu64kZ1hm7Evp7k",
+  "pay_per_1k": 1.5,
+  "min_views": 2500,
+  "platforms": [
+    "youtube",
+    "instagram",
+    "tiktok"
+  ],
+  "length_s": [
+    10,
+    60
+  ],
+  "audio": "original",
+  "layout": "blurfit",
+  "required_tags": [
+    "Modo Rips",
+    "#ad"
+  ],
+  "needs_ad": true,
+  "banned_words": [
+    "pokemon",
+    "pokémon",
+    "free money",
+    "guaranteed"
+  ],
+  "out_dir": "automation/campaigns/modorips/out",
+  "proof_required": "yes",
+  "proof_details": "Submit video demographics when the clip hits the minimum payout.",
+  "budget": {
+    "left": 117158.0,
+    "total": 120000.0,
+    "checked_utc": "2026-12-26T14:21:12Z"
+  },
+  "min_views_by_platform": {
+    "tiktok": 1500,
+    "instagram": 1500
+  },
+  "genre": [
+    "general",
+    "entertainment"
+  ],
+  "step_up_reason": "2026-12-21: no general campaign workable at 1,000 views (ZURU Drive over download quota, LAUD needs draft approval, Dean Frost needs a dedicated fan page, Mad Honey needs voice-over); same niche as Chips Rips, which got 1,236 views on yt_humanexe",
+  "brief": {
+    "read_utc": "2026-12-25T19:26:08Z",
+    "platform_tags": {
+      "instagram": [
+        "@modorips"
+      ]
+    },
+    "clip": {
+      "footage": "only footage from the campaign folder",
+      "rip": "shows a card rip and the reaction",
+      "fresh": "clip, hook and caption not repeated"
+    },
+    "after": [
+      "send video demographics at min payout",
+      "open a Whop or Discord ticket for approval",
+      "0.5% engagement, likes visible, 30 days"
+    ]
+  },
+  "joined": true
+}

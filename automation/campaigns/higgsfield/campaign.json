@@ -1,0 +1,60 @@
+{
+  "name": "ClipFarm x Higgsfield (20VC podcast)",
+  "genre": [
+    "podcast",
+    "general",
+    "entertainment"
+  ],
+  "cr_campaign_id": "1ccf8238-ca36-4ff3-a6d1-76956d865ada",
+  "cr_url": "https://contentrewards.com/c/campaigns/1ccf8238-ca36-4ff3-a6d1-76956d865ada",
+  "brief_url": "https://docs.google.com/document/d/1QSSHUWVnnPPe0Mtaltvq7IjM0RbgiCJiEDAIjuBGm9M",
+  "pay_per_1k": 1.0,
+  "min_views": 1000,
+  "layout": "blurfit",
+  "platforms": [
+    "youtube",
+    "instagram"
+  ],
+  "length_s": [
+    30,
+    60
+  ],
+  "audio": "original",
+  "required_tags": [],
+  "logo": "src/wm_white.png",
+  "logo_w": 640,
+  "logo_xy": "(W-w)/2:H*0.06",
+  "proof_required": "yes",
+  "proof_details": "Ticket with analytics after the clip hits minimum payout; 40%+ of views from US, UK, CA, AU.",
+  "budget": {
+    "left": 1841.0,
+    "total": 4000.0,
+    "checked_utc": "2026-12-26T14:21:10Z"
+  },
+  "out_dir": "automation/campaigns/higgsfield/out",
+  "banned_words": [],
+  "needs_ad": false,
+  "submissions_closed": null,
+  "brief": {
+    "read_utc": "2026-12-26T05:51:15Z",
+    "clip": {
+      "watermark": "Higgsfield 20VC watermark visible the whole clip",
+      "captions": "English closed captions",
+      "hook": "on-screen hook"
+    },
+    "after": [
+      "ticket with analytics at minimum payout; 40%+ of views from US, UK, CA, AU (Human EXE audience not yet known)"
+    ],
+    "platform_tags": {
+      "youtube": [
+        "@HiggsfieldAI",
+        "@20VC"
+      ],
+      "instagram": [
+        "@higgsfield.ai",
+        "@20vchq"
+      ]
+    }
+  },
+  "joined": true
+}

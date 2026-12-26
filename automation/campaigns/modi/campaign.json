@@ -1,0 +1,38 @@
+{
+  "name": "Critical Mass - comedian Modi Rosenfeld stand-up",
+  "genre": [
+    "comedy"
+  ],
+  "cr_campaign_id": "9babfd12-f87c-488e-8b9f-0d6f3fe1533a",
+  "cr_url": "https://contentrewards.com/c/campaigns/9babfd12-f87c-488e-8b9f-0d6f3fe1533a",
+  "brief_url": "",
+  "pay_per_1k": 1.5,
+  "min_views": 3334,
+  "step_up_reason": "only comedy campaign open on 2026-12-20, nothing lower fits 404 Funny",
+  "layout": "blurfit",
+  "platforms": [
+    "tiktok",
+    "instagram",
+    "youtube"
+  ],
+  "length_s": [
+    20,
+    60
+  ],
+  "audio": "original",
+  "required_tags": [
+    "comedian Modi Rosenfeld",
+    "@modi_live"
+  ],
+  "needs_ad": true,
+  "banned_words": [],
+  "out_dir": "automation/campaigns/modi/out",
+  "proof_required": "no",
+  "proof_details": "Nothing stated on the campaign page or in the brief.",
+  "budget": {
+    "left": 909.0,
+    "total": 1000.0,
+    "checked_utc": "2026-12-20T20:36:10Z"
+  },
+  "joined": true
+}

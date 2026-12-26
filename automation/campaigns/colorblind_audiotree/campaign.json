@@ -1,0 +1,42 @@
+{
+  "name": "Cupid Theory - COLORBLIND (AudioTree 2026)",
+  "cr_campaign_id": "4d2c7463-840f-4630-9dd7-5b1f9ad96723",
+  "cr_url": "https://contentrewards.com/campaigns/4d2c7463-840f-4630-9dd7-5b1f9ad96723",
+  "brief_url": "",
+  "pay_per_1k": null,
+  "min_views": 1000,
+  "platforms": [
+    "youtube",
+    "instagram",
+    "tiktok"
+  ],
+  "length_s": [
+    15,
+    45
+  ],
+  "audio": "original",
+  "required_tags": [
+    "@colorblindtx"
+  ],
+  "needs_ad": false,
+  "banned_words": [],
+  "out_dir": "outputs/colorblind_audiotree_campaign_v2",
+  "genre": [
+    "music"
+  ],
+  "proof_required": "no",
+  "proof_details": "Nothing stated on the campaign page or in the brief.",
+  "budget": {
+    "left": 1000.0,
+    "total": 1000.0,
+    "checked_utc": "2026-12-25T14:07:20Z"
+  },
+  "brief": {
+    "read_utc": "2026-12-25T19:26:08Z",
+    "clip": {
+      "footage": "only footage from the campaign folder",
+      "hook": "high energy hook"
+    }
+  },
+  "joined": true
+}

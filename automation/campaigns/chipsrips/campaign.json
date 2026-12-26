@@ -1,0 +1,37 @@
+{
+  "name": "Chips Rips - sports card pulls",
+  "genre": [
+    "general",
+    "entertainment"
+  ],
+  "cr_campaign_id": "c49962d2-7db7-4876-942e-3b6379224c2a",
+  "cr_url": "https://contentrewards.com/c/campaigns/c49962d2-7db7-4876-942e-3b6379224c2a",
+  "brief_url": "",
+  "pay_per_1k": 1.5,
+  "min_views": 1334,
+  "step_up_reason": "no general campaign with YouTube and enough budget at 1,000 views; card openings passed 1,200 views on these pages",
+  "layout": "blurfit",
+  "platforms": [
+    "tiktok",
+    "instagram",
+    "youtube"
+  ],
+  "length_s": [
+    15,
+    60
+  ],
+  "audio": "original",
+  "required_tags": [
+    "Join the Chips Rips Discord for a FREE pack: discord.gg/rkh45dhws"
+  ],
+  "needs_ad": true,
+  "banned_words": [],
+  "out_dir": "automation/campaigns/chipsrips/out",
+  "proof_required": "no",
+  "proof_details": "Nothing stated on the campaign page or in the brief.",
+  "budget": {
+    "left": 1243.0,
+    "total": 2000.0,
+    "checked_utc": "2026-12-20T20:36:09Z"
+  }
+}

@@ -1,0 +1,50 @@
+{
+  "name": "Clipping Culture - Call of Duty MW4 DMZ",
+  "cr_campaign_id": "a3402d4f-c615-4805-b5b4-b00fa3572d99",
+  "cr_url": "https://contentrewards.com/c/campaigns/a3402d4f-c615-4805-b5b4-b00fa3572d99",
+  "brief_url": "https://docs.google.com/document/d/1LhtSYZsSGGC6MP5sC8DTcWL98KEcewjrgpjgf49teXg",
+  "pay_per_1k": 2.0,
+  "min_views": 1000,
+  "platforms": [
+    "tiktok"
+  ],
+  "length_s": [
+    10,
+    60
+  ],
+  "audio": "original",
+  "layout": "blurfit",
+  "required_tags": [
+    "@callofduty",
+    "#Ad"
+  ],
+  "needs_ad": true,
+  "banned_words": [
+    "gameplay leak",
+    "release date confirmed"
+  ],
+  "out_dir": "automation/campaigns/codmz/out",
+  "proof_required": "no",
+  "proof_details": "Nothing stated on the campaign page or in the brief.",
+  "budget": {
+    "left": 8779.5,
+    "total": 17000.0,
+    "checked_utc": "2026-12-23T12:00:21Z"
+  },
+  "genre": [
+    "gaming"
+  ],
+  "brief": {
+    "read_utc": "2026-12-25T19:26:08Z",
+    "clip": {
+      "footage": "only footage from the campaign folder",
+      "text": "on-screen text on the clip",
+      "ad_line": "#Ad on its own line as the first hashtag, at most 3 more, all about DMZ",
+      "no_music": "no added music or AI voice",
+      "no_endcard": "no end card or 'Early Access'"
+    },
+    "after": [
+      "0.5% engagement, likes visible, 30 days"
+    ]
+  }
+}

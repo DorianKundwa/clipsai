@@ -1,0 +1,21 @@
+{
+  "_note": "Posting targets. via=repostflow uploads with RepostFlow's YouTube OAuth tokens; via=indiepost finds the IndiePost workspace that holds this username. cr_linked = linked in Content Rewards Settings > Accounts, so its links can be submitted.",
+  "yt_mellowmuse": {"platform": "youtube", "via": "repostflow", "channel_id": "UCyXWm0gQhfbxRHlfPpTZMFw", "name": "Mellow Muse", "cr_linked": true, "fits": ["music"]},
+  "yt_morninglyrics": {"platform": "youtube", "via": "repostflow", "channel_id": "UC1Iwp2AVMf1HuHqeE956RtA", "name": "Morning Lyrics", "cr_linked": true, "fits": ["music"]},
+  "yt_lyrics": {"platform": "youtube", "via": "repostflow", "channel_id": "UC1Zv8y8Pq9DHpbaWn4H6zSg", "name": "Lyrics", "cr_linked": true, "fits": ["music"]},
+  "yt_instrumental": {"platform": "youtube", "via": "repostflow", "channel_id": "UCLHzn5UAYI3Pc5p0fIgYtHg", "name": "ur instrumental", "cr_linked": true, "fits": ["music"]},
+  "yt_miamiboy": {"platform": "youtube", "via": "repostflow", "channel_id": "UCCfc2QoQMQzCCr2EKiYo7HA", "name": "MIAMI Boy", "cr_linked": true, "fits": ["general"]},
+  "yt_404funny": {"max_min_views": 1000, "platform": "youtube", "via": "repostflow", "channel_id": "UCPJwpsrwfqyuNMKrSR_xeNQ", "name": "404 Funny Not Found", "cr_linked": true, "fits": ["streamer", "comedy"]},
+  "ig_xrwclipper": {"platform": "instagram", "via": "none", "name": "xrwclipper", "cr_linked": false, "fits": ["general", "streamer", "music"], "_note": "replaced by xcl_ipper in IndiePost Default profile on 2026-12-17"},
+  "tt_xrwclipper": {"platform": "tiktok", "via": "indiepost", "name": "xrwclipper", "cr_linked": true, "fits": ["general", "streamer", "music"]},
+  "ig_xcl_ipper": {"platform": "instagram", "via": "none", "name": "xcl_ipper", "cr_linked": false, "fits": ["general", "streamer", "music"], "_note": "removed by Dorian on 2026-12-19"},
+  "yt_humanexe": {"max_min_views": 1000, "platform": "youtube", "via": "repostflow", "channel_id": "UCHRohV2Mosd0cpp6zmrVflA", "name": "Human EXE", "cr_linked": true, "fits": ["general", "entertainment"]},
+  "yt_tjrclips": {"paused_until": "2026-12-31", "platform": "youtube", "via": "repostflow", "channel_id": "UC4flzWYqH5AmT4E2pcJUfYg", "name": "TJRClips", "cr_linked": true, "fits": ["podcast", "streamer"]},
+  "yt_xrwclipper": {"platform": "youtube", "via": "indiepost", "name": "xrwclipper", "cr_linked": true, "fits": ["general", "streamer", "music"]},
+  "yt_gamecutz": {"paused_until": "2026-12-31", "platform": "youtube", "via": "repostflow", "channel_id": "UCCDefKj8prJXFk9CJZ1ZLdw", "name": "GameCutz Daily", "cr_linked": true, "fits": ["gaming"]},
+  "tt_gamecutz": {"platform": "tiktok", "via": "indiepost", "name": "gamecutz.daily", "cr_linked": true, "fits": ["gaming"]},
+  "ig_gamecutz": {"platform": "instagram", "via": "indiepost", "name": "gamecutz.daily", "cr_linked": true, "fits": ["gaming"]},
+  "tt_podbites": {"platform": "tiktok", "via": "indiepost", "name": "podbites.daily4", "cr_linked": true, "fits": ["podcast", "entertainment"]},
+  "ig_podbites": {"platform": "instagram", "via": "indiepost", "name": "podbites.daily4", "cr_linked": true, "fits": ["podcast", "entertainment"]},
+  "tt_streamhighlights": {"platform": "tiktok", "via": "indiepost", "name": "streamhighlights.hq4", "cr_linked": true, "fits": ["streamer"]}
+}

@@ -1,0 +1,37 @@
+{
+  "name": "Clipping Culture - STRANGER THAN HEAVEN Prologue Demo",
+  "cr_campaign_id": "a41d2260-f9c7-4af3-9c69-a6cc9b13ce91",
+  "cr_url": "https://contentrewards.com/c/campaigns/a41d2260-f9c7-4af3-9c69-a6cc9b13ce91",
+  "brief_url": "https://docs.google.com/document/d/1uyaq6AcVkZTM2FdmrRWK0B7K-BPXb5X8Xxo2Fc9l3Ig",
+  "pay_per_1k": 2.0,
+  "min_views": 1000,
+  "platforms": [
+    "tiktok",
+    "instagram",
+    "youtube"
+  ],
+  "length_s": [
+    10,
+    60
+  ],
+  "audio": "original",
+  "layout": "blurfit",
+  "logo": "src/STH_Logo.png",
+  "required_tags": [
+    "Play the STRANGER THAN HEAVEN Prologue Demo now on XBOX Series X|S or PlayStation 5 and carry over your save to the full game launching January 15th, 2027."
+  ],
+  "needs_ad": true,
+  "banned_words": [],
+  "out_dir": "automation/campaigns/sega/out",
+  "proof_required": "no",
+  "proof_details": "Nothing stated on the campaign page or in the brief.",
+  "budget": {
+    "left": 20996.15,
+    "total": 22000.0,
+    "checked_utc": "2026-12-23T12:00:20Z"
+  },
+  "genre": [
+    "gaming"
+  ],
+  "joined": true
+}

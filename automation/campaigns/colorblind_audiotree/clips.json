@@ -1,0 +1,114 @@
+[
+  {
+    "src": "src/audiotree.mp4",
+    "start": 240,
+    "end": 263.5,
+    "hook": "this chorus live\nis something else",
+    "out": "v3_01_letdown.mp4"
+  },
+  {
+    "src": "src/audiotree.mp4",
+    "start": 564,
+    "end": 589.5,
+    "hook": "how is his voice\nstill fine after this",
+    "out": "v3_02_warfare.mp4"
+  },
+  {
+    "src": "src/audiotree.mp4",
+    "start": 1046,
+    "end": 1072,
+    "hook": "headphones on\nfor this one",
+    "out": "v3_03_complex.mp4"
+  },
+  {
+    "src": "src/audiotree.mp4",
+    "start": 403,
+    "end": 428,
+    "hook": "wait for the scream\nin this one",
+    "out": "v4_01_403.mp4"
+  },
+  {
+    "src": "src/audiotree.mp4",
+    "start": 638,
+    "end": 663,
+    "hook": "the guitar tone\nin this session",
+    "out": "v4_02_638.mp4"
+  },
+  {
+    "src": "src/audiotree.mp4",
+    "start": 888,
+    "end": 913,
+    "hook": "he sings this\nwith his eyes closed",
+    "out": "v4_03_888.mp4"
+  },
+  {
+    "src": "src/audiotree.mp4",
+    "start": 978,
+    "end": 1003,
+    "hook": "this part live\nhits different",
+    "out": "v4_04_978.mp4"
+  },
+  {
+    "src": "src/audiotree.mp4",
+    "start": 442,
+    "end": 468,
+    "hook": "listen to him\nhold that note",
+    "out": "v5_01_442.mp4"
+  },
+  {
+    "src": "src/audiotree.mp4",
+    "start": 686,
+    "end": 712,
+    "hook": "the drums\ncome alive here",
+    "out": "v5_02_686.mp4"
+  },
+  {
+    "src": "src/audiotree.mp4",
+    "start": 756,
+    "end": 782,
+    "hook": "he means\nevery word",
+    "out": "v5_03_756.mp4"
+  },
+  {
+    "src": "src/audiotree.mp4",
+    "start": 1134,
+    "end": 1160,
+    "hook": "this voice\nin one take",
+    "out": "v5_04_1134.mp4"
+  },
+  {
+    "src": "src/audiotree.mp4",
+    "start": 1300,
+    "end": 1326,
+    "hook": "no filter,\njust voice",
+    "out": "v6_01_1300.mp4"
+  },
+  {
+    "src": "src/audiotree.mp4",
+    "start": 1420,
+    "end": 1446,
+    "hook": "live and\nunpolished",
+    "out": "v6_02_1420.mp4"
+  },
+  {
+    "src": "src/audiotree.mp4",
+    "start": 494,
+    "end": 520,
+    "hook": "no studio\ntricks",
+    "out": "v6_03_1520.mp4"
+  },
+  {
+    "src": "src/audiotree.mp4",
+    "start": 592,
+    "end": 614,
+    "hook": "these vocals\nare live",
+    "out": "v6_04_0590.mp4"
+  },
+  {
+    "src": "src/audiotree.mp4",
+    "start": 614,
+    "end": 636,
+    "hook": "for your 3 AM\nthoughts",
+    "out": "v6_05_0614.mp4"
+  }
+]
