@@ -5,7 +5,7 @@
   "brief_url": "",
   "pay_per_1k": 1.5,
   "min_views": 2000,
-  "step_up_reason": "no music campaign at 1,000 or 1,500 views gives YouTube clips we can post ourselves and that get views",
+  "step_up_reason": "2026-12-26: only two joined music campaigns pay at 1,000 views (Santa Santana, Allen Stone) for four music pages; this one pays at 2000",
   "platforms": [
     "tiktok",
     "instagram",
@@ -28,7 +28,7 @@
   "budget": {
     "left": 817.0,
     "total": 1000.0,
-    "checked_utc": "2026-12-25T20:48:30Z"
+    "checked_utc": "2026-12-26T06:16:50Z"
   },
   "genre": [
     "music"
@@ -40,5 +40,6 @@
       "audio": "original song clearly audible",
       "fresh": "not an identical repeat of another clip"
     }
-  }
+  },
+  "joined": true
 }

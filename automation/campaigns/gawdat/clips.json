@@ -951,5 +951,19 @@
         "on a frontier model."
       ]
     ]
+  },
+  {
+    "src": "src/sec_410.mp4",
+    "start": 22,
+    "end": 39.6,
+    "hook": "WHAT MOST PEOPLE\nMISS ABOUT AI",
+    "out": "gawdat_08_bubble.mp4"
+  },
+  {
+    "src": "src/sec_1815.mp4",
+    "start": 39,
+    "end": 59.8,
+    "hook": "HIS FIX FOR\nAI JOB LOSSES",
+    "out": "gawdat_09_next.mp4"
   }
 ]

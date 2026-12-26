@@ -108,5 +108,46 @@
     "end": 18,
     "hook": "a gym for\nrobots",
     "out": "bots_22_gym.mp4"
+  },
+  {
+    "src": "src/s1800.mp4",
+    "start": 26,
+    "end": 46,
+    "hook": "THIS ROBOT HAS\nBOXING GLOVES",
+    "out": "bots_23_floor.mp4",
+    "boxes": [
+      [
+        608,
+        1080,
+        800,
+        0,
+        1920
+      ]
+    ],
+    "captions": false
+  },
+  {
+    "src": "src/s5400.mp4",
+    "start": 64,
+    "end": 88,
+    "hook": "WHO BUILDS\nTHESE ROBOTS?",
+    "out": "bots_24_booth.mp4"
+  },
+  {
+    "src": "src/s16200.mp4",
+    "start": 28,
+    "end": 44,
+    "hook": "ROBOT BOXING\nWARM UP",
+    "out": "bots_25_tour.mp4",
+    "boxes": [
+      [
+        608,
+        1080,
+        440,
+        0,
+        1920
+      ]
+    ],
+    "captions": false
   }
 ]

@@ -101,6 +101,8 @@ def problems(slug: str, file_name: str) -> "list[str]":
     errs += cap_problem(cfg, acct)
     errs += budget_problem(cfg.get("budget"), now_utc())
     errs += closed_problem(cfg)
+    if not cfg.get("joined"):
+        errs.append("campaign.json does not say we joined the campaign on Content Rewards (joined): a link cannot be submitted without it")
     errs += page_problem(entry["account"], acct, ledger_rows(), now_utc())
     if not cfg.get("proof_required"):
         errs.append("campaign.json does not say whether the campaign wants proof (proof_required)")

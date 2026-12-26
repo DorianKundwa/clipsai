@@ -54,5 +54,14 @@
     "end": 33,
     "hook": "wait for\nthe voices",
     "out": "mum_19_voices.mp4"
+  },
+  {
+    "src": "src/cma.mp4",
+    "start": 156,
+    "end": 181,
+    "hook": "WHEN BOTH VOICES\nHIT AT ONCE",
+    "out": "mum_20_final.mp4",
+    "captions": false,
+    "hook_y": 300
   }
 ]

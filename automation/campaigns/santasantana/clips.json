@@ -33,5 +33,14 @@
     "end": 108,
     "hook": "still in\nChristmas mode?",
     "out": "santa_03_mode.mp4"
+  },
+  {
+    "src": "src/mv.mp4",
+    "start": 142,
+    "end": 168,
+    "hook": "WAITING UP FOR\nSOMEONE TONIGHT?",
+    "out": "santa_04_light.mp4",
+    "captions": false,
+    "hook_y": 300
   }
 ]

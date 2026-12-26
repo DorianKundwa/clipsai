@@ -153,5 +153,30 @@
     "end": 36,
     "hook": "one more\nrip",
     "out": "modo_21_rip.mp4"
+  },
+  {
+    "src": "src/pulls.mp4",
+    "start": 0,
+    "end": 26,
+    "hook": "HIS REACTION\nSAYS IT ALL",
+    "out": "modo_22_scream.mp4",
+    "boxes": [
+      [
+        1360,
+        1080,
+        560,
+        0,
+        1100
+      ],
+      [
+        530,
+        420,
+        0,
+        330,
+        820
+      ]
+    ],
+    "cap_y": 1100,
+    "captions": false
   }
 ]

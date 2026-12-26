@@ -1,0 +1,48 @@
+{
+  "name": "Clip Don's Raids",
+  "genre": [
+    "streamer",
+    "comedy"
+  ],
+  "cr_campaign_id": "e7d41210-0f7e-4385-87e7-f708d73f6720",
+  "cr_url": "https://contentrewards.com/c/campaigns/e7d41210-0f7e-4385-87e7-f708d73f6720",
+  "brief_url": "https://docs.google.com/document/d/1Ped-axOsvbKJkMNk_h_9UZsKlsikFTGBSYS7FYMoiDw",
+  "pay_per_1k": 0.5,
+  "min_views": 1000,
+  "platforms": [
+    "youtube",
+    "instagram",
+    "tiktok",
+    "x"
+  ],
+  "length_s": [
+    5,
+    180
+  ],
+  "audio": "original",
+  "required_tags": [
+    "@ParasocialwithDonBenitez"
+  ],
+  "banned_words": [],
+  "needs_ad": false,
+  "proof_required": "yes",
+  "proof_details": "Viewer demographics; bot monitoring 30 days.",
+  "out_dir": "automation/campaigns/donraids/out",
+  "brief": {
+    "read_utc": "2026-12-26T05:51:15Z",
+    "clip": {
+      "don_face": "Don Benitez's face for at least 1 second",
+      "raided_first": "raided person's YouTube @ first in the description, then Don's"
+    },
+    "after": [
+      "submit demographics when asked",
+      "keep live 30 days"
+    ]
+  },
+  "budget": {
+    "left": 784.0,
+    "total": 1000.0,
+    "checked_utc": "2026-12-26T05:52:22Z"
+  },
+  "joined": true
+}

@@ -11,9 +11,9 @@
   "min_views": 1500,
   "step_up_reason": "2026-12-21: no streamer campaign workable at 1,000 views (Irubyana needs draft approval, Akademiks under 25% budget, Don's Raids pays $0.50/1K from YouTube VOD lists only)",
   "budget": {
-    "left": 596.0,
+    "left": 598.0,
     "total": 2000.0,
-    "checked_utc": "2026-12-25T20:48:32Z"
+    "checked_utc": "2026-12-26T06:38:26Z"
   },
   "proof_required": "no",
   "proof_details": "Nothing stated on the campaign page. 2% engagement and 40% Tier 1 needed for approval.",
@@ -54,5 +54,6 @@
       "2% engagement and 40% Tier 1",
       "post on TikTok, Reels and Shorts"
     ]
-  }
+  },
+  "joined": true
 }

@@ -12,5 +12,41 @@
     "account": "yt_tjrclips",
     "title": "$30K on AI in one week? #20VC #shorts",
     "caption": "Alex Mashrabov of Higgsfield on 20VC.\n@HiggsfieldAI @20VC #ai #startups #podcast #shorts"
+  },
+  {
+    "file": "higgs_07_4million.mp4",
+    "cover": "higgs_07_4million_cover.jpg",
+    "account": "yt_humanexe",
+    "confirmed": [
+      "watermark",
+      "captions",
+      "hook"
+    ],
+    "title": "$4 million a month on AI models?! #shorts #ai",
+    "caption": "Higgsfield's founder on 20VC: over $10,000 per person every month on AI models.\n@HiggsfieldAI @20VC\n#ai #startups #tech #business #podcast #shorts"
+  },
+  {
+    "file": "higgs_08_family.mp4",
+    "cover": "higgs_08_family_cover.jpg",
+    "account": "yt_miamiboy",
+    "title": "The number every AI app fights: churn #shorts",
+    "caption": "Higgsfield's founder on 20VC on keeping subscribers past the first month.\n@HiggsfieldAI @20VC\n#ai #startups #tech #business #podcast #shorts",
+    "confirmed": [
+      "watermark",
+      "captions",
+      "hook"
+    ]
+  },
+  {
+    "file": "higgs_09_canva.mp4",
+    "cover": "higgs_09_canva_cover.jpg",
+    "account": "ig_podbites",
+    "title": "",
+    "caption": "Is AI eating Canva's growth? Higgsfield's founder on 20VC.\n@HiggsfieldAI @20VC\n#ai #startups #tech #business #podcast",
+    "confirmed": [
+      "watermark",
+      "captions",
+      "hook"
+    ]
   }
 ]

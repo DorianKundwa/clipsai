@@ -294,3 +294,6 @@ Run order (Dorian, 2026-12-26):
 2. Read the full brief. Pages with `max_min_views` in accounts.json get only campaigns paying by that; none means no clip.
 3. Show a sample of any new edit style before posting it.
 4. Per clip: metadata, rule check, post, submit the link. Then the next clip.
+
+Word-caption clips (fill frame, face crop or fixed boxes): `.venv/Scripts/python automation/scripts/render_captions.py <slug> <clip.mp4>`.
+Content Rewards submit: the campaign must show Joined before anything is posted to it.

@@ -163,5 +163,53 @@
     "end": 40,
     "hook": "he said that\nwas crazy",
     "out": "pros_22_crazy.mp4"
+  },
+  {
+    "src": "src/r39.mp4",
+    "start": 0,
+    "end": 24,
+    "hook": "HE PICKED THE\nWORST SPOT",
+    "out": "pros_23_drop.mp4",
+    "boxes": [
+      [
+        400,
+        345,
+        30,
+        90,
+        700
+      ],
+      [
+        640,
+        718,
+        560,
+        0,
+        1220
+      ]
+    ],
+    "cap_y": 700
+  },
+  {
+    "src": "src/r39.mp4",
+    "start": 30,
+    "end": 56,
+    "hook": "WAIT TILL HE\nREACHES THE ROOF",
+    "out": "pros_24_roof.mp4",
+    "boxes": [
+      [
+        400,
+        345,
+        30,
+        90,
+        700
+      ],
+      [
+        640,
+        718,
+        560,
+        0,
+        1220
+      ]
+    ],
+    "cap_y": 700
   }
 ]

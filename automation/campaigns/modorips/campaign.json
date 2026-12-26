@@ -31,9 +31,9 @@
   "proof_required": "yes",
   "proof_details": "Submit video demographics when the clip hits the minimum payout.",
   "budget": {
-    "left": 117490.0,
+    "left": 117404.0,
     "total": 120000.0,
-    "checked_utc": "2026-12-25T20:48:33Z"
+    "checked_utc": "2026-12-26T06:38:27Z"
   },
   "min_views_by_platform": {
     "tiktok": 1500,
@@ -61,5 +61,6 @@
       "open a Whop or Discord ticket for approval",
       "0.5% engagement, likes visible, 30 days"
     ]
-  }
+  },
+  "joined": true
 }

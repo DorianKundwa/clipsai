@@ -14,5 +14,27 @@
     "hook": "$30K on AI in a week",
     "out": "higgs_02_spend.mp4",
     "hook_y": 0.22
+  },
+  {
+    "src": "src/h5.mp4",
+    "start": 58.9,
+    "end": 100,
+    "hook": "30% GONE IN\nONE MONTH?",
+    "out": "higgs_08_family.mp4",
+    "wm": "src/wm_white.png",
+    "fix": {
+      "Hicksfield": "Higgsfield"
+    }
+  },
+  {
+    "src": "src/h5.mp4",
+    "start": 23.2,
+    "end": 58.9,
+    "hook": "IS AI EATING\nCANVA?",
+    "out": "higgs_09_canva.mp4",
+    "wm": "src/wm_white.png",
+    "fix": {
+      "Hicksfield": "Higgsfield"
+    }
   }
 ]
