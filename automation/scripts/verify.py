@@ -10,6 +10,7 @@ import subprocess
 import sys
 import urllib.request
 
+from check import generic_tag_problem
 from common import accounts, campaign
 from post import YTDLP
 
@@ -49,5 +50,8 @@ if __name__ == "__main__":
         print("UNREADABLE: open the post and check:", ", ".join(wanted(cfg, accounts()[entry["account"]]["platform"])))
         sys.exit(2)
     missing = [t for t in wanted(cfg, accounts()[entry["account"]]["platform"]) if t.lower() not in text.lower()]
-    print("MISSING from the live caption: " + ", ".join(missing) if missing else "CAPTION OK")
-    sys.exit(1 if missing else 0)
+    generic = generic_tag_problem(cfg, accounts()[entry["account"]]["platform"], text)
+    for e in generic:
+        print("LIVE " + e)
+    print("MISSING from the live caption: " + ", ".join(missing) if missing else "CAPTION OK" if not generic else "CAPTION NOT OK")
+    sys.exit(1 if missing or generic else 0)
