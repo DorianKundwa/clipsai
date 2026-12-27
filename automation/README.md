@@ -167,6 +167,7 @@ The loop runs once a day, not continuously. Each run tries to use every account 
 - **Empty pages are allowed.** Since 2026-12-27 a page with no campaign at 1,000 views or fewer in its genre gets no clip; report it.
 - **Swap weak campaigns (Dorian, 2026-12-27).** Before picking campaigns, check views per campaign on the live clips. A campaign with very low views (working line: median under 100 views after 48 hours, 3 or more clips) is replaced by one that meets the other rules.
 - **Follow what works (Dorian, 2026-12-27).** When a genre is working on a channel, pick more videos and campaigns of that genre for it, within the other rules.
+- **Where the effort goes (Dorian, 2026-12-27).** Refresh view counts at the start of every run. Human EXE and 404 Funny get the most clips, in the genres that work there. Lyrics, Morning Lyrics, ur instrumental, TJRClips and GameCutz Daily rest (near-zero views; `paused_until` in accounts.json). TikTok gets fewer, better clips: test a stronger first 2 seconds before adding volume. This replaces the empty-page effort and the week of daily music clips on the rested pages.
 - **Report first (Dorian, 2026-12-22):** before every run, run `python automation/scripts/report.py`, read the
   statuses on the Content Rewards Submissions page (approved, rejected, anything it asks for) and the totals on Earnings, and send Dorian that
   report in the project chat, starting with any clip that needs analytics. Then start the run.
