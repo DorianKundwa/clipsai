@@ -165,6 +165,7 @@ The loop runs once a day, not continuously. Each run tries to use every account 
   `via` is not `none` (16 accounts on 2026-12-20). Never more than 1 post per account per run. Use as many campaigns
   as that takes, usually 4 to 6.
 - **Empty pages are allowed.** Since 2026-12-27 a page with no campaign at 1,000 views or fewer in its genre gets no clip; report it.
+- **Swap weak campaigns (Dorian, 2026-12-27).** Before picking campaigns, check views per campaign on the live clips. A campaign with very low views (working line: median under 100 views after 48 hours, 3 or more clips) is replaced by one that meets the other rules.
 - **Report first (Dorian, 2026-12-22):** before every run, run `python automation/scripts/report.py`, read the
   statuses on the Content Rewards Submissions page (approved, rejected, anything it asks for) and the totals on Earnings, and send Dorian that
   report in the project chat, starting with any clip that needs analytics. Then start the run.
