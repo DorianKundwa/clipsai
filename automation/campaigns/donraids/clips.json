@@ -136,5 +136,24 @@
     960
    ]
   ]
+ },
+ {
+  "src": "src/clem.mp4",
+  "start": 18.5,
+  "end": 49,
+  "hook": "DON IS\nPLAYING HER?",
+  "out": "don_08_playing.mp4",
+  "fix": {
+   "Dom": "Don"
+  },
+  "fallback": 0.5
+ },
+ {
+  "src": "src/clem.mp4",
+  "start": 44,
+  "end": 74,
+  "hook": "BRITISH OR\nAUSSIE?",
+  "out": "don_09_accent.mp4",
+  "fallback": 0.5
  }
 ]

@@ -118,5 +118,13 @@
   "hook": "HE LETS IT\nALL OUT",
   "out": "v7_01_1160.mp4",
   "captions": false
+ },
+ {
+  "src": "src/audiotree.mp4",
+  "start": 540,
+  "end": 564,
+  "hook": "THAT VOICE\nTHOUGH",
+  "out": "v7_02_0300.mp4",
+  "captions": false
  }
 ]

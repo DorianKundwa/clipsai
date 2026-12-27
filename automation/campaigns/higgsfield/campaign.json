@@ -27,9 +27,9 @@
   "proof_required": "yes",
   "proof_details": "Ticket with analytics after the clip hits minimum payout; 40%+ of views from US, UK, CA, AU.",
   "budget": {
-    "left": 1837.0,
+    "left": 1829.0,
     "total": 4000.0,
-    "checked_utc": "2026-12-27T06:34:33Z"
+    "checked_utc": "2026-12-27T16:55:10Z"
   },
   "out_dir": "automation/campaigns/higgsfield/out",
   "banned_words": [],

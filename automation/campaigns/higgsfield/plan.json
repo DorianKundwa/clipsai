@@ -142,5 +142,40 @@
   ],
   "caption": "Why benchmarks miss what AI filmmaking needs.\n@HiggsfieldAI @20VC\n#aivideo #aifilmmaking #promptengineering #filmmaking",
   "title": "AI film prompts are 3,000 words long"
+ },
+ {
+  "file": "higgs_18_homes.mp4",
+  "cover": "higgs_18_homes_cover.jpg",
+  "account": "yt_humanexe",
+  "confirmed": [
+   "watermark",
+   "captions",
+   "hook"
+  ],
+  "caption": "Alex Mashrabov on where the money from his company sale went.\n@HiggsfieldAI @20VC\n#founderstory #money #family #entrepreneur",
+  "title": "He made over $1M and owns no property"
+ },
+ {
+  "file": "higgs_19_phd.mp4",
+  "cover": "higgs_19_phd_cover.jpg",
+  "account": "yt_humanexe",
+  "confirmed": [
+   "watermark",
+   "captions",
+   "hook"
+  ],
+  "caption": "Why cheaper open models can be enough for social video.\n@HiggsfieldAI @20VC\n#aivideo #socialmediamarketing #opensourceai #startups",
+  "title": "Viral videos don't need PhD-level AI"
+ },
+ {
+  "file": "higgs_20_hopping.mp4",
+  "cover": "higgs_20_hopping_cover.jpg",
+  "account": "ig_podbites",
+  "confirmed": [
+   "watermark",
+   "captions",
+   "hook"
+  ],
+  "caption": "His take on loyalty and hiring in Europe.\n@higgsfield.ai @20vchq\n#hiring #startups #europe #founder #podcastclips"
  }
 ]

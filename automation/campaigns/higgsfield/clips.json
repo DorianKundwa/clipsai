@@ -146,5 +146,47 @@
    "cloud": "Claude",
    "Astro": "Astra"
   }
+ },
+ {
+  "src": "src/hz_g.mp4",
+  "start": 0.9,
+  "end": 53,
+  "hook": "HE MADE $1M\nAND OWNS NO HOME",
+  "out": "higgs_18_homes.mp4",
+  "wm": "src/wm_white.png",
+  "fix": {
+   "Hicksfield": "Higgsfield",
+   "Cloud": "Claude",
+   "cloud": "Claude",
+   "Astro": "Astra"
+  }
+ },
+ {
+  "src": "src/hz_h.mp4",
+  "start": 0,
+  "end": 45,
+  "hook": "VIRAL VIDEOS\nDON'T NEED A PhD",
+  "out": "higgs_19_phd.mp4",
+  "wm": "src/wm_white.png",
+  "fix": {
+   "Hicksfield": "Higgsfield",
+   "Cloud": "Claude",
+   "cloud": "Claude",
+   "Astro": "Astra"
+  }
+ },
+ {
+  "src": "src/hz_i.mp4",
+  "start": 0,
+  "end": 42,
+  "hook": "IS JOB HOPPING\nA WEAKNESS?",
+  "out": "higgs_20_hopping.mp4",
+  "wm": "src/wm_white.png",
+  "fix": {
+   "Hicksfield": "Higgsfield",
+   "Cloud": "Claude",
+   "cloud": "Claude",
+   "Astro": "Astra"
+  }
  }
 ]
