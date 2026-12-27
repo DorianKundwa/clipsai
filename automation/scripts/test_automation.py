@@ -59,7 +59,9 @@ assert brief.problems("s", CFG, GOOD, IG, 20, 60, "2026-12-22T00:00:00Z")  # sta
 assert brief.problems("s", {"brief": {**CFG["brief"], "unresolved": ["x"]}}, GOOD, IG, 20, 60, NOW)
 assert brief.problems("s", {"brief": {**CFG["brief"], "dedicated": ["music"]}}, GOOD, {**IG, "fits": ["general"]}, 20, 60, NOW)
 assert wanted({"required_tags": ["#a"], "needs_ad": True, **CFG}, "instagram") == ["#a", "@x", "#ad"]
-from check import cap_problem
+from check import cap_problem, generic_tag_problem
+assert generic_tag_problem({}, "youtube", "Raid hits #Shorts #raid") == ["generic hashtag #shorts: use a targeted one"]
+assert generic_tag_problem({"required_tags": ["#fyp"]}, "tiktok", "#fyp #shortsighted") == []
 P = {"name": "p", "platform": "youtube"}
 assert cap_problem({"min_views": 1000}, P) == []
 assert cap_problem({"min_views": 1500, "step_up_reason": "x"}, P)

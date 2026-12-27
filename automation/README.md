@@ -55,6 +55,7 @@ automation/
   strongest vocal moment. `check.py` enforces the daily limit and the pause. Compare views on 2026-12-31.
 - Pick campaigns by CPM (dorian, 2026-12-23): list open campaigns highest pay per 1K first and give each page the best-paying one it qualifies for (genre, followers, audience country, approval, budget, payout views at or near 1K).
 - **Captions and hashtags (dorian, 2026-12-24):** where the brief does not specify them, use search words that match the video type and audience, to reach a general audience. What the brief specifies, including required tags and `#ad`, stays as written.
+  No generic tags such as `#shorts`, `#fyp` or `#viral` unless the brief requires them (Dorian, 2026-12-27); `check.py` refuses them.
 - **Every active page gets at least one clip in every run** (Dorian, 2026-12-19). Only campaigns whose minimum payout is
   reached at 1,000 views or fewer (Dorian, 2026-12-27). No step-up: if none fits a page, skip that page and say so.
   Work it out per platform: minimum payout divided by the rate per view ($2.25 at $1.50/1K is 1,500 views). Put the

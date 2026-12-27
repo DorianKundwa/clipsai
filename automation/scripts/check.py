@@ -9,6 +9,7 @@ refuses any file whose hash was already posted anywhere.
 import datetime as dt
 import json
 import subprocess
+import re
 import sys
 
 import brief
@@ -57,6 +58,18 @@ def cap_problem(cfg: dict, acct: "dict | None") -> "list[str]":
     platform = (acct or {}).get("platform")
     need = cfg.get("min_views_by_platform", {}).get(platform, cfg["min_views"])
     return [f"campaign pays from {need} views on {platform}, over {START_MIN_VIEWS}: skip it"] if need > START_MIN_VIEWS else []
+
+
+# Dorian, 2026-12-27: reach-bait tags say nothing about the video.
+GENERIC_TAGS = {"#shorts", "#short", "#youtubeshorts", "#ytshorts", "#reels", "#fyp", "#foryou", "#foryoupage",
+                "#viral", "#trending", "#explore", "#explorepage", "#xyzbca", "#video"}
+
+
+def generic_tag_problem(cfg: dict, platform: "str | None", text: str) -> "list[str]":
+    """A generic tag is allowed only where the campaign itself requires it."""
+    need = cfg.get("required_tags", []) + cfg.get("brief", {}).get("platform_tags", {}).get(platform, [])
+    bad = set(re.findall(r"#\w+", text.lower())) & GENERIC_TAGS - {t.lower() for t in need}
+    return [f"generic hashtag {t}: use a targeted one" for t in sorted(bad)]
 
 
 def closed_problem(cfg: dict) -> "list[str]":
@@ -117,6 +130,7 @@ def problems(slug: str, file_name: str) -> "list[str]":
 
     text = f"{entry.get('title', '')}\n{entry.get('caption', '')}"
     low = text.lower()
+    errs += generic_tag_problem(cfg, (acct or {}).get("platform"), text)
     errs += [f"missing required tag {t}" for t in cfg.get("required_tags", []) if t.lower() not in low]
     if cfg.get("needs_ad") and "#ad" not in low.split():
         errs.append("missing #ad")
