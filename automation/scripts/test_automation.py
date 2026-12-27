@@ -60,7 +60,9 @@ assert brief.problems("s", {"brief": {**CFG["brief"], "unresolved": ["x"]}}, GOO
 assert brief.problems("s", {"brief": {**CFG["brief"], "dedicated": ["music"]}}, GOOD, {**IG, "fits": ["general"]}, 20, 60, NOW)
 assert wanted({"required_tags": ["#a"], "needs_ad": True, **CFG}, "instagram") == ["#a", "@x", "#ad"]
 from check import cap_problem
-P = {"name": "p", "platform": "youtube", "max_min_views": 1000}
+P = {"name": "p", "platform": "youtube"}
 assert cap_problem({"min_views": 1000}, P) == []
 assert cap_problem({"min_views": 1500, "step_up_reason": "x"}, P)
+assert cap_problem({"min_views": 2500, "min_views_by_platform": {"youtube": 2000}}, P)
+assert cap_problem({"min_views": 1500, "min_views_by_platform": {"youtube": 1000}}, P) == []
 print("ok")

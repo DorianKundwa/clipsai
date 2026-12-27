@@ -55,14 +55,13 @@ automation/
   strongest vocal moment. `check.py` enforces the daily limit and the pause. Compare views on 2026-12-31.
 - Pick campaigns by CPM (dorian, 2026-12-23): list open campaigns highest pay per 1K first and give each page the best-paying one it qualifies for (genre, followers, audience country, approval, budget, payout views at or near 1K).
 - **Captions and hashtags (dorian, 2026-12-24):** where the brief does not specify them, use search words that match the video type and audience, to reach a general audience. What the brief specifies, including required tags and `#ad`, stays as written.
-- **Every active page gets at least one clip in every run** (Dorian, 2026-12-19). Start with campaigns that pay at 1,000
-  views or fewer. If none fits a page, raise the bar step by step (1,500, then 2,500, and so on) until one fits.
+- **Every active page gets at least one clip in every run** (Dorian, 2026-12-19). Only campaigns whose minimum payout is
+  reached at 1,000 views or fewer (Dorian, 2026-12-27). No step-up: if none fits a page, skip that page and say so.
   Work it out per platform: minimum payout divided by the rate per view ($2.25 at $1.50/1K is 1,500 views). Put the
-  highest result across the platforms we use in `min_views`. Over 1,000, `check.py` refuses the campaign unless
-  `campaign.json` has a `step_up_reason` that says why nothing cheaper fitted.
+  highest result in `min_views`, and per-platform differences in `min_views_by_platform`. `check.py` refuses the rest.
 - **Skip campaigns whose budget is almost used up** (Dorian, 2026-12-20), so clips do not go unpaid. Read the Budget box on
   the campaign page before cutting and again right before posting. Working limit: at least $500 and at least 25% of the
-  budget left. This also applies to replacements and step-ups.
+  budget left. This also applies to replacements.
 - **A page only gets clips of its own genre** (Dorian, 2026-12-20), so it does not attract the wrong audience. Fill `genre` in
   `campaign.json`; `check.py` refuses a clip whose genre is not in the page's `fits` list in `accounts.json`. Stepping up in
   views never excuses a genre mismatch.
@@ -148,7 +147,7 @@ New pages need no warm-up posts: every post is a campaign clip that gets submitt
 ## Music pages (Dorian, 2026-12-20)
 
 If the music pages' clips get few views, move them to another music campaign and keep switching, run by
-run, until one gets views. Keep the genre match and the 1K-view rule with step-up. 2026-12-21: moved from
+run, until one gets views. Keep the genre match and the 1K-view limit (no step-up). 2026-12-21: moved from
 Colorblind (0-342 views) to Allen Stone (yt_morninglyrics, yt_instrumental) and Santa Santana
 (yt_mellowmuse, yt_lyrics).
 
@@ -164,7 +163,7 @@ The loop runs once a day, not continuously. Each run tries to use every account 
 - **Target and cap:** 1 campaign post per run on every account in `accounts.json` whose `cr_linked` is true and
   `via` is not `none` (16 accounts on 2026-12-20). Never more than 1 post per account per run. Use as many campaigns
   as that takes, usually 4 to 6.
-- **No page ends a run empty.** When nothing at 1,000 views fits a page's genre, step up in views, never out of genre.
+- **Empty pages are allowed.** Since 2026-12-27 a page with no campaign at 1,000 views or fewer in its genre gets no clip; report it.
 - **Report first (Dorian, 2026-12-22):** before every run, run `python automation/scripts/report.py`, read the
   statuses on the Content Rewards Submissions page (approved, rejected, anything it asks for) and the totals on Earnings, and send Dorian that
   report in the project chat, starting with any clip that needs analytics. Then start the run.
@@ -291,7 +290,7 @@ caption back and submit it before uploading the next. Never upload a whole run f
 
 Run order (Dorian, 2026-12-26):
 1. Search for new campaigns first (new ones appear daily).
-2. Read the full brief. Pages with `max_min_views` in accounts.json get only campaigns paying by that; none means no clip.
+2. Read the full brief. No campaign above 1,000 views, on any page; none fits means no clip.
 3. Show a sample of any new edit style before posting it.
 4. Per clip: metadata, rule check, post, submit the link. Then the next clip.
 

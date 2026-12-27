@@ -53,10 +53,10 @@ def budget_problem(budget: "dict | None", now: str) -> "list[str]":
 
 
 def cap_problem(cfg: dict, acct: "dict | None") -> "list[str]":
-    """Dorian, 2026-12-26: a page near 1K views only gets campaigns that pay by then. No step-up override."""
-    cap = (acct or {}).get("max_min_views")
-    need = cfg.get("min_views_by_platform", {}).get((acct or {}).get("platform"), cfg.get("min_views", 0))
-    return [f"{acct['name']} only takes campaigns paying by {cap} views, this one needs {need}"] if cap and need > cap else []
+    """Dorian, 2026-12-27: no page takes a campaign whose minimum payout needs more than 1,000 views. No override."""
+    platform = (acct or {}).get("platform")
+    need = cfg.get("min_views_by_platform", {}).get(platform, cfg["min_views"])
+    return [f"campaign pays from {need} views on {platform}, over {START_MIN_VIEWS}: skip it"] if need > START_MIN_VIEWS else []
 
 
 def closed_problem(cfg: dict) -> "list[str]":
@@ -87,8 +87,6 @@ def problems(slug: str, file_name: str) -> "list[str]":
     if not path.exists():
         return [f"missing file {path}"]
     errs = []
-    if cfg["min_views"] > START_MIN_VIEWS and not cfg.get("step_up_reason"):
-        errs.append(f"campaign pays from {cfg['min_views']} views, over {START_MIN_VIEWS}: look lower first, then set step_up_reason")
     acct = accounts().get(entry["account"])
     if acct is None:
         errs.append(f"unknown account {entry['account']}")
