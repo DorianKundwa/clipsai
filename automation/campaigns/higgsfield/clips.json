@@ -188,5 +188,47 @@
    "cloud": "Claude",
    "Astro": "Astra"
   }
+ },
+ {
+  "src": "src/hz_j.mp4",
+  "start": 0,
+  "end": 59,
+  "hook": "HALF THE TEAM\nMAKES VIDEOS?",
+  "out": "higgs_21_noads.mp4",
+  "wm": "src/wm_white.png",
+  "fix": {
+   "Hicksfield": "Higgsfield",
+   "Cloud": "Claude",
+   "cloud": "Claude",
+   "Astro": "Astra"
+  }
+ },
+ {
+  "src": "src/hz_k.mp4",
+  "start": 0,
+  "end": 39,
+  "hook": "HE SAW THE MEDIA\nSHIFT EARLY",
+  "out": "higgs_22_yuri.mp4",
+  "wm": "src/wm_white.png",
+  "fix": {
+   "Hicksfield": "Higgsfield",
+   "Cloud": "Claude",
+   "cloud": "Claude",
+   "Astro": "Astra"
+  }
+ },
+ {
+  "src": "src/hz_l.mp4",
+  "start": 0,
+  "end": 39,
+  "hook": "MICROMANAGEMENT\nOR FOCUS?",
+  "out": "higgs_23_micro.mp4",
+  "wm": "src/wm_white.png",
+  "fix": {
+   "Hicksfield": "Higgsfield",
+   "Cloud": "Claude",
+   "cloud": "Claude",
+   "Astro": "Astra"
+  }
  }
 ]

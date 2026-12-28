@@ -155,5 +155,60 @@
   "hook": "BRITISH OR\nAUSSIE?",
   "out": "don_09_accent.mp4",
   "fallback": 0.5
+ },
+ {
+  "src": "src/clem.mp4",
+  "start": 86,
+  "end": 114,
+  "hook": "IS THAT A\nGREEN SCREEN?",
+  "out": "don_10_attic.mp4",
+  "fix": {
+   "Dom": "Don"
+  },
+  "fallback": 0.5
+ },
+ {
+  "src": "src/clem.mp4",
+  "start": 115,
+  "end": 137,
+  "hook": "RATCHET OR\nJAK AND DAXTER?",
+  "out": "don_11_ratchet.mp4",
+  "fix": {
+   "Dom": "Don"
+  },
+  "fallback": 0.5
+ },
+ {
+  "src": "src/clem.mp4",
+  "start": 137,
+  "end": 174,
+  "hook": "WHY SHE STOPPED\nDAILY STREAMS",
+  "out": "don_12_weekends.mp4",
+  "fix": {
+   "Dom": "Don"
+  },
+  "fallback": 0.5
+ },
+ {
+  "src": "src/clem.mp4",
+  "start": 270,
+  "end": 301,
+  "hook": "WHEN THE RAID\nSLOWS TWITCH DOWN",
+  "out": "don_13_twitch.mp4",
+  "fix": {
+   "Dom": "Don"
+  },
+  "fallback": 0.5
+ },
+ {
+  "src": "src/clem.mp4",
+  "start": 301,
+  "end": 330,
+  "hook": "THE MOVIE REVIEW\nSHE OWES CHAT",
+  "out": "don_14_review.mp4",
+  "fix": {
+   "Dom": "Don"
+  },
+  "fallback": 0.5
  }
 ]

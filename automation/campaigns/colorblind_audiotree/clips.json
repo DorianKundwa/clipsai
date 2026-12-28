@@ -126,5 +126,37 @@
   "hook": "THAT VOICE\nTHOUGH",
   "out": "v7_02_0300.mp4",
   "captions": false
+ },
+ {
+  "src": "src/audiotree.mp4",
+  "start": 340,
+  "end": 364,
+  "hook": "TURN THIS UP",
+  "out": "v7_03_0340.mp4",
+  "captions": false
+ },
+ {
+  "src": "src/audiotree.mp4",
+  "start": 800,
+  "end": 824,
+  "hook": "THE CHORUS\nHITS HARD",
+  "out": "v7_04_0800.mp4",
+  "captions": false
+ },
+ {
+  "src": "src/audiotree.mp4",
+  "start": 840,
+  "end": 864,
+  "hook": "LIVE AND\nNO MERCY",
+  "out": "v7_05_0840.mp4",
+  "captions": false
+ },
+ {
+  "src": "src/audiotree.mp4",
+  "start": 170,
+  "end": 194,
+  "hook": "HE MEANT\nEVERY NOTE",
+  "out": "v7_06_0170.mp4",
+  "captions": false
  }
 ]
