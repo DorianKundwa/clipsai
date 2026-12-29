@@ -1,0 +1,56 @@
+{
+  "name": "Jamieson Podcast Campaign",
+  "genre": [
+    "podcast",
+    "entertainment",
+    "general"
+  ],
+  "cr_campaign_id": "1bf8b9bb-54a9-4da9-8c4a-89b3bbd06f84",
+  "cr_url": "https://contentrewards.com/c/campaigns/1bf8b9bb-54a9-4da9-8c4a-89b3bbd06f84",
+  "brief_url": "https://contentrewards.com/c/campaigns/1bf8b9bb-54a9-4da9-8c4a-89b3bbd06f84",
+  "pay_per_1k": 2.0,
+  "min_views": 1000,
+  "layout": "blurfit",
+  "platforms": [
+    "tiktok",
+    "instagram"
+  ],
+  "length_s": [
+    20,
+    90
+  ],
+  "audio": "original",
+  "required_tags": [
+    "#Jamieson"
+  ],
+  "proof_required": "on request",
+  "proof_details": "2%+ like rate; 40%+ viewers from US, UK, CA, AU.",
+  "budget": {
+    "left": 725.0,
+    "total": 1000.0,
+    "checked_utc": "2026-12-29T17:53:34Z"
+  },
+  "out_dir": "automation/campaigns/jamiesonpod/out",
+  "banned_words": [],
+  "needs_ad": false,
+  "submissions_closed": null,
+  "brief": {
+    "read_utc": "2026-12-29T17:42:02Z",
+    "clip": {
+      "footage": "only the campaign's Jamieson podcast videos, about his music",
+      "captions": "captions, subtitles and a strong hook"
+    },
+    "after": [
+      "2% like rate and 40% tier-1 audience (not yet known for PodBites)"
+    ],
+    "platform_tags": {
+      "tiktok": [
+        "@jamiesonofficialtiktok"
+      ],
+      "instagram": [
+        "@jamiesontheartist"
+      ]
+    }
+  },
+  "joined": true
+}

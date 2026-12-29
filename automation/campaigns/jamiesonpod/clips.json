@@ -1,0 +1,38 @@
+[
+ {
+  "src": "src/p4.mp4",
+  "start": 0,
+  "end": 36.4,
+  "hook": "",
+  "out": "jp_01_voice.mp4",
+  "captions": false,
+  "boxes": [
+   [
+    436,
+    775,
+    14,
+    20,
+    1920
+   ]
+  ],
+  "hook_y": -500
+ },
+ {
+  "src": "src/p3.mp4",
+  "start": 0,
+  "end": 24.6,
+  "hook": "HIS SHOWS\nWILL BE FREE?",
+  "out": "jp_02_free.mp4",
+  "captions": false,
+  "boxes": [
+   [
+    436,
+    775,
+    14,
+    20,
+    1920
+   ]
+  ],
+  "hook_y": 230
+ }
+]
