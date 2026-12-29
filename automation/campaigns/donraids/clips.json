@@ -210,5 +210,32 @@
    "Dom": "Don"
   },
   "fallback": 0.5
+ },
+ {
+  "src": "src/clem.mp4",
+  "start": 216.5,
+  "end": 247.6,
+  "hook": "She is streaming\nfrom where?",
+  "out": "don_15_nz.mp4"
+ },
+ {
+  "src": "src/clem.mp4",
+  "start": 187.0,
+  "end": 216.3,
+  "hook": "Pikmin or\nJak and Daxter?",
+  "out": "don_16_pikmin.mp4",
+  "fix": {
+   "Jack": "Jak",
+   "Dexter": "Daxter",
+   "Dexter,": "Daxter,",
+   "Dexter?": "Daxter?"
+  }
+ },
+ {
+  "src": "src/clem.mp4",
+  "start": 247.9,
+  "end": 270.0,
+  "hook": "What did the raid\ninterrupt?",
+  "out": "don_17_kiwi.mp4"
  }
 ]

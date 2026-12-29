@@ -1,0 +1,36 @@
+[
+ {
+  "src": "src/teen.mp4",
+  "start": 8.0,
+  "end": 50.0,
+  "hook": "MILLIONAIRE\nAT 16?",
+  "out": "jw_01_snap.mp4",
+  "boxes": [
+   [
+    608,
+    1080,
+    640,
+    0,
+    1920
+   ]
+  ],
+  "cap_y": 1300
+ },
+ {
+  "src": "src/teen.mp4",
+  "start": 139.8,
+  "end": 178.6,
+  "hook": "SNEAKERS PAY\nHOW MUCH?",
+  "out": "jw_02_sneakers.mp4",
+  "boxes": [
+   [
+    608,
+    1080,
+    640,
+    0,
+    1920
+   ]
+  ],
+  "cap_y": 1300
+ }
+]

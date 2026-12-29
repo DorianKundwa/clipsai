@@ -1,0 +1,50 @@
+{
+ "name": "Jordan Welch Clipping",
+ "genre": [
+  "podcast",
+  "entertainment",
+  "general"
+ ],
+ "cr_campaign_id": "8b871c87-7a03-44be-9bcd-382f73ed34a7",
+ "cr_url": "https://contentrewards.com/c/campaigns/8b871c87-7a03-44be-9bcd-382f73ed34a7",
+ "brief_url": "https://app.notion.com/p/Jordan-Welch-Campaign-Rules-4340395e47eb81fe85b8d3f81e8025c1",
+ "pay_per_1k": 1.0,
+ "min_views": 1000,
+ "layout": "blurfit",
+ "platforms": [
+  "tiktok",
+  "instagram"
+ ],
+ "length_s": [
+  15,
+  90
+ ],
+ "audio": "original",
+ "required_tags": [
+  "@jordanwelchyt",
+  "@jordanwelch"
+ ],
+ "proof_required": "on request",
+ "proof_details": "30%+ of audience in the US.",
+ "budget": {
+  "left": 5290.0,
+  "total": 6000.0,
+  "checked_utc": "2026-12-29T07:50:24Z"
+ },
+ "out_dir": "automation/campaigns/jordanwelch/out",
+ "banned_words": [],
+ "needs_ad": false,
+ "submissions_closed": null,
+ "brief": {
+  "read_utc": "2026-12-29T07:50:24Z",
+  "clip": {
+   "footage": "only the supplied vault footage (also on Jordan's own YouTube), Jordan visible",
+   "captions": "accurate captions, meaning preserved"
+  },
+  "after": [
+   "30%+ US audience (TikTok PodBites audience not yet known)"
+  ],
+  "platform_tags": {}
+ },
+ "joined": true
+}
