@@ -1,356 +1,496 @@
 [
-  {
-    "src": "src/luigi.mp4",
-    "start": 17,
-    "end": 45,
-    "hook": "A SURPRISE RAID\nHIT HIS STREAM",
-    "out": "don_02_luigi.mp4",
-    "boxes": [
-      [
-        866,
-        770,
-        300,
-        0,
-        960
-      ],
-      [
-        250,
-        222,
-        1670,
-        840,
-        960
-      ]
-    ]
+ {
+  "src": "src/luigi.mp4",
+  "start": 17,
+  "end": 45,
+  "hook": "A SURPRISE RAID\nHIT HIS STREAM",
+  "out": "don_02_luigi.mp4",
+  "boxes": [
+   [
+    866,
+    770,
+    300,
+    0,
+    960
+   ],
+   [
+    250,
+    222,
+    1670,
+    840,
+    960
+   ]
+  ]
+ },
+ {
+  "src": "src/john.mp4",
+  "start": 1,
+  "end": 30,
+  "hook": "WHO IS\nRAIDING HIM?",
+  "out": "don_03_john.mp4",
+  "boxes": [
+   [
+    405,
+    360,
+    1470,
+    720,
+    960
+   ],
+   [
+    900,
+    800,
+    350,
+    220,
+    960
+   ]
+  ]
+ },
+ {
+  "src": "src/luvstar.mp4",
+  "start": 20,
+  "end": 53,
+  "hook": "HER CHAT\nJUST BROKE",
+  "out": "don_04_luvstar.mp4",
+  "boxes": [
+   [
+    320,
+    285,
+    0,
+    0,
+    960
+   ],
+   [
+    900,
+    800,
+    600,
+    250,
+    960
+   ]
+  ]
+ },
+ {
+  "src": "src/luvstar.mp4",
+  "start": 38,
+  "end": 66,
+  "hook": "WHO SENT\nTHEM ALL?",
+  "out": "don_05_chat.mp4",
+  "boxes": [
+   [
+    320,
+    285,
+    0,
+    0,
+    960
+   ],
+   [
+    900,
+    800,
+    600,
+    250,
+    960
+   ]
+  ]
+ },
+ {
+  "src": "src/luigi.mp4",
+  "start": 30,
+  "end": 60,
+  "hook": "THE RAID\nBROKE HIM",
+  "out": "don_06_break.mp4",
+  "boxes": [
+   [
+    866,
+    770,
+    300,
+    0,
+    960
+   ],
+   [
+    250,
+    222,
+    1670,
+    840,
+    960
+   ]
+  ]
+ },
+ {
+  "src": "src/john.mp4",
+  "start": 33,
+  "end": 63,
+  "hook": "ARE THESE\nBOTS?!",
+  "out": "don_07_bots.mp4",
+  "boxes": [
+   [
+    405,
+    360,
+    1470,
+    720,
+    960
+   ],
+   [
+    900,
+    800,
+    350,
+    220,
+    960
+   ]
+  ]
+ },
+ {
+  "src": "src/clem.mp4",
+  "start": 18.5,
+  "end": 49,
+  "hook": "DON IS\nPLAYING HER?",
+  "out": "don_08_playing.mp4",
+  "fix": {
+   "Dom": "Don"
   },
-  {
-    "src": "src/john.mp4",
-    "start": 1,
-    "end": 30,
-    "hook": "WHO IS\nRAIDING HIM?",
-    "out": "don_03_john.mp4",
-    "boxes": [
-      [
-        405,
-        360,
-        1470,
-        720,
-        960
-      ],
-      [
-        900,
-        800,
-        350,
-        220,
-        960
-      ]
-    ]
+  "fallback": 0.5
+ },
+ {
+  "src": "src/clem.mp4",
+  "start": 44,
+  "end": 74,
+  "hook": "BRITISH OR\nAUSSIE?",
+  "out": "don_09_accent.mp4",
+  "fallback": 0.5
+ },
+ {
+  "src": "src/clem.mp4",
+  "start": 86,
+  "end": 114,
+  "hook": "IS THAT A\nGREEN SCREEN?",
+  "out": "don_10_attic.mp4",
+  "fix": {
+   "Dom": "Don"
   },
-  {
-    "src": "src/luvstar.mp4",
-    "start": 20,
-    "end": 53,
-    "hook": "HER CHAT\nJUST BROKE",
-    "out": "don_04_luvstar.mp4",
-    "boxes": [
-      [
-        320,
-        285,
-        0,
-        0,
-        960
-      ],
-      [
-        900,
-        800,
-        600,
-        250,
-        960
-      ]
-    ]
+  "fallback": 0.5
+ },
+ {
+  "src": "src/clem.mp4",
+  "start": 115,
+  "end": 137,
+  "hook": "RATCHET OR\nJAK AND DAXTER?",
+  "out": "don_11_ratchet.mp4",
+  "fix": {
+   "Dom": "Don"
   },
-  {
-    "src": "src/luvstar.mp4",
-    "start": 38,
-    "end": 66,
-    "hook": "WHO SENT\nTHEM ALL?",
-    "out": "don_05_chat.mp4",
-    "boxes": [
-      [
-        320,
-        285,
-        0,
-        0,
-        960
-      ],
-      [
-        900,
-        800,
-        600,
-        250,
-        960
-      ]
-    ]
+  "fallback": 0.5
+ },
+ {
+  "src": "src/clem.mp4",
+  "start": 137,
+  "end": 174,
+  "hook": "WHY SHE STOPPED\nDAILY STREAMS",
+  "out": "don_12_weekends.mp4",
+  "fix": {
+   "Dom": "Don"
   },
-  {
-    "src": "src/luigi.mp4",
-    "start": 30,
-    "end": 60,
-    "hook": "THE RAID\nBROKE HIM",
-    "out": "don_06_break.mp4",
-    "boxes": [
-      [
-        866,
-        770,
-        300,
-        0,
-        960
-      ],
-      [
-        250,
-        222,
-        1670,
-        840,
-        960
-      ]
-    ]
+  "fallback": 0.5
+ },
+ {
+  "src": "src/clem.mp4",
+  "start": 270,
+  "end": 301,
+  "hook": "WHEN THE RAID\nSLOWS TWITCH DOWN",
+  "out": "don_13_twitch.mp4",
+  "fix": {
+   "Dom": "Don"
   },
-  {
-    "src": "src/john.mp4",
-    "start": 33,
-    "end": 63,
-    "hook": "ARE THESE\nBOTS?!",
-    "out": "don_07_bots.mp4",
-    "boxes": [
-      [
-        405,
-        360,
-        1470,
-        720,
-        960
-      ],
-      [
-        900,
-        800,
-        350,
-        220,
-        960
-      ]
-    ]
+  "fallback": 0.5
+ },
+ {
+  "src": "src/clem.mp4",
+  "start": 301,
+  "end": 330,
+  "hook": "THE MOVIE REVIEW\nSHE OWES CHAT",
+  "out": "don_14_review.mp4",
+  "fix": {
+   "Dom": "Don"
   },
-  {
-    "src": "src/clem.mp4",
-    "start": 18.5,
-    "end": 49,
-    "hook": "DON IS\nPLAYING HER?",
-    "out": "don_08_playing.mp4",
-    "fix": {
-      "Dom": "Don"
-    },
-    "fallback": 0.5
-  },
-  {
-    "src": "src/clem.mp4",
-    "start": 44,
-    "end": 74,
-    "hook": "BRITISH OR\nAUSSIE?",
-    "out": "don_09_accent.mp4",
-    "fallback": 0.5
-  },
-  {
-    "src": "src/clem.mp4",
-    "start": 86,
-    "end": 114,
-    "hook": "IS THAT A\nGREEN SCREEN?",
-    "out": "don_10_attic.mp4",
-    "fix": {
-      "Dom": "Don"
-    },
-    "fallback": 0.5
-  },
-  {
-    "src": "src/clem.mp4",
-    "start": 115,
-    "end": 137,
-    "hook": "RATCHET OR\nJAK AND DAXTER?",
-    "out": "don_11_ratchet.mp4",
-    "fix": {
-      "Dom": "Don"
-    },
-    "fallback": 0.5
-  },
-  {
-    "src": "src/clem.mp4",
-    "start": 137,
-    "end": 174,
-    "hook": "WHY SHE STOPPED\nDAILY STREAMS",
-    "out": "don_12_weekends.mp4",
-    "fix": {
-      "Dom": "Don"
-    },
-    "fallback": 0.5
-  },
-  {
-    "src": "src/clem.mp4",
-    "start": 270,
-    "end": 301,
-    "hook": "WHEN THE RAID\nSLOWS TWITCH DOWN",
-    "out": "don_13_twitch.mp4",
-    "fix": {
-      "Dom": "Don"
-    },
-    "fallback": 0.5
-  },
-  {
-    "src": "src/clem.mp4",
-    "start": 301,
-    "end": 330,
-    "hook": "THE MOVIE REVIEW\nSHE OWES CHAT",
-    "out": "don_14_review.mp4",
-    "fix": {
-      "Dom": "Don"
-    },
-    "fallback": 0.5
-  },
-  {
-    "src": "src/clem.mp4",
-    "start": 216.5,
-    "end": 247.6,
-    "hook": "She is streaming\nfrom where?",
-    "out": "don_15_nz.mp4"
-  },
-  {
-    "src": "src/clem.mp4",
-    "start": 187.0,
-    "end": 216.3,
-    "hook": "Pikmin or\nJak and Daxter?",
-    "out": "don_16_pikmin.mp4",
-    "fix": {
-      "Jack": "Jak",
-      "Dexter": "Daxter",
-      "Dexter,": "Daxter,",
-      "Dexter?": "Daxter?"
-    }
-  },
-  {
-    "src": "src/clem.mp4",
-    "start": 247.9,
-    "end": 270.0,
-    "hook": "What did the raid\ninterrupt?",
-    "out": "don_17_kiwi.mp4"
-  },
-  {
-    "src": "src/queso.mp4",
-    "start": 6,
-    "end": 40,
-    "hook": "RAIDED MID\nSNIPER BRAG",
-    "out": "don_18_queso.mp4",
-    "boxes": [
-      [
-        480,
-        270,
-        1425,
-        330,
-        608
-      ],
-      [
-        888,
-        1080,
-        516,
-        0,
-        1312
-      ]
-    ],
-    "cap_y": 1400,
-    "fix": {
-      "Paraso": "Parasocial",
-      "Benett": "Benitez",
-      "Paraso's": "Parasocial's"
-    }
-  },
-  {
-    "src": "src/crackt.mp4",
-    "start": 30,
-    "end": 66,
-    "hook": "RAIDED IN THE\nGETAWAY CAR",
-    "out": "don_19_crackt.mp4",
-    "boxes": [
-      [
-        510,
-        290,
-        20,
-        640,
-        614
-      ],
-      [
-        893,
-        1080,
-        513,
-        0,
-        1306
-      ]
-    ],
-    "cap_y": 1400
-  },
-  {
-    "src": "src/tequila.mp4",
-    "start": 7,
-    "end": 54,
-    "hook": "HIS CHAT BOX\nCOULD NOT COPE",
-    "out": "don_20_tequila.mp4",
-    "boxes": [
-      [
-        405,
-        720,
-        420,
-        0,
-        1920
-      ]
-    ],
-    "cap_y": 1400
-  },
-  {
-    "src": "src/charlow.mp4",
-    "start": 29,
-    "end": 54,
-    "hook": "THAT IS A\nLOT OF RAID",
-    "out": "don_21_charlow.mp4",
-    "boxes": [
-      [
-        608,
-        1080,
-        656,
-        0,
-        1920
-      ]
-    ],
-    "cap_y": 1400
-  },
-  {
-    "src": "src/queso.mp4",
-    "start": 40,
-    "end": 72,
-    "hook": "THE RAID THAT\nKEEPS COMING",
-    "out": "don_22_keeps.mp4",
-    "boxes": [
-      [
-        480,
-        270,
-        1425,
-        330,
-        608
-      ],
-      [
-        888,
-        1080,
-        516,
-        0,
-        1312
-      ]
-    ],
-    "cap_y": 1400,
-    "fix": {
-      "Paraso": "Parasocial",
-      "Benett": "Benitez"
-    }
+  "fallback": 0.5
+ },
+ {
+  "src": "src/clem.mp4",
+  "start": 216.5,
+  "end": 247.6,
+  "hook": "She is streaming\nfrom where?",
+  "out": "don_15_nz.mp4"
+ },
+ {
+  "src": "src/clem.mp4",
+  "start": 187.0,
+  "end": 216.3,
+  "hook": "Pikmin or\nJak and Daxter?",
+  "out": "don_16_pikmin.mp4",
+  "fix": {
+   "Jack": "Jak",
+   "Dexter": "Daxter",
+   "Dexter,": "Daxter,",
+   "Dexter?": "Daxter?"
   }
+ },
+ {
+  "src": "src/clem.mp4",
+  "start": 247.9,
+  "end": 270.0,
+  "hook": "What did the raid\ninterrupt?",
+  "out": "don_17_kiwi.mp4"
+ },
+ {
+  "src": "src/queso.mp4",
+  "start": 6,
+  "end": 40,
+  "hook": "RAIDED MID\nSNIPER BRAG",
+  "out": "don_18_queso.mp4",
+  "boxes": [
+   [
+    480,
+    270,
+    1425,
+    330,
+    608
+   ],
+   [
+    888,
+    1080,
+    516,
+    0,
+    1312
+   ]
+  ],
+  "cap_y": 1400,
+  "fix": {
+   "Paraso": "Parasocial",
+   "Benett": "Benitez",
+   "Paraso's": "Parasocial's"
+  }
+ },
+ {
+  "src": "src/crackt.mp4",
+  "start": 30,
+  "end": 66,
+  "hook": "RAIDED IN THE\nGETAWAY CAR",
+  "out": "don_19_crackt.mp4",
+  "boxes": [
+   [
+    510,
+    290,
+    20,
+    640,
+    614
+   ],
+   [
+    893,
+    1080,
+    513,
+    0,
+    1306
+   ]
+  ],
+  "cap_y": 1400
+ },
+ {
+  "src": "src/tequila.mp4",
+  "start": 7,
+  "end": 54,
+  "hook": "HIS CHAT BOX\nCOULD NOT COPE",
+  "out": "don_20_tequila.mp4",
+  "boxes": [
+   [
+    405,
+    720,
+    420,
+    0,
+    1920
+   ]
+  ],
+  "cap_y": 1400
+ },
+ {
+  "src": "src/charlow.mp4",
+  "start": 29,
+  "end": 54,
+  "hook": "THAT IS A\nLOT OF RAID",
+  "out": "don_21_charlow.mp4",
+  "boxes": [
+   [
+    608,
+    1080,
+    656,
+    0,
+    1920
+   ]
+  ],
+  "cap_y": 1400
+ },
+ {
+  "src": "src/queso.mp4",
+  "start": 40,
+  "end": 72,
+  "hook": "THE RAID THAT\nKEEPS COMING",
+  "out": "don_22_keeps.mp4",
+  "boxes": [
+   [
+    480,
+    270,
+    1425,
+    330,
+    608
+   ],
+   [
+    888,
+    1080,
+    516,
+    0,
+    1312
+   ]
+  ],
+  "cap_y": 1400,
+  "fix": {
+   "Paraso": "Parasocial",
+   "Benett": "Benitez"
+  }
+ },
+ {
+  "src": "src/r_azzy.mp4",
+  "start": 9,
+  "end": 45,
+  "hook": "IT'S\nHAPPENING",
+  "out": "don_23_azzy.mp4",
+  "boxes": [
+   [
+    740,
+    560,
+    1180,
+    0,
+    818
+   ],
+   [
+    1058,
+    1080,
+    360,
+    0,
+    1102
+   ]
+  ],
+  "cap_y": 1400,
+  "fix": {
+   "Paraso": "Parasocial",
+   "Benett": "Benitez"
+  }
+ },
+ {
+  "src": "src/r_rembot.mp4",
+  "start": 12,
+  "end": 46,
+  "hook": "RAIDED MID\nGAME DEV",
+  "out": "don_24_crab.mp4",
+  "boxes": [
+   [
+    540,
+    395,
+    0,
+    90,
+    790
+   ],
+   [
+    675,
+    706,
+    300,
+    374,
+    1130
+   ]
+  ],
+  "cap_y": 1400,
+  "fix": {
+   "Paraso": "Parasocial",
+   "Benett": "Benitez"
+  }
+ },
+ {
+  "src": "src/r_zay.mp4",
+  "start": 11,
+  "end": 48,
+  "hook": "CHAT TOO FAST\nTO READ",
+  "out": "don_25_kahoot.mp4",
+  "boxes": [
+   [
+    318,
+    300,
+    1602,
+    0,
+    1019
+   ],
+   [
+    900,
+    750,
+    540,
+    240,
+    901
+   ]
+  ],
+  "cap_y": 1400,
+  "fix": {
+   "Paraso": "Parasocial",
+   "Benett": "Benitez"
+  }
+ },
+ {
+  "src": "src/r_zoey.mp4",
+  "start": 17,
+  "end": 55,
+  "hook": "QUAKE, THEN\nTHIS HIT",
+  "out": "don_26_quake.mp4",
+  "boxes": [
+   [
+    444,
+    250,
+    1476,
+    443,
+    608
+   ],
+   [
+    890,
+    1080,
+    515,
+    0,
+    1312
+   ]
+  ],
+  "cap_y": 1400,
+  "fix": {
+   "Paraso": "Parasocial",
+   "Benett": "Benitez"
+  }
+ },
+ {
+  "src": "src/r_nick.mp4",
+  "start": 62,
+  "end": 91,
+  "hook": "THE RAID HITS\nMID DUOS",
+  "out": "don_27_duos.mp4",
+  "boxes": [
+   [
+    646,
+    574,
+    200,
+    506,
+    960
+   ],
+   [
+    646,
+    574,
+    1250,
+    506,
+    960
+   ]
+  ],
+  "cap_y": 1400,
+  "fix": {
+   "Paraso": "Parasocial",
+   "Benett": "Benitez"
+  }
+ }
 ]

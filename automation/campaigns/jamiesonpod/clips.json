@@ -1,74 +1,110 @@
 [
-  {
-    "src": "src/p4.mp4",
-    "start": 0,
-    "end": 36.4,
-    "hook": "",
-    "out": "jp_01_voice.mp4",
-    "captions": false,
-    "boxes": [
-      [
-        436,
-        775,
-        14,
-        20,
-        1920
-      ]
-    ],
-    "hook_y": -500
-  },
-  {
-    "src": "src/p3.mp4",
-    "start": 0,
-    "end": 24.6,
-    "hook": "HIS SHOWS\nWILL BE FREE?",
-    "out": "jp_02_free.mp4",
-    "captions": false,
-    "boxes": [
-      [
-        436,
-        775,
-        14,
-        20,
-        1920
-      ]
-    ],
-    "hook_y": 230
-  },
-  {
-    "src": "src/p2.mp4",
-    "start": 0,
-    "end": 63.4,
-    "hook": "",
-    "hook_y": -500,
-    "out": "jp_03_family.mp4",
-    "captions": false,
-    "boxes": [
-      [
-        436,
-        775,
-        14,
-        20,
-        1920
-      ]
-    ]
-  },
-  {
-    "src": "src/p1.mp4",
-    "start": 0,
-    "end": 30.6,
-    "hook": "",
-    "hook_y": -500,
-    "out": "jp_04_grow.mp4",
-    "captions": false,
-    "boxes": [
-      [
-        436,
-        775,
-        14,
-        20,
-        1920
-      ]
-    ]
-  }
+ {
+  "src": "src/p4.mp4",
+  "start": 0,
+  "end": 36.4,
+  "hook": "",
+  "out": "jp_01_voice.mp4",
+  "captions": false,
+  "boxes": [
+   [
+    436,
+    775,
+    14,
+    20,
+    1920
+   ]
+  ],
+  "hook_y": -500
+ },
+ {
+  "src": "src/p3.mp4",
+  "start": 0,
+  "end": 24.6,
+  "hook": "HIS SHOWS\nWILL BE FREE?",
+  "out": "jp_02_free.mp4",
+  "captions": false,
+  "boxes": [
+   [
+    436,
+    775,
+    14,
+    20,
+    1920
+   ]
+  ],
+  "hook_y": 230
+ },
+ {
+  "src": "src/p2.mp4",
+  "start": 0,
+  "end": 63.4,
+  "hook": "",
+  "hook_y": -500,
+  "out": "jp_03_family.mp4",
+  "captions": false,
+  "boxes": [
+   [
+    436,
+    775,
+    14,
+    20,
+    1920
+   ]
+  ]
+ },
+ {
+  "src": "src/p1.mp4",
+  "start": 0,
+  "end": 30.6,
+  "hook": "",
+  "hook_y": -500,
+  "out": "jp_04_grow.mp4",
+  "captions": false,
+  "boxes": [
+   [
+    436,
+    775,
+    14,
+    20,
+    1920
+   ]
+  ]
+ },
+ {
+  "src": "src/p4.mp4",
+  "start": 36.4,
+  "end": 56.9,
+  "hook": "",
+  "hook_y": -500,
+  "out": "jp_05_voice.mp4",
+  "captions": false,
+  "boxes": [
+   [
+    436,
+    775,
+    14,
+    20,
+    1920
+   ]
+  ]
+ },
+ {
+  "src": "src/p4.mp4",
+  "start": 57.1,
+  "end": 84.9,
+  "hook": "",
+  "hook_y": -500,
+  "out": "jp_06_setup.mp4",
+  "captions": false,
+  "boxes": [
+   [
+    436,
+    775,
+    14,
+    20,
+    1920
+   ]
+  ]
+ }
 ]

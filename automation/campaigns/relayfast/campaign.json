@@ -1,0 +1,53 @@
+{
+ "name": "Claude to GPT in one line | relay.fast",
+ "genre": [
+  "tech",
+  "explainer"
+ ],
+ "cr_campaign_id": "5815c657-e891-4e4e-a342-95e7af1f0af3",
+ "cr_url": "https://contentrewards.com/c/campaigns/5815c657-e891-4e4e-a342-95e7af1f0af3",
+ "brief_url": "https://relay.fast/downloads/creator-kit",
+ "pay_per_1k": 2.0,
+ "min_views": 1000,
+ "budget": {
+  "left": 1000,
+  "total": 1000,
+  "checked_utc": "2026-12-30T19:07:42Z"
+ },
+ "proof_required": "no",
+ "proof_details": "Nothing stated on the campaign page or creator kit.",
+ "layout": "blurfit",
+ "platforms": [
+  "youtube",
+  "tiktok",
+  "instagram"
+ ],
+ "length_s": [
+  15,
+  60
+ ],
+ "audio": "original",
+ "required_tags": [
+  "#ad",
+  "relay.fast/try"
+ ],
+ "needs_ad": true,
+ "banned_words": [
+  "free",
+  "unlimited"
+ ],
+ "out_dir": "automation/campaigns/relayfast/out",
+ "joined": true,
+ "brief": {
+  "read_utc": "2026-12-30T19:07:42Z",
+  "clip": {
+   "footage": "official relay.fast creator kit, remixed into an own edit",
+   "on_screen": "relay.fast shown for 3 seconds or more, #ad from the start",
+   "claims": "only kit claims; no savings, speed or partnership claims"
+  },
+  "after": [
+   "keep public 30 days",
+   "each video earns once"
+  ]
+ }
+}

@@ -1,46 +1,68 @@
 [
-  {
-    "file": "jp_01_voice.mp4",
-    "cover": "jp_01_voice_cover.jpg",
-    "account": "tt_podbites",
-    "confirmed": [
-      "footage",
-      "captions"
-    ],
-    "title": "Jamieson on why he makes music",
-    "caption": "Jamieson says he wants to be a voice for people who can't find the words.\n@jamiesonofficialtiktok #Jamieson\n#independentartist #newmusic #musicpodcast"
-  },
-  {
-    "file": "jp_02_free.mp4",
-    "cover": "jp_02_free_cover.jpg",
-    "account": "ig_podbites",
-    "confirmed": [
-      "footage",
-      "captions"
-    ],
-    "title": "Jamieson's free concert plan",
-    "caption": "Jamieson's plan: free shows, and he pays the artists himself.\n@jamiesontheartist #Jamieson\n#independentartist #localmusic #freeconcert #musicpodcast"
-  },
-  {
-    "file": "jp_03_family.mp4",
-    "cover": "jp_03_family_cover.jpg",
-    "account": "tt_podbites",
-    "confirmed": [
-      "footage",
-      "captions"
-    ],
-    "caption": "Jamieson on the family voices that keep him going.\n@jamiesonofficialtiktok #Jamieson\n#independentartist #familysupport #musicpodcast",
-    "title": "Who keeps Jamieson going"
-  },
-  {
-    "file": "jp_04_grow.mp4",
-    "cover": "jp_04_grow_cover.jpg",
-    "account": "ig_podbites",
-    "confirmed": [
-      "footage",
-      "captions"
-    ],
-    "caption": "Jamieson on having to grow up fast.\n@jamiesontheartist #Jamieson\n#independentartist #growingup #musicpodcast",
-    "title": "Jamieson had to grow up fast"
-  }
+ {
+  "file": "jp_01_voice.mp4",
+  "cover": "jp_01_voice_cover.jpg",
+  "account": "tt_podbites",
+  "confirmed": [
+   "footage",
+   "captions"
+  ],
+  "title": "Jamieson on why he makes music",
+  "caption": "Jamieson says he wants to be a voice for people who can't find the words.\n@jamiesonofficialtiktok #Jamieson\n#independentartist #newmusic #musicpodcast"
+ },
+ {
+  "file": "jp_02_free.mp4",
+  "cover": "jp_02_free_cover.jpg",
+  "account": "ig_podbites",
+  "confirmed": [
+   "footage",
+   "captions"
+  ],
+  "title": "Jamieson's free concert plan",
+  "caption": "Jamieson's plan: free shows, and he pays the artists himself.\n@jamiesontheartist #Jamieson\n#independentartist #localmusic #freeconcert #musicpodcast"
+ },
+ {
+  "file": "jp_03_family.mp4",
+  "cover": "jp_03_family_cover.jpg",
+  "account": "tt_podbites",
+  "confirmed": [
+   "footage",
+   "captions"
+  ],
+  "caption": "Jamieson on the family voices that keep him going.\n@jamiesonofficialtiktok #Jamieson\n#independentartist #familysupport #musicpodcast",
+  "title": "Who keeps Jamieson going"
+ },
+ {
+  "file": "jp_04_grow.mp4",
+  "cover": "jp_04_grow_cover.jpg",
+  "account": "ig_podbites",
+  "confirmed": [
+   "footage",
+   "captions"
+  ],
+  "caption": "Jamieson on having to grow up fast.\n@jamiesontheartist #Jamieson\n#independentartist #growingup #musicpodcast",
+  "title": "Jamieson had to grow up fast"
+ },
+ {
+  "file": "jp_05_voice.mp4",
+  "cover": "jp_05_voice_cover.jpg",
+  "account": "tt_podbites",
+  "confirmed": [
+   "footage",
+   "captions"
+  ],
+  "caption": "Jamieson on saying what others keep to themselves. @jamiesonofficialtiktok\n#Jamieson #independentartist #podcastclips",
+  "title": ""
+ },
+ {
+  "file": "jp_06_setup.mp4",
+  "cover": "jp_06_setup_cover.jpg",
+  "account": "ig_podbites",
+  "confirmed": [
+   "footage",
+   "captions"
+  ],
+  "caption": "Jamieson's advice: set up to record at home. @jamiesontheartist\n#Jamieson #homestudio #musicadvice",
+  "title": ""
+ }
 ]
