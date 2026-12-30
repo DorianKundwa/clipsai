@@ -27,16 +27,16 @@
   "proof_required": "yes",
   "proof_details": "Ticket with analytics after the clip hits minimum payout; 40%+ of views from US, UK, CA, AU.",
   "budget": {
-    "left": 1812.0,
+    "left": 1782.36,
     "total": 4000.0,
-    "checked_utc": "2026-12-28T20:48:54Z"
+    "checked_utc": "2026-12-30T09:28:43Z"
   },
   "out_dir": "automation/campaigns/higgsfield/out",
   "banned_words": [],
   "needs_ad": false,
   "submissions_closed": null,
   "brief": {
-    "read_utc": "2026-12-28T20:48:51Z",
+    "read_utc": "2026-12-30T04:42:54Z",
     "clip": {
       "watermark": "Higgsfield 20VC watermark visible the whole clip",
       "captions": "English closed captions",

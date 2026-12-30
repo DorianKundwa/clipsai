@@ -18,5 +18,42 @@
     "account": "yt_gamecutz",
     "title": "After the street fight in STRANGER THAN HEAVEN #Ad",
     "caption": "Play the STRANGER THAN HEAVEN Prologue Demo now on XBOX Series X|S or PlayStation 5 and carry over your save to the full game launching January 15th, 2027. @SEGA_West\n#Ad"
+  },
+  {
+    "file": "sega_04_opening.mp4",
+    "cover": "sega_04_opening_cover.jpg",
+    "account": "tt_gamecutz",
+    "confirmed": [
+      "footage",
+      "text",
+      "logo",
+      "no_music"
+    ],
+    "caption": "Play the STRANGER THAN HEAVEN Prologue Demo now on XBOX Series X|S or PlayStation 5 and carry over your save to the full game launching January 15th, 2027. @sth_game\n#Ad #StrangerThanHeaven #actiongames"
+  },
+  {
+    "file": "sega_05_outnumbered.mp4",
+    "cover": "sega_05_outnumbered_cover.jpg",
+    "account": "ig_gamecutz",
+    "confirmed": [
+      "footage",
+      "text",
+      "logo",
+      "no_music"
+    ],
+    "caption": "Play the STRANGER THAN HEAVEN Prologue Demo now on XBOX Series X|S or PlayStation 5 and carry over your save to the full game launching January 15th, 2027. @sth_game\n#Ad #StrangerThanHeaven #sega #brawler"
+  },
+  {
+    "file": "sega_06_hype.mp4",
+    "cover": "sega_06_hype_cover.jpg",
+    "account": "yt_gamecutz",
+    "confirmed": [
+      "footage",
+      "text",
+      "logo",
+      "no_music"
+    ],
+    "caption": "Play the STRANGER THAN HEAVEN Prologue Demo now on XBOX Series X|S or PlayStation 5 and carry over your save to the full game launching January 15th, 2027. @SEGA_West\n#Ad #StrangerThanHeaven #sega",
+    "title": "The street fight keeps going #Ad"
   }
 ]

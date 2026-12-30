@@ -1,0 +1,26 @@
+[
+ {
+  "src": "src/trailer.mp4",
+  "start": 55,
+  "end": 80,
+  "hook": "Can't wait to explore\n1943 Osaka in\nSTRANGER THAN HEAVEN",
+  "out": "sthm_01_osaka.mp4",
+  "hook_y": 0.17
+ },
+ {
+  "src": "src/trailer.mp4",
+  "start": 123.5,
+  "end": 147,
+  "hook": "Can't wait to be a\nbadass showman in\nSTRANGER THAN HEAVEN.",
+  "out": "sthm_02_showman.mp4",
+  "hook_y": 0.17
+ },
+ {
+  "src": "src/trailer.mp4",
+  "start": 81,
+  "end": 105,
+  "hook": "STRANGER THAN HEAVEN\nlooks absolutely\nbrutal.",
+  "out": "sthm_03_brutal.mp4",
+  "hook_y": 0.17
+ }
+]

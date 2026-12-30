@@ -26,12 +26,26 @@
   "proof_required": "no",
   "proof_details": "Nothing stated on the campaign page or in the brief.",
   "budget": {
-    "left": 20996.15,
+    "left": 10454.42,
     "total": 22000.0,
-    "checked_utc": "2026-12-23T12:00:20Z"
+    "checked_utc": "2026-12-30T09:28:48Z"
   },
   "genre": [
     "gaming"
   ],
-  "joined": true
+  "joined": true,
+  "brief": {
+    "read_utc": "2026-12-29T19:23:20Z",
+    "clip": {
+      "footage": "only footage from the campaign folder",
+      "text": "on-screen text on every post",
+      "logo": "official STH logo on every video",
+      "no_music": "only the audio from the assets, no added music or AI voice"
+    },
+    "after": [
+      "only US views are paid",
+      "0.5% likes, visible",
+      "stay up 30 days"
+    ]
+  }
 }
