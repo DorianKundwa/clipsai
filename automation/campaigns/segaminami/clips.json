@@ -22,5 +22,21 @@
   "hook": "STRANGER THAN HEAVEN\nlooks absolutely\nbrutal.",
   "out": "sthm_03_brutal.mp4",
   "hook_y": 0.17
+ },
+ {
+  "src": "src/trailer.mp4",
+  "start": 8,
+  "end": 33,
+  "hook": "Ado's acting in\nSTRANGER THAN HEAVEN\nis amazing",
+  "out": "sthm_04_ado.mp4",
+  "hook_y": 0.17
+ },
+ {
+  "src": "src/trailer.mp4",
+  "start": 150,
+  "end": 176,
+  "hook": "2027 is starting off\nhot with\nSTRANGER THAN HEAVEN",
+  "out": "sthm_05_2027.mp4",
+  "hook_y": 0.17
  }
 ]
