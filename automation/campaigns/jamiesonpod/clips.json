@@ -146,5 +146,45 @@
    "Jameson": "Jamieson"
   },
   "cap_y": 1450
+ },
+ {
+  "src": "src/pod1.mp4",
+  "start": 736.6,
+  "end": 758.0,
+  "hook": "ONE SONG\nCHANGED IT",
+  "out": "jp_09_call.mp4",
+  "boxes": [
+   [
+    608,
+    1080,
+    370,
+    0,
+    1920
+   ]
+  ],
+  "fix": {
+   "Jameson": "Jamieson"
+  },
+  "cap_y": 1450
+ },
+ {
+  "src": "src/pod1.mp4",
+  "start": 813.3,
+  "end": 836.4,
+  "hook": "WORST TEAM\nTO BEST",
+  "out": "jp_10_team.mp4",
+  "boxes": [
+   [
+    608,
+    1080,
+    370,
+    0,
+    1920
+   ]
+  ],
+  "fix": {
+   "Jameson": "Jamieson"
+  },
+  "cap_y": 1450
  }
 ]

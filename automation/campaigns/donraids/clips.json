@@ -637,5 +637,157 @@
    "rate": "raid",
    "Donald": "Don"
   }
+ },
+ {
+  "src": "src/r_k.mp4",
+  "start": 37,
+  "end": 66,
+  "hook": "MISSING SHOTS\nTHEN THIS",
+  "out": "don_33_shots.mp4",
+  "boxes": [
+   [
+    480,
+    267,
+    1425,
+    340,
+    600
+   ],
+   [
+    884,
+    1080,
+    518,
+    0,
+    1320
+   ]
+  ],
+  "cap_y": 1400,
+  "fix": {
+   "rated": "raided",
+   "rate": "raid",
+   "Donald": "Don",
+   "rade": "raid",
+   "Rade": "Raid",
+   "Parasols": "Parasocial",
+   "Paris": "Parasocial",
+   "Benett": "Benitez",
+   "Uncundied": "Holy"
+  }
+ },
+ {
+  "src": "src/r_f.mp4",
+  "start": 6,
+  "end": 44,
+  "hook": "NOT\nAGAIN!",
+  "out": "don_34_again.mp4",
+  "boxes": [
+   [
+    420,
+    233,
+    1440,
+    470,
+    600
+   ],
+   [
+    884,
+    1080,
+    420,
+    0,
+    1320
+   ]
+  ],
+  "cap_y": 1400,
+  "fix": {
+   "rated": "raided",
+   "rate": "raid",
+   "Donald": "Don",
+   "rade": "raid",
+   "Rade": "Raid"
+  }
+ },
+ {
+  "src": "src/r_j.mp4",
+  "start": 32,
+  "end": 69,
+  "hook": "104 IN\nCHAT?!",
+  "out": "don_35_party.mp4",
+  "boxes": [
+   [
+    378,
+    336,
+    157,
+    192,
+    960
+   ],
+   [
+    378,
+    336,
+    755,
+    192,
+    960
+   ]
+  ],
+  "cap_y": 1400,
+  "fix": {
+   "rated": "raided",
+   "rate": "raid",
+   "Donald": "Don",
+   "rade": "raid",
+   "Rade": "Raid"
+  }
+ },
+ {
+  "src": "src/r_e.mp4",
+  "start": 36,
+  "end": 72,
+  "hook": "HOW DO I\nHANDLE THIS?",
+  "out": "don_36_range.mp4",
+  "boxes": [
+   [
+    375,
+    208,
+    1491,
+    620,
+    600
+   ],
+   [
+    884,
+    1080,
+    420,
+    0,
+    1320
+   ]
+  ],
+  "cap_y": 1400,
+  "fix": {
+   "rated": "raided",
+   "rate": "raid",
+   "Donald": "Don",
+   "rade": "raid",
+   "Rade": "Raid"
+  }
+ },
+ {
+  "src": "src/r_i.mp4",
+  "start": 38,
+  "end": 70,
+  "hook": "THAT'S A LOT\nOF YOU",
+  "out": "don_37_box.mp4",
+  "boxes": [
+   [
+    608,
+    1080,
+    506,
+    0,
+    1920
+   ]
+  ],
+  "cap_y": 1400,
+  "fix": {
+   "rated": "raided",
+   "rate": "raid",
+   "Donald": "Don",
+   "rade": "raid",
+   "Rade": "Raid"
+  }
  }
 ]

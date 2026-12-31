@@ -254,5 +254,37 @@
   "hook": "HEAR THOSE\nDRUMS",
   "out": "v10_04_rain.mp4",
   "captions": false
+ },
+ {
+  "src": "src/audiotree.mp4",
+  "start": 664,
+  "end": 686,
+  "hook": "WAIT FOR\nTHE LIFT",
+  "out": "v11_01_nightmare.mp4",
+  "captions": false
+ },
+ {
+  "src": "src/audiotree.mp4",
+  "start": 1005,
+  "end": 1030,
+  "hook": "HOLD ON\nFOR IT",
+  "out": "v11_02_count.mp4",
+  "captions": false
+ },
+ {
+  "src": "src/audiotree.mp4",
+  "start": 321,
+  "end": 340,
+  "hook": "STAY FOR\nTHIS PART",
+  "out": "v11_03_letsgo.mp4",
+  "captions": false
+ },
+ {
+  "src": "src/audiotree.mp4",
+  "start": 865,
+  "end": 888,
+  "hook": "TOO LOUD\nTO SLEEP",
+  "out": "v11_04_awake.mp4",
+  "captions": false
  }
 ]

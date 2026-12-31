@@ -29,10 +29,10 @@
  "budget": {
   "left": 1000,
   "total": 1000,
-  "checked_utc": "2026-12-31T07:44:22Z"
+  "checked_utc": "2026-12-31T13:27:00Z"
  },
  "brief": {
-  "read_utc": "2026-12-31T07:44:22Z",
+  "read_utc": "2026-12-31T13:27:00Z",
   "clip": {
    "footage": "only footage from the campaign folder",
    "hook": "high energy hook"

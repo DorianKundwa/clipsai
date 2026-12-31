@@ -26,9 +26,9 @@
  "proof_required": "no",
  "proof_details": "Nothing stated on the campaign page or in the brief.",
  "budget": {
-  "left": 33772.23,
+  "left": 33763.46,
   "total": 46167.72,
-  "checked_utc": "2026-12-31T07:44:22Z"
+  "checked_utc": "2026-12-31T13:27:00Z"
  },
  "genre": [
   "gaming",
@@ -37,7 +37,7 @@
  ],
  "joined": true,
  "brief": {
-  "read_utc": "2026-12-31T07:44:22Z",
+  "read_utc": "2026-12-31T13:27:00Z",
   "clip": {
    "footage": "only footage from the campaign folder",
    "text": "on-screen text on every post",

@@ -118,5 +118,45 @@
   "hook": "I get to make a song\nwith Ado in STRANGER\nTHAN HEAVEN?! Sold.",
   "out": "sthm_15_song.mp4",
   "hook_y": 0.17
+ },
+ {
+  "src": "src/trailer.mp4",
+  "start": 92,
+  "end": 116,
+  "hook": "1943 Osaka is the\nbest city & era in\nSTRANGER THAN HEAVEN",
+  "out": "sthm_16_city.mp4",
+  "hook_y": 0.17
+ },
+ {
+  "src": "src/trailer.mp4",
+  "start": 42,
+  "end": 66,
+  "hook": "STRANGER THAN HEAVEN's\nprotagonist has\ninsane aura.",
+  "out": "sthm_17_aura.mp4",
+  "hook_y": 0.17
+ },
+ {
+  "src": "src/trailer.mp4",
+  "start": 166,
+  "end": 192,
+  "hook": "The first big game\nof 2027 is looking\nincredible",
+  "out": "sthm_18_first.mp4",
+  "hook_y": 0.17
+ },
+ {
+  "src": "src/trailer.mp4",
+  "start": 112,
+  "end": 136,
+  "hook": "Can't wait to be a\nbadass showman in\nSTRANGER THAN HEAVEN.",
+  "out": "sthm_19_showman.mp4",
+  "hook_y": 0.17
+ },
+ {
+  "src": "src/trailer.mp4",
+  "start": 72,
+  "end": 97,
+  "hook": "Can't wait to demolish\nmafia & yakuza in\nSTRANGER THAN HEAVEN.",
+  "out": "sthm_20_mafia.mp4",
+  "hook_y": 0.17
  }
 ]
