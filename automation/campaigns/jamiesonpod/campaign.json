@@ -28,14 +28,14 @@
  "budget": {
   "left": 725.25,
   "total": 1000,
-  "checked_utc": "2026-12-31T13:27:00Z"
+  "checked_utc": "2026-12-31T20:33:00Z"
  },
  "out_dir": "automation/campaigns/jamiesonpod/out",
  "banned_words": [],
  "needs_ad": false,
  "submissions_closed": null,
  "brief": {
-  "read_utc": "2026-12-31T13:27:00Z",
+  "read_utc": "2026-12-31T20:33:00Z",
   "clip": {
    "footage": "only the campaign's Jamieson podcast videos, about his music",
    "captions": "captions, subtitles and a strong hook"

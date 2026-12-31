@@ -186,5 +186,45 @@
    "Jameson": "Jamieson"
   },
   "cap_y": 1450
+ },
+ {
+  "src": "src/pod1.mp4",
+  "start": 861.0,
+  "end": 905.0,
+  "hook": "A STRANGER\nCALLED IT",
+  "out": "jp_11_stranger.mp4",
+  "boxes": [
+   [
+    608,
+    1080,
+    370,
+    0,
+    1920
+   ]
+  ],
+  "fix": {
+   "Jameson": "Jamieson"
+  },
+  "cap_y": 1450
+ },
+ {
+  "src": "src/pod1.mp4",
+  "start": 1075.0,
+  "end": 1105.0,
+  "hook": "TOLD HIM\nHE COULDN'T",
+  "out": "jp_12_doubt.mp4",
+  "boxes": [
+   [
+    608,
+    1080,
+    370,
+    0,
+    1920
+   ]
+  ],
+  "fix": {
+   "Jameson": "Jamieson"
+  },
+  "cap_y": 1450
  }
 ]

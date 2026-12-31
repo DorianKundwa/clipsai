@@ -158,5 +158,45 @@
   "hook": "Can't wait to demolish\nmafia & yakuza in\nSTRANGER THAN HEAVEN.",
   "out": "sthm_20_mafia.mp4",
   "hook_y": 0.17
+ },
+ {
+  "src": "src/trailer.mp4",
+  "start": 98,
+  "end": 121,
+  "hook": "STRANGER THAN HEAVEN\nlooks absolutely\nbrutal.",
+  "out": "sthm_21_brutal.mp4",
+  "hook_y": 0.17
+ },
+ {
+  "src": "src/trailer.mp4",
+  "start": 20,
+  "end": 44,
+  "hook": "Can't wait to explore\n1943 Osaka in\nSTRANGER THAN HEAVEN",
+  "out": "sthm_22_osaka.mp4",
+  "hook_y": 0.17
+ },
+ {
+  "src": "src/trailer.mp4",
+  "start": 140,
+  "end": 164,
+  "hook": "STRANGER THAN HEAVEN's\nprotagonist has\ninsane aura.",
+  "out": "sthm_23_aura.mp4",
+  "hook_y": 0.17
+ },
+ {
+  "src": "src/trailer.mp4",
+  "start": 46,
+  "end": 70,
+  "hook": "Ado's acting in\nSTRANGER THAN HEAVEN\nis amazing",
+  "out": "sthm_24_ado.mp4",
+  "hook_y": 0.17
+ },
+ {
+  "src": "src/trailer.mp4",
+  "start": 174,
+  "end": 196,
+  "hook": "2027 is starting off\nhot with\nSTRANGER THAN HEAVEN",
+  "out": "sthm_25_2027.mp4",
+  "hook_y": 0.17
  }
 ]

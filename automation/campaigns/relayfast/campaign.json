@@ -12,7 +12,7 @@
  "budget": {
   "left": 1000,
   "total": 1000,
-  "checked_utc": "2026-12-31T13:27:00Z"
+  "checked_utc": "2026-12-31T20:33:00Z"
  },
  "proof_required": "no",
  "proof_details": "Nothing stated on the campaign page or creator kit.",
@@ -39,7 +39,7 @@
  "out_dir": "automation/campaigns/relayfast/out",
  "joined": true,
  "brief": {
-  "read_utc": "2026-12-31T13:27:00Z",
+  "read_utc": "2026-12-31T20:33:00Z",
   "clip": {
    "footage": "official relay.fast creator kit, remixed into an own edit",
    "on_screen": "relay.fast shown for 3 seconds or more, #ad from the start",

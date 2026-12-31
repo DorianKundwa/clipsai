@@ -366,5 +366,49 @@
   ],
   "caption": "@colorblindtx live on Audiotree.\n#Colorblind #AudiotreeLive #liveband #hardrock",
   "title": "Too loud to sleep | @colorblindtx live"
+ },
+ {
+  "file": "v12_01_ghosts.mp4",
+  "cover": "v12_01_ghosts_cover.jpg",
+  "account": "yt_mellowmuse",
+  "confirmed": [
+   "footage",
+   "hook"
+  ],
+  "caption": "@colorblindtx live on Audiotree.\n#Colorblind #AudiotreeLive #posthardcore #livevocals",
+  "title": "Listen to that voice | @colorblindtx live"
+ },
+ {
+  "file": "v12_02_arms.mp4",
+  "cover": "v12_02_arms_cover.jpg",
+  "account": "yt_lyrics",
+  "confirmed": [
+   "footage",
+   "hook"
+  ],
+  "caption": "@colorblindtx live on Audiotree.\n#Colorblind #AudiotreeLive #emo #newmusic",
+  "title": "This part hurts | @colorblindtx live"
+ },
+ {
+  "file": "v12_03_send.mp4",
+  "cover": "v12_03_send_cover.jpg",
+  "account": "yt_morninglyrics",
+  "confirmed": [
+   "footage",
+   "hook"
+  ],
+  "caption": "@colorblindtx live on Audiotree.\n#Colorblind #AudiotreeLive #poppunk #livemusic",
+  "title": "Here it comes | @colorblindtx live"
+ },
+ {
+  "file": "v12_04_fear.mp4",
+  "cover": "v12_04_fear_cover.jpg",
+  "account": "yt_instrumental",
+  "confirmed": [
+   "footage",
+   "hook"
+  ],
+  "caption": "@colorblindtx live on Audiotree.\n#Colorblind #AudiotreeLive #liveband #alternativerock",
+  "title": "Slow build, big finish | @colorblindtx live"
  }
 ]

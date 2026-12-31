@@ -789,5 +789,170 @@
    "rade": "raid",
    "Rade": "Raid"
   }
+ },
+ {
+  "src": "src/r_r.mp4",
+  "start": 15,
+  "end": 52,
+  "hook": "WAIT, WHO\nRAIDED ME?",
+  "out": "don_38_quiz.mp4",
+  "boxes": [
+   [
+    312,
+    173,
+    1602,
+    60,
+    600
+   ],
+   [
+    884,
+    1080,
+    548,
+    0,
+    1320
+   ]
+  ],
+  "cap_y": 1400,
+  "fix": {
+   "rated": "raided",
+   "rate": "raid",
+   "Donald": "Don",
+   "rade": "raid",
+   "Parasol": "Parasocial",
+   "Parasols": "Parasocial",
+   "rating": "raiding"
+  }
+ },
+ {
+  "src": "src/r_o.mp4",
+  "start": 40,
+  "end": 76,
+  "hook": "YOU JUST\nGOT RAIDED",
+  "out": "don_39_drive.mp4",
+  "boxes": [
+   [
+    525,
+    292,
+    15,
+    636,
+    600
+   ],
+   [
+    884,
+    1080,
+    518,
+    0,
+    1320
+   ]
+  ],
+  "cap_y": 1400,
+  "fix": {
+   "rated": "raided",
+   "rate": "raid",
+   "Donald": "Don",
+   "rade": "raid",
+   "Parasol": "Parasocial",
+   "Parasols": "Parasocial",
+   "rating": "raiding"
+  }
+ },
+ {
+  "src": "src/r_t.mp4",
+  "start": 31,
+  "end": 68,
+  "hook": "RIGHT AT THE\nFINAL BOSS",
+  "out": "don_40_spire.mp4",
+  "boxes": [
+   [
+    603,
+    335,
+    1305,
+    540,
+    600
+   ],
+   [
+    884,
+    1080,
+    280,
+    0,
+    1320
+   ]
+  ],
+  "cap_y": 1400,
+  "fix": {
+   "rated": "raided",
+   "rate": "raid",
+   "Donald": "Don",
+   "rade": "raid",
+   "Parasol": "Parasocial",
+   "Parasols": "Parasocial",
+   "rating": "raiding"
+  }
+ },
+ {
+  "src": "src/r_n.mp4",
+  "start": 14,
+  "end": 50,
+  "hook": "UPGRADING\nBOTS THEN THIS",
+  "out": "don_41_bots.mp4",
+  "boxes": [
+   [
+    406,
+    360,
+    600,
+    0,
+    960
+   ],
+   [
+    406,
+    360,
+    200,
+    20,
+    960
+   ]
+  ],
+  "cap_y": 1400,
+  "fix": {
+   "rated": "raided",
+   "rate": "raid",
+   "Donald": "Don",
+   "rade": "raid",
+   "Parasol": "Parasocial",
+   "Parasols": "Parasocial",
+   "rating": "raiding"
+  }
+ },
+ {
+  "src": "src/r_m.mp4",
+  "start": 30,
+  "end": 60,
+  "hook": "WHOSE IDEA\nWAS THAT?",
+  "out": "don_42_craft.mp4",
+  "boxes": [
+   [
+    660,
+    367,
+    0,
+    30,
+    600
+   ],
+   [
+    430,
+    525,
+    265,
+    450,
+    1320
+   ]
+  ],
+  "cap_y": 1400,
+  "fix": {
+   "rated": "raided",
+   "rate": "raid",
+   "Donald": "Don",
+   "rade": "raid",
+   "Parasol": "Parasocial",
+   "Parasols": "Parasocial",
+   "rating": "raiding"
+  }
  }
 ]

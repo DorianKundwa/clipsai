@@ -286,5 +286,37 @@
   "hook": "TOO LOUD\nTO SLEEP",
   "out": "v11_04_awake.mp4",
   "captions": false
+ },
+ {
+  "src": "src/audiotree.mp4",
+  "start": 146,
+  "end": 169,
+  "hook": "LISTEN TO\nTHAT VOICE",
+  "out": "v12_01_ghosts.mp4",
+  "captions": false
+ },
+ {
+  "src": "src/audiotree.mp4",
+  "start": 738,
+  "end": 756,
+  "hook": "THIS PART\nHURTS",
+  "out": "v12_02_arms.mp4",
+  "captions": false
+ },
+ {
+  "src": "src/audiotree.mp4",
+  "start": 1105,
+  "end": 1130,
+  "hook": "HERE IT\nCOMES",
+  "out": "v12_03_send.mp4",
+  "captions": false
+ },
+ {
+  "src": "src/audiotree.mp4",
+  "start": 470,
+  "end": 493,
+  "hook": "SLOW BUILD\nBIG FINISH",
+  "out": "v12_04_fear.mp4",
+  "captions": false
  }
 ]
