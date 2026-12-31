@@ -492,5 +492,150 @@
    "Paraso": "Parasocial",
    "Benett": "Benitez"
   }
+ },
+ {
+  "src": "src/r_a.mp4",
+  "start": 0,
+  "end": 36,
+  "hook": "WHY AM I\nGETTING THIS?",
+  "out": "don_28_siege.mp4",
+  "boxes": [
+   [
+    430,
+    312,
+    0,
+    768,
+    784
+   ],
+   [
+    1027,
+    1080,
+    446,
+    0,
+    1136
+   ]
+  ],
+  "cap_y": 1400,
+  "fix": {
+   "rated": "raided",
+   "rate": "raid",
+   "Donald": "Don"
+  }
+ },
+ {
+  "src": "src/r_b.mp4",
+  "start": 23,
+  "end": 54,
+  "hook": "RAIDED MID\nBOSS FIGHT",
+  "out": "don_29_zombies.mp4",
+  "boxes": [
+   [
+    400,
+    222,
+    1515,
+    237,
+    600
+   ],
+   [
+    884,
+    1080,
+    518,
+    0,
+    1320
+   ]
+  ],
+  "cap_y": 1400,
+  "fix": {
+   "rated": "raided",
+   "rate": "raid",
+   "Donald": "Don"
+  }
+ },
+ {
+  "src": "src/r_c.mp4",
+  "start": 28,
+  "end": 62,
+  "hook": "FIRST RAID\nEVER",
+  "out": "don_30_mine.mp4",
+  "boxes": [
+   [
+    360,
+    196,
+    1530,
+    184,
+    588
+   ],
+   [
+    673,
+    830,
+    425,
+    176,
+    1332
+   ]
+  ],
+  "cap_y": 1400,
+  "fix": {
+   "rated": "raided",
+   "rate": "raid",
+   "Donald": "Don"
+  }
+ },
+ {
+  "src": "src/r_d.mp4",
+  "start": 18,
+  "end": 52,
+  "hook": "HE CAN'T\nREAD IT ALL",
+  "out": "don_31_gta.mp4",
+  "boxes": [
+   [
+    264,
+    150,
+    1656,
+    388,
+    614
+   ],
+   [
+    893,
+    1080,
+    500,
+    0,
+    1306
+   ]
+  ],
+  "cap_y": 1400,
+  "fix": {
+   "rated": "raided",
+   "rate": "raid",
+   "Donald": "Don"
+  }
+ },
+ {
+  "src": "src/r_g.mp4",
+  "start": 21,
+  "end": 57,
+  "hook": "WHO RAIDED\nUS?",
+  "out": "don_32_duo.mp4",
+  "boxes": [
+   [
+    475,
+    420,
+    130,
+    10,
+    960
+   ],
+   [
+    475,
+    420,
+    1340,
+    10,
+    960
+   ]
+  ],
+  "cap_y": 1400,
+  "fix": {
+   "rated": "raided",
+   "rate": "raid",
+   "Donald": "Don"
+  }
  }
 ]

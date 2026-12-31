@@ -222,5 +222,37 @@
   "hook": "WAIT FOR\nTHE SHOUT",
   "out": "v9_04_go.mp4",
   "captions": false
+ },
+ {
+  "src": "src/audiotree.mp4",
+  "start": 942,
+  "end": 966,
+  "hook": "THE DROP IS\nWORTH IT",
+  "out": "v10_01_chaos.mp4",
+  "captions": false
+ },
+ {
+  "src": "src/audiotree.mp4",
+  "start": 368,
+  "end": 393,
+  "hook": "STILL CAN'T\nMOVE ON",
+  "out": "v10_02_letgo.mp4",
+  "captions": false
+ },
+ {
+  "src": "src/audiotree.mp4",
+  "start": 296,
+  "end": 321,
+  "hook": "THIS ONE\nHITS LATE",
+  "out": "v10_03_reality.mp4",
+  "captions": false
+ },
+ {
+  "src": "src/audiotree.mp4",
+  "start": 121,
+  "end": 146,
+  "hook": "HEAR THOSE\nDRUMS",
+  "out": "v10_04_rain.mp4",
+  "captions": false
  }
 ]

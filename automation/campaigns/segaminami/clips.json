@@ -78,5 +78,45 @@
   "hook": "I'm going to make\nsome killer tracks in\nSTRANGER THAN HEAVEN",
   "out": "sthm_10_tracks.mp4",
   "hook_y": 0.17
+ },
+ {
+  "src": "src/trailer.mp4",
+  "start": 8,
+  "end": 33,
+  "hook": "Can't wait to explore\n1943 Osaka in\nSTRANGER THAN HEAVEN",
+  "out": "sthm_11_explore.mp4",
+  "hook_y": 0.17
+ },
+ {
+  "src": "src/trailer.mp4",
+  "start": 136,
+  "end": 158,
+  "hook": "Ado's acting in\nSTRANGER THAN HEAVEN\nis amazing",
+  "out": "sthm_12_ado.mp4",
+  "hook_y": 0.17
+ },
+ {
+  "src": "src/trailer.mp4",
+  "start": 63,
+  "end": 88,
+  "hook": "STRANGER THAN HEAVEN\nlooks absolutely\nbrutal.",
+  "out": "sthm_13_brutal.mp4",
+  "hook_y": 0.17
+ },
+ {
+  "src": "src/trailer.mp4",
+  "start": 124,
+  "end": 147,
+  "hook": "2027 is starting off\nhot with\nSTRANGER THAN HEAVEN",
+  "out": "sthm_14_hot.mp4",
+  "hook_y": 0.17
+ },
+ {
+  "src": "src/trailer.mp4",
+  "start": 150,
+  "end": 176,
+  "hook": "I get to make a song\nwith Ado in STRANGER\nTHAN HEAVEN?! Sold.",
+  "out": "sthm_15_song.mp4",
+  "hook_y": 0.17
  }
 ]

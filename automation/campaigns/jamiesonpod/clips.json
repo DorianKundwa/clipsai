@@ -106,5 +106,45 @@
     1920
    ]
   ]
+ },
+ {
+  "src": "src/pod1.mp4",
+  "start": 652.6,
+  "end": 713.6,
+  "hook": "A TRAIN IN SPAIN\nSTARTED IT",
+  "out": "jp_07_train.mp4",
+  "boxes": [
+   [
+    608,
+    1080,
+    370,
+    0,
+    1920
+   ]
+  ],
+  "fix": {
+   "Jameson": "Jamieson"
+  },
+  "cap_y": 1450
+ },
+ {
+  "src": "src/pod1.mp4",
+  "start": 1035.8,
+  "end": 1070.8,
+  "hook": "NO LABEL\nNEEDED",
+  "out": "jp_08_label.mp4",
+  "boxes": [
+   [
+    608,
+    1080,
+    370,
+    0,
+    1920
+   ]
+  ],
+  "fix": {
+   "Jameson": "Jamieson"
+  },
+  "cap_y": 1450
  }
 ]

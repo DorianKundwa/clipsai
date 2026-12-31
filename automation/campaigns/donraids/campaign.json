@@ -29,7 +29,7 @@
  "proof_details": "Viewer demographics; bot monitoring 30 days.",
  "out_dir": "automation/campaigns/donraids/out",
  "brief": {
-  "read_utc": "2026-12-30T18:27:28Z",
+  "read_utc": "2026-12-31T07:44:22Z",
   "clip": {
    "don_face": "Don Benitez's face for at least 1 second",
    "raided_first": "raided person's YouTube @ first in the description, then Don's"
@@ -42,7 +42,7 @@
  "budget": {
   "left": 784.14,
   "total": 1000,
-  "checked_utc": "2026-12-30T18:27:28Z"
+  "checked_utc": "2026-12-31T07:44:22Z"
  },
  "joined": true
 }

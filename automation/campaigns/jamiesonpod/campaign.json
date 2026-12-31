@@ -26,16 +26,16 @@
  "proof_required": "on request",
  "proof_details": "2%+ like rate; 40%+ viewers from US, UK, CA, AU.",
  "budget": {
-  "left": 725.27,
+  "left": 725.25,
   "total": 1000,
-  "checked_utc": "2026-12-30T18:27:28Z"
+  "checked_utc": "2026-12-31T07:44:22Z"
  },
  "out_dir": "automation/campaigns/jamiesonpod/out",
  "banned_words": [],
  "needs_ad": false,
  "submissions_closed": null,
  "brief": {
-  "read_utc": "2026-12-30T18:27:28Z",
+  "read_utc": "2026-12-31T07:44:22Z",
   "clip": {
    "footage": "only the campaign's Jamieson podcast videos, about his music",
    "captions": "captions, subtitles and a strong hook"
