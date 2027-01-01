@@ -198,5 +198,45 @@
   "hook": "2027 is starting off\nhot with\nSTRANGER THAN HEAVEN",
   "out": "sthm_25_2027.mp4",
   "hook_y": 0.17
+ },
+ {
+  "src": "src/trailer.mp4",
+  "start": 86,
+  "end": 108,
+  "hook": "Can't wait to demolish\nmafia & yakuza in\nSTRANGER THAN HEAVEN.",
+  "out": "sthm_26_mafia.mp4",
+  "hook_y": 0.17
+ },
+ {
+  "src": "src/trailer.mp4",
+  "start": 158,
+  "end": 182,
+  "hook": "1943 Osaka is the\nbest city & era in\nSTRANGER THAN HEAVEN",
+  "out": "sthm_27_city.mp4",
+  "hook_y": 0.17
+ },
+ {
+  "src": "src/trailer.mp4",
+  "start": 12,
+  "end": 34,
+  "hook": "Can't wait to be a\nbadass showman in\nSTRANGER THAN HEAVEN.",
+  "out": "sthm_28_showman.mp4",
+  "hook_y": 0.17
+ },
+ {
+  "src": "src/trailer.mp4",
+  "start": 128,
+  "end": 150,
+  "hook": "I'm going to make\nsome killer tracks in\nSTRANGER THAN HEAVEN",
+  "out": "sthm_29_tracks.mp4",
+  "hook_y": 0.17
+ },
+ {
+  "src": "src/trailer.mp4",
+  "start": 50,
+  "end": 72,
+  "hook": "The first big game\nof 2027 is looking\nincredible",
+  "out": "sthm_30_first.mp4",
+  "hook_y": 0.17
  }
 ]

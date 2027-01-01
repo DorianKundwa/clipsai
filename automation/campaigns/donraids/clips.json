@@ -954,5 +954,168 @@
    "Parasols": "Parasocial",
    "rating": "raiding"
   }
+ },
+ {
+  "src": "src/r_u.mp4",
+  "start": 52,
+  "end": 88,
+  "hook": "HE MISSED HIS\nFIRST RAID",
+  "out": "don_43_missed.mp4",
+  "boxes": [
+   [
+    608,
+    1080,
+    656,
+    0,
+    1920
+   ]
+  ],
+  "cap_y": 1400,
+  "fix": {
+   "rated": "raided",
+   "rate": "raid",
+   "Donald": "Don",
+   "rade": "raid",
+   "Parasol": "Parasocial",
+   "Parasols": "Parasocial",
+   "rating": "raiding",
+   "Dawn": "Don"
+  }
+ },
+ {
+  "src": "src/r_v.mp4",
+  "start": 27,
+  "end": 62,
+  "hook": "WHO'S RAIDING\nME?",
+  "out": "don_44_zombies.mp4",
+  "boxes": [
+   [
+    405,
+    225,
+    1509,
+    234,
+    600
+   ],
+   [
+    884,
+    1080,
+    518,
+    0,
+    1320
+   ]
+  ],
+  "cap_y": 1400,
+  "fix": {
+   "rated": "raided",
+   "rate": "raid",
+   "Donald": "Don",
+   "rade": "raid",
+   "Parasol": "Parasocial",
+   "Parasols": "Parasocial",
+   "rating": "raiding",
+   "Dawn": "Don"
+  }
+ },
+ {
+  "src": "src/r_w.mp4",
+  "start": 20,
+  "end": 56,
+  "hook": "CHAT JUST\nEXPLODED",
+  "out": "don_45_gta.mp4",
+  "boxes": [
+   [
+    267,
+    150,
+    1653,
+    390,
+    600
+   ],
+   [
+    884,
+    1080,
+    300,
+    0,
+    1320
+   ]
+  ],
+  "cap_y": 1400,
+  "fix": {
+   "rated": "raided",
+   "rate": "raid",
+   "Donald": "Don",
+   "rade": "raid",
+   "Parasol": "Parasocial",
+   "Parasols": "Parasocial",
+   "rating": "raiding",
+   "Dawn": "Don"
+  }
+ },
+ {
+  "src": "src/r_z.mp4",
+  "start": 30,
+  "end": 66,
+  "hook": "THAT IS A\nLOT OF YOU",
+  "out": "don_46_siege.mp4",
+  "boxes": [
+   [
+    432,
+    240,
+    0,
+    810,
+    600
+   ],
+   [
+    884,
+    1080,
+    518,
+    0,
+    1320
+   ]
+  ],
+  "cap_y": 1400,
+  "fix": {
+   "rated": "raided",
+   "rate": "raid",
+   "Donald": "Don",
+   "rade": "raid",
+   "Parasol": "Parasocial",
+   "Parasols": "Parasocial",
+   "rating": "raiding",
+   "Dawn": "Don"
+  }
+ },
+ {
+  "src": "src/r_ab.mp4",
+  "start": 28,
+  "end": 62,
+  "hook": "RAID DURING\nA BOSS FIGHT",
+  "out": "don_47_boss.mp4",
+  "boxes": [
+   [
+    520,
+    300,
+    120,
+    700,
+    600
+   ],
+   [
+    884,
+    1080,
+    518,
+    0,
+    1320
+   ]
+  ],
+  "cap_y": 1400,
+  "fix": {
+   "rated": "raided",
+   "rate": "raid",
+   "Donald": "Don",
+   "rade": "raid",
+   "Parasol": "Parasocial",
+   "Parasols": "Parasocial",
+   "rating": "raiding",
+   "Dawn": "Don"
+  }
  }
 ]

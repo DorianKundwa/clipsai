@@ -226,5 +226,45 @@
    "Jameson": "Jamieson"
   },
   "cap_y": 1450
+ },
+ {
+  "src": "src/pod1.mp4",
+  "start": 1300.9,
+  "end": 1323.5,
+  "hook": "DON'T FORCE\nTHE SONG",
+  "out": "jp_13_force.mp4",
+  "boxes": [
+   [
+    608,
+    1080,
+    370,
+    0,
+    1920
+   ]
+  ],
+  "fix": {
+   "Jameson": "Jamieson"
+  },
+  "cap_y": 1450
+ },
+ {
+  "src": "src/pod1.mp4",
+  "start": 1186.0,
+  "end": 1206.0,
+  "hook": "R&B OR\nRAP? BOTH",
+  "out": "jp_14_both.mp4",
+  "boxes": [
+   [
+    608,
+    1080,
+    370,
+    0,
+    1920
+   ]
+  ],
+  "fix": {
+   "Jameson": "Jamieson"
+  },
+  "cap_y": 1450
  }
 ]

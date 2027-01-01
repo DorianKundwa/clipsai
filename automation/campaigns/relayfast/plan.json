@@ -46,5 +46,17 @@
   ],
   "title": "Claude to GPT without a new key #ad",
   "caption": "#ad Switching from Claude to GPT on one relay.fast API key, then what the calls cost. relay.fast/try\n#openai #anthropic #programming"
+ },
+ {
+  "file": "relay_05_setup.mp4",
+  "cover": "relay_05_setup_cover.jpg",
+  "account": "yt_actuallyticks",
+  "confirmed": [
+   "footage",
+   "on_screen",
+   "claims"
+  ],
+  "title": "API costs, then the same prompt on two models #ad",
+  "caption": "#ad What the calls cost, then one relay.fast API key and one prompt on Claude and GPT. relay.fast/try\n#devtools #llm #coding"
  }
 ]

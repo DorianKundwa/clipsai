@@ -318,5 +318,37 @@
   "hook": "SLOW BUILD\nBIG FINISH",
   "out": "v12_04_fear.mp4",
   "captions": false
+ },
+ {
+  "src": "src/audiotree.mp4",
+  "start": 87,
+  "end": 108,
+  "hook": "I STILL\nBELIEVE",
+  "out": "v13_01_believe.mp4",
+  "captions": false
+ },
+ {
+  "src": "src/audiotree.mp4",
+  "start": 194,
+  "end": 215,
+  "hook": "DON'T WASTE\nMY TIME",
+  "out": "v13_02_silent.mp4",
+  "captions": false
+ },
+ {
+  "src": "src/audiotree.mp4",
+  "start": 227,
+  "end": 248,
+  "hook": "BREAK FREE",
+  "out": "v13_03_spell.mp4",
+  "captions": false
+ },
+ {
+  "src": "src/audiotree.mp4",
+  "start": 822,
+  "end": 845,
+  "hook": "STUCK IN\nMY HEAD",
+  "out": "v13_04_head.mp4",
+  "captions": false
  }
 ]
