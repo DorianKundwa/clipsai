@@ -1,0 +1,217 @@
+[
+  {
+    "src": "src/steve.mp4",
+    "start": 1499.9,
+    "end": 1538.4,
+    "hook": "He asked IShowSpeed for\n$5,000 after prison",
+    "out": "lab_01_speed.mp4",
+    "crop": "1296:1080:400:0",
+    "captions": [
+      [
+        1500.9,
+        1502.5,
+        "IShowSpeed is just a kid"
+      ],
+      [
+        1503.1,
+        1506.0,
+        "Getting out of prison broke"
+      ],
+      [
+        1506.6,
+        1509.8,
+        "All this money as a teenager"
+      ],
+      [
+        1509.9,
+        1511.8,
+        "I just want 5,000 to come on"
+      ],
+      [
+        1512.3,
+        1514.1,
+        "He never gave it to me"
+      ],
+      [
+        1514.3,
+        1516.0,
+        "It is what it is"
+      ],
+      [
+        1516.0,
+        1517.2,
+        "At first I was upset"
+      ],
+      [
+        1518.2,
+        1520.6,
+        "Steve, you gotta keep going"
+      ],
+      [
+        1522.4,
+        1525.6,
+        "He was 16, 15 at the time"
+      ],
+      [
+        1530.8,
+        1531.8,
+        "He's still a kid"
+      ],
+      [
+        1534.9,
+        1538.0,
+        "I could never buy a $10M house"
+      ]
+    ]
+  },
+  {
+    "src": "src/steve.mp4",
+    "start": 701.6,
+    "end": 723.2,
+    "hook": "How the viral \"Go\" dance\nreally started",
+    "out": "lab_02_go.mp4",
+    "crop": "1296:1080:400:0",
+    "captions": [
+      [
+        701.9,
+        704.4,
+        "Go started with the family"
+      ],
+      [
+        705.1,
+        707.2,
+        "You letting time pass you by"
+      ],
+      [
+        707.3,
+        708.5,
+        "You ain't trying to lose this"
+      ],
+      [
+        709.3,
+        711.0,
+        "My son standing on his head"
+      ],
+      [
+        711.2,
+        712.5,
+        "Man, what is you doing?"
+      ],
+      [
+        714.6,
+        715.6,
+        "GO!"
+      ],
+      [
+        715.7,
+        717.6,
+        "And they ready"
+      ],
+      [
+        719.2,
+        720.7,
+        "If you start with the family"
+      ],
+      [
+        720.8,
+        721.8,
+        "you gotta finish with your family"
+      ],
+      [
+        721.9,
+        723.2,
+        "That's how God gonna bless you"
+      ]
+    ]
+  },
+  {
+    "src": "src/steve.mp4",
+    "start": 1030.9,
+    "end": 1046.6,
+    "hook": "His answer to\n\"you bigger than me now\"",
+    "out": "lab_03_together.mp4",
+    "crop": "1296:1080:400:0",
+    "captions": [
+      [
+        1031.4,
+        1032.8,
+        "Steve, you bigger than me"
+      ],
+      [
+        1033.1,
+        1035.6,
+        "That's your problem"
+      ],
+      [
+        1036.1,
+        1038.8,
+        "When I made it, you made it"
+      ],
+      [
+        1039.4,
+        1040.9,
+        "So how am I bigger than you?"
+      ],
+      [
+        1041.2,
+        1043.0,
+        "We big together, bro"
+      ],
+      [
+        1044.0,
+        1046.5,
+        "He couldn't believe I said that"
+      ]
+    ]
+  },
+  {
+    "src": "src/steve.mp4",
+    "start": 185.1,
+    "end": 200.7,
+    "hook": "He would rather drive\na whole day than fly",
+    "out": "lab_04_flying.mp4",
+    "crop": "1296:1080:400:0",
+    "captions": [
+      [
+        185.4,
+        187.3,
+        "You don't like to fly or what?"
+      ],
+      [
+        187.9,
+        189.2,
+        "I got a little thing with flying"
+      ],
+      [
+        189.5,
+        190.0,
+        "Really?"
+      ],
+      [
+        190.0,
+        191.4,
+        "My little personal thing"
+      ],
+      [
+        193.2,
+        194.5,
+        "I tell everybody this"
+      ],
+      [
+        194.7,
+        196.3,
+        "It's more car accidents"
+      ],
+      [
+        196.4,
+        197.8,
+        "than it is plane accidents"
+      ],
+      [
+        198.2,
+        200.4,
+        "You can do what you want with that"
+      ]
+    ]
+  }
+]

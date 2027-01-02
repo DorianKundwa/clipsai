@@ -1,0 +1,67 @@
+[
+  {
+    "src": "src/cma.mp4",
+    "start": 64.0,
+    "end": 86.0,
+    "hook": "wait for chris stapleton",
+    "out": "mum_09_enter.mp4"
+  },
+  {
+    "src": "src/cma.mp4",
+    "start": 98.0,
+    "end": 122.0,
+    "hook": "two voices. one stage.",
+    "out": "mum_10_two.mp4"
+  },
+  {
+    "src": "src/cma.mp4",
+    "start": 120.0,
+    "end": 146.0,
+    "hook": "then the horns hit",
+    "out": "mum_11_horns.mp4"
+  },
+  {
+    "src": "src/cma.mp4",
+    "start": 22.0,
+    "end": 46.0,
+    "hook": "london meets nashville",
+    "out": "mum_12_london.mp4"
+  },
+  {
+    "src": "src/cma.mp4",
+    "start": 146,
+    "end": 170,
+    "hook": "two voices,\none stage",
+    "out": "mum_16_chorus.mp4"
+  },
+  {
+    "src": "src/cma.mp4",
+    "start": 168,
+    "end": 188,
+    "hook": "what a\nfinish",
+    "out": "mum_17_encore.mp4"
+  },
+  {
+    "src": "src/cma.mp4",
+    "start": 46,
+    "end": 64,
+    "hook": "for the long\ndrive home",
+    "out": "mum_18_drive.mp4"
+  },
+  {
+    "src": "src/cma.mp4",
+    "start": 13,
+    "end": 33,
+    "hook": "wait for\nthe voices",
+    "out": "mum_19_voices.mp4"
+  },
+  {
+    "src": "src/cma.mp4",
+    "start": 156,
+    "end": 181,
+    "hook": "WHEN BOTH VOICES\nHIT AT ONCE",
+    "out": "mum_20_final.mp4",
+    "captions": false,
+    "hook_y": 300
+  }
+]

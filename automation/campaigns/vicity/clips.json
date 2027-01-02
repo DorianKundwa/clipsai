@@ -1,0 +1,150 @@
+[
+  {
+    "src": "src/3ZJvmRAxCR0.mp4",
+    "start": 98.6,
+    "end": 115.6,
+    "hook": "Save this one\nfor a night drive",
+    "out": "vicity_11_nightdrive.mp4",
+    "crop": "1240:1080:153:0",
+    "captions": [
+      [
+        98.6,
+        115.6,
+        "Vi City - Him Special"
+      ]
+    ]
+  },
+  {
+    "src": "src/3ZJvmRAxCR0.mp4",
+    "start": 19.0,
+    "end": 35.6,
+    "hook": "The car, the sunset,\nthe song",
+    "out": "vicity_12_sunset.mp4",
+    "crop": "1240:1080:153:0",
+    "captions": [
+      [
+        19,
+        35.6,
+        "Vi City - Him Special"
+      ]
+    ]
+  },
+  {
+    "src": "src/oioqaYWt2IY.mp4",
+    "start": 131.6,
+    "end": 145.2,
+    "hook": "Tell me this isn't\na summer song",
+    "out": "vicity_13_summer.mp4",
+    "crop": "1440:1080:240:0",
+    "captions": [
+      [
+        131.6,
+        147.4,
+        "Vi City - Icyy"
+      ]
+    ]
+  },
+  {
+    "src": "src/oioqaYWt2IY.mp4",
+    "start": 88.0,
+    "end": 104.6,
+    "hook": "One listen and it went\nstraight to my playlist",
+    "out": "vicity_14_playlist.mp4",
+    "crop": "1440:1080:240:0",
+    "captions": [
+      [
+        88,
+        104.6,
+        "Vi City - Icyy"
+      ]
+    ]
+  },
+  {
+    "src": "src/3ZJvmRAxCR0.mp4",
+    "start": 46,
+    "end": 63,
+    "hook": "press play\nafter midnight",
+    "out": "vicity_15_garage.mp4",
+    "crop": "1440:1080:240:0"
+  },
+  {
+    "src": "src/oioqaYWt2IY.mp4",
+    "start": 30,
+    "end": 47,
+    "hook": "pool day\nsoundtrack",
+    "out": "vicity_16_pool.mp4",
+    "crop": "1440:1080:240:0"
+  },
+  {
+    "src": "src/3ZJvmRAxCR0.mp4",
+    "start": 72,
+    "end": 89,
+    "hook": "this one is for\nlate walks home",
+    "out": "vicity_17_lights.mp4",
+    "crop": "1440:1080:240:0"
+  },
+  {
+    "src": "src/oioqaYWt2IY.mp4",
+    "start": 152,
+    "end": 169,
+    "hook": "the night half\nof this video",
+    "out": "vicity_18_night.mp4",
+    "crop": "1440:1080:240:0"
+  },
+  {
+    "src": "src/oioqaYWt2IY.mp4",
+    "start": 60,
+    "end": 77,
+    "hook": "that hook\nthough",
+    "crop": "1440:1080:240:0",
+    "out": "vicity_19_hook.mp4"
+  },
+  {
+    "src": "src/3ZJvmRAxCR0.mp4",
+    "start": 116,
+    "end": 133,
+    "hook": "this mood\nall night",
+    "crop": "1440:1080:240:0",
+    "out": "vicity_20_mood.mp4"
+  },
+  {
+    "src": "src/oioqaYWt2IY.mp4",
+    "start": 108,
+    "end": 127.5,
+    "hook": "play this\none late",
+    "crop": "1440:1080:240:0",
+    "out": "vicity_21_late.mp4"
+  },
+  {
+    "src": "src/oioqaYWt2IY.mp4",
+    "start": 169,
+    "end": 188.5,
+    "hook": "night drive\nsong",
+    "crop": "1440:1080:240:0",
+    "out": "vicity_22_vibe.mp4"
+  },
+  {
+    "src": "src/3ZJvmRAxCR0.mp4",
+    "start": 6,
+    "end": 18.8,
+    "hook": "2 AM and still\nawake",
+    "crop": "1440:1080:240:0",
+    "out": "vicity_23_2am.mp4"
+  },
+  {
+    "src": "src/oioqaYWt2IY.mp4",
+    "start": 3,
+    "end": 18,
+    "hook": "summer in\nDecember",
+    "out": "vicity_14_pool.mp4"
+  },
+  {
+    "src": "src/3ZJvmRAxCR0.mp4",
+    "start": 36,
+    "end": 50,
+    "hook": "WHEN THE TEAM\nSTOPS TALKING",
+    "out": "vicity_15_team.mp4",
+    "captions": false,
+    "hook_y": 1500
+  }
+]

@@ -1,0 +1,226 @@
+[
+  {
+    "src": "src/trailer.mp4",
+    "start": 59.2,
+    "end": 85.3,
+    "hook": "Finally, an extraction shooter\nwith Call of Duty gunplay",
+    "out": "codmz_01_fight.mp4"
+  },
+  {
+    "src": "src/fromtheward7.mp4",
+    "start": 234.4,
+    "end": 257.0,
+    "hook": "The devs on DMZ: all the\nextraction stakes, way bigger",
+    "out": "codmz_02_devs.mp4",
+    "captions": [
+      [
+        234.5,
+        236.8,
+        "The scope and scale, I would say,"
+      ],
+      [
+        236.8,
+        239.3,
+        "is on the high end of\nwhat we've done before"
+      ],
+      [
+        239.4,
+        241.6,
+        "The amount of AI,\nthe amount of players"
+      ],
+      [
+        241.6,
+        244.3,
+        "Hajin being the biggest map\nwith the most depth"
+      ],
+      [
+        244.3,
+        246.2,
+        "we've ever made,\nthe dynamic weather system"
+      ],
+      [
+        246.2,
+        248.7,
+        "the FOB that you're\ncoming back to"
+      ],
+      [
+        248.7,
+        250.6,
+        "with your squad\nthat you're upgrading"
+      ],
+      [
+        250.6,
+        253.6,
+        "And so, yeah,\nit's pretty massive"
+      ],
+      [
+        253.9,
+        256.9,
+        "DMZ is another\nbig swing for us"
+      ]
+    ]
+  },
+  {
+    "src": "src/trailer.mp4",
+    "start": 25.9,
+    "end": 51.5,
+    "hook": "The squads you run into\nin DMZ look terrifying",
+    "out": "codmz_03_squads.mp4"
+  },
+  {
+    "src": "src/worldbuilder.mp4",
+    "start": 95.2,
+    "end": 127.4,
+    "hook": "This DMZ briefing\ngoes so hard",
+    "out": "codmz_04_briefing.mp4",
+    "captions": [
+      [
+        95.5,
+        97.1,
+        "We're sending you in"
+      ],
+      [
+        97.1,
+        99.3,
+        "to find, fix and finish\nall enemy combatants"
+      ],
+      [
+        99.7,
+        101.7,
+        "Uncover intel about\nthe enemy's operations"
+      ],
+      [
+        101.7,
+        104.4,
+        "Secure the weapons\nbefore the North can"
+      ],
+      [
+        106.1,
+        108.2,
+        "This operation\nis off the books"
+      ],
+      [
+        108.3,
+        111.4,
+        "Whatever resources you need,\nyou'll have to find yourself"
+      ],
+      [
+        115.1,
+        117.2,
+        "They're hunting\nfor the weapons"
+      ],
+      [
+        118.1,
+        120.2,
+        "We're hunting them"
+      ]
+    ]
+  },
+  {
+    "src": "src/worldbuilder.mp4",
+    "start": 33.3,
+    "end": 55.4,
+    "hook": "Why everyone left\nthe new DMZ map",
+    "out": "codmz_05_lore.mp4",
+    "captions": [
+      [
+        33.4,
+        36.9,
+        "When North Korea invaded,\npower was their first target"
+      ],
+      [
+        37.0,
+        41.1,
+        "The nuclear meltdown"
+      ],
+      [
+        41.1,
+        43.4,
+        "spread radiation\nthroughout the region"
+      ],
+      [
+        44.5,
+        46.0,
+        "Dangerous winds have made"
+      ],
+      [
+        46.0,
+        48.9,
+        "the tri-point region between\nRussia, North and South Korea"
+      ],
+      [
+        49.0,
+        50.4,
+        "uninhabitable"
+      ],
+      [
+        52.6,
+        55.2,
+        "But the North\nis moving back in"
+      ]
+    ]
+  },
+  {
+    "src": "src/fromtheward7.mp4",
+    "start": 173.0,
+    "end": 190.0,
+    "hook": "638,000 people told the devs\nwhat they want in DMZ",
+    "out": "codmz_06_survey.mp4",
+    "captions": [
+      [
+        173.2,
+        175.8,
+        "When we did the survey"
+      ],
+      [
+        175.9,
+        179.4,
+        "and we got 638,000\npeople responding"
+      ],
+      [
+        179.5,
+        181.9,
+        "which is a lot of people\ngiving feedback"
+      ],
+      [
+        182.3,
+        185.6,
+        "What did people want\nto do in DMZ?"
+      ],
+      [
+        185.6,
+        187.0,
+        "What was fascinating"
+      ],
+      [
+        187.0,
+        189.9,
+        "was the spread of all the\ndifferent things people liked"
+      ]
+    ]
+  },
+  {
+    "src": "src/trailer.mp4",
+    "start": 5,
+    "end": 25.8,
+    "hook": "DMZ is back",
+    "out": "codmz_07_extract.mp4",
+    "layout": "blurfit"
+  },
+  {
+    "src": "src/worldbuilder.mp4",
+    "start": 64,
+    "end": 94,
+    "hook": "the DMZ briefing",
+    "out": "codmz_08_intel.mp4",
+    "layout": "blurfit"
+  },
+  {
+    "src": "src/fromtheward7.mp4",
+    "start": 257.5,
+    "end": 287,
+    "hook": "the devs on DMZ",
+    "out": "codmz_09_devs.mp4",
+    "layout": "blurfit"
+  }
+]

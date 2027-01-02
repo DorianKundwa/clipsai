@@ -1,0 +1,99 @@
+[
+  {
+    "src": "src/motorslice.mp4",
+    "start": 19.0,
+    "end": 39.5,
+    "hook": "She fights giant\nconstruction machines",
+    "out": "warm_01_motorslice.mp4"
+  },
+  {
+    "src": "src/pestbound.mp4",
+    "start": 62.0,
+    "end": 86.0,
+    "hook": "One developer\nmade this game",
+    "out": "warm_02_pestbound.mp4"
+  },
+  {
+    "src": "src/craig_2700.mp4",
+    "start": 48.95,
+    "end": 75.35,
+    "layout": "blurfit",
+    "hook": "Nobody has seen\nyour podcast",
+    "captions": [
+      [
+        49.04,
+        50.4,
+        "To quote Jerry Seinfeld"
+      ],
+      [
+        50.44,
+        51.8,
+        "who's seen your act?"
+      ],
+      [
+        51.84,
+        53.4,
+        "Nobody's seen your act"
+      ],
+      [
+        54.12,
+        56.05,
+        "And to paraphrase again"
+      ],
+      [
+        56.08,
+        57.3,
+        "who's seen your podcast?"
+      ],
+      [
+        57.36,
+        59.6,
+        "Absolutely nobody"
+      ],
+      [
+        59.76,
+        61.75,
+        "But I would also say"
+      ],
+      [
+        61.8,
+        63.4,
+        "who sees what you've done?"
+      ],
+      [
+        63.48,
+        66.9,
+        "Everybody."
+      ],
+      [
+        67.12,
+        69.5,
+        "You're both correct"
+      ],
+      [
+        69.6,
+        70.8,
+        "The stuff you go"
+      ],
+      [
+        70.88,
+        72.35,
+        "\"I hope nobody sees that\""
+      ],
+      [
+        72.44,
+        75.3,
+        "That's the one\nthat goes viral"
+      ]
+    ],
+    "out": "warm_03_podcast.mp4"
+  },
+  {
+    "src": "src/oda_1055.mp4",
+    "start": 9.0,
+    "end": 49.5,
+    "layout": "blurfit",
+    "hook": "This cake judge\nshowed no mercy",
+    "out": "warm_04_cake.mp4"
+  }
+]

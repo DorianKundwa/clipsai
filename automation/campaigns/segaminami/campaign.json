@@ -1,0 +1,53 @@
+{
+ "name": "SEGA - STRANGER THAN HEAVEN Minami Story Trailer",
+ "cr_campaign_id": "aa0b3e29-0080-42c8-9e0d-a1cce1d3a738",
+ "cr_url": "https://contentrewards.com/c/campaigns/aa0b3e29-0080-42c8-9e0d-a1cce1d3a738",
+ "brief_url": "https://docs.google.com/document/d/11Za6R1ttRXVhpP-G0Y9CAbOyy8TRULwZMJU8o29l6e0",
+ "pay_per_1k": 2.4,
+ "min_views": 1000,
+ "platforms": [
+  "tiktok",
+  "instagram",
+  "youtube"
+ ],
+ "length_s": [
+  10,
+  60
+ ],
+ "audio": "original",
+ "layout": "blurfit",
+ "logo": "src/STH_Logo.png",
+ "required_tags": [
+  "Pre-order or Wishlist STRANGER THAN HEAVEN now for XBOX Series/Game Pass/Cloud/PC, PlayStation 5, or Steam and play on January 15th."
+ ],
+ "needs_ad": true,
+ "banned_words": [],
+ "out_dir": "automation/campaigns/segaminami/out",
+ "proof_required": "no",
+ "proof_details": "Nothing stated on the campaign page or in the brief.",
+ "budget": {
+  "left": 14003.05,
+  "total": 46167.72,
+  "checked_utc": "2027-01-01T19:44:00Z"
+ },
+ "genre": [
+  "gaming",
+  "general",
+  "entertainment"
+ ],
+ "joined": true,
+ "brief": {
+  "read_utc": "2027-01-01T19:44:00Z",
+  "clip": {
+   "footage": "only footage from the campaign folder",
+   "text": "on-screen text on every post",
+   "logo": "official STH logo on every video",
+   "no_music": "only the audio from the assets, no added music or AI voice"
+  },
+  "after": [
+   "only US and Canada views are paid",
+   "0.5% likes, visible",
+   "stay up 30 days"
+  ]
+ }
+}

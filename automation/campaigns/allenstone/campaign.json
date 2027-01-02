@@ -1,0 +1,49 @@
+{
+  "name": "Allen Stone Awareness Clipping",
+  "genre": [
+    "music"
+  ],
+  "cr_campaign_id": "856d2212-899b-43a3-a985-54fa74041966",
+  "cr_url": "https://contentrewards.com/c/campaigns/856d2212-899b-43a3-a985-54fa74041966",
+  "brief_url": "https://docs.google.com/document/d/1PXZdrQ7wbQuTBr2WkNraZvQ92NJe8IfpApdh0LH2pCA",
+  "pay_per_1k": 1.5,
+  "min_views": 1000,
+  "budget": {
+    "left": 605.0,
+    "total": 1100.0,
+    "checked_utc": "2026-12-26T06:16:49Z"
+  },
+  "proof_required": "yes",
+  "proof_details": "After 2,000 views: screen-record video-level analytics (watch time, all view graphs, locations) and send to the analytics submission form channel.",
+  "layout": "center",
+  "platforms": [
+    "tiktok",
+    "instagram",
+    "youtube"
+  ],
+  "length_s": [
+    8,
+    60
+  ],
+  "audio": "original",
+  "required_tags": [
+    "#Allenstone"
+  ],
+  "needs_ad": false,
+  "banned_words": [],
+  "notes": "Approved Dropbox folder only (Dreams Live Solo Cutdowns). On-screen text required on every clip. Same clip once per platform.",
+  "out_dir": "automation/campaigns/allenstone/out",
+  "brief": {
+    "read_utc": "2026-12-25T19:26:08Z",
+    "clip": {
+      "footage": "only footage from the campaign folder",
+      "text": "on-screen text on the clip, true to what is shown",
+      "once": "posted once per platform"
+    },
+    "after": [
+      "send video analytics at 2,000 views",
+      "0.9% engagement (0.8% Shorts)"
+    ]
+  },
+  "joined": true
+}

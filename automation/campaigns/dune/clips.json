@@ -1,0 +1,58 @@
+[
+  {
+    "src": "src/pvp.mp4",
+    "start": 0,
+    "end": 29.8,
+    "hook": "this is how you fight on Arrakis",
+    "out": "dune_01_pvp.mp4"
+  },
+  {
+    "src": "src/sandbox.mp4",
+    "start": 31.0,
+    "end": 59.0,
+    "hook": "one wrong step in this desert",
+    "out": "dune_02_combat.mp4"
+  },
+  {
+    "src": "src/building.mp4",
+    "start": 4.0,
+    "end": 34.0,
+    "hook": "the storm is coming",
+    "out": "dune_03_storm.mp4"
+  },
+  {
+    "src": "src/sandbox.mp4",
+    "start": 100.0,
+    "end": 128.0,
+    "hook": "don't just watch Dune. play it",
+    "out": "dune_04_raid.mp4"
+  },
+  {
+    "src": "src/building.mp4",
+    "start": 96,
+    "end": 126,
+    "hook": "build a fortress in the desert",
+    "out": "dune_05_base.mp4"
+  },
+  {
+    "src": "src/building.mp4",
+    "start": 116,
+    "end": 146,
+    "hook": "pick your ride on Arrakis",
+    "out": "dune_06_rides.mp4"
+  },
+  {
+    "src": "src/sandbox.mp4",
+    "start": 98,
+    "end": 128.5,
+    "hook": "abilities change every fight",
+    "out": "dune_07_abilities.mp4"
+  },
+  {
+    "src": "src/building.mp4",
+    "start": 192,
+    "end": 222,
+    "hook": "your base, block by block",
+    "out": "dune_08_blocks.mp4"
+  }
+]

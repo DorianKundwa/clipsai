@@ -1,0 +1,246 @@
+[
+  {
+    "src": "src/Meet_Providence_Clip_9x16.mp4",
+    "start": 0,
+    "end": 42.0,
+    "hook": "meet Providence",
+    "out": "cloud_03_providence.mp4",
+    "layout": "blurfit",
+    "hook_y": 0.66
+  },
+  {
+    "src": "src/Faith_Delaney_Recording_Song_2.mp4",
+    "start": 0,
+    "end": 30.0,
+    "hook": "the voice behind Cloud Girl",
+    "out": "cloud_04_song.mp4",
+    "layout": "blurfit",
+    "captions": [
+      [
+        0.0,
+        0.54,
+        "I'm floating in the"
+      ],
+      [
+        0.54,
+        0.88,
+        "sky,"
+      ],
+      [
+        0.88,
+        2.6,
+        "a feeling of bliss"
+      ],
+      [
+        2.6,
+        3.87,
+        "is my oldest dream,"
+      ],
+      [
+        4.04,
+        5.55,
+        "and my deepest desire"
+      ],
+      [
+        9.66,
+        11.58,
+        "Never thought I would"
+      ],
+      [
+        11.58,
+        12.13,
+        "be,"
+      ],
+      [
+        12.24,
+        13.49,
+        "singing it"
+      ],
+      [
+        16.47,
+        17.73,
+        "in so strong I"
+      ],
+      [
+        17.73,
+        19.79,
+        "could almost forget how"
+      ],
+      [
+        19.79,
+        20.62,
+        "grumpy"
+      ],
+      [
+        24.34,
+        25.44,
+        "Now I'm like a"
+      ],
+      [
+        25.44,
+        25.99,
+        "bird,"
+      ],
+      [
+        26.16,
+        27.3,
+        "I'm darting on a"
+      ],
+      [
+        27.3,
+        29.4,
+        "mong the trees High"
+      ],
+      [
+        29.4,
+        30.0,
+        "high up,"
+      ]
+    ]
+  },
+  {
+    "src": "src/Cloud_Girl_Providence_Singing_Scene.mp4",
+    "start": 0,
+    "end": 42,
+    "hook": "she sings above the clouds",
+    "out": "cloud_05_sing.mp4",
+    "layout": "blurfit",
+    "crop": "1920:800:0:140"
+  },
+  {
+    "src": "src/Cloud_Girl_Flying.mp4",
+    "start": 0,
+    "end": 20,
+    "hook": "flying without a permit",
+    "out": "cloud_06_chopper.mp4",
+    "layout": "blurfit",
+    "crop": "1920:800:0:140"
+  },
+  {
+    "src": "src/Cloud_Girl_Trailer_9x16.mp4",
+    "start": 0,
+    "end": 40,
+    "hook": "a girl made for the sky",
+    "out": "cloud_07_trailer.mp4",
+    "layout": "blurfit"
+  },
+  {
+    "src": "src/Faith_Delaney_Recording_Song_1.mp4",
+    "start": 0,
+    "end": 30,
+    "hook": "inside the recording booth",
+    "out": "cloud_08_booth.mp4",
+    "layout": "blurfit"
+  },
+  {
+    "src": "src/Faith_Delaney_GIRL_Luc_Bossi.mp4",
+    "start": 0,
+    "end": 30,
+    "hook": "recording the\nsong for the film",
+    "out": "cloud_09_song.mp4",
+    "layout": "blurfit"
+  },
+  {
+    "src": "src/Faith_recording_4_Luc_Bossi.mp4",
+    "start": 0,
+    "end": 30,
+    "hook": "one more take",
+    "out": "cloud_10_take.mp4",
+    "layout": "blurfit"
+  },
+  {
+    "src": "src/Cloud_Girl_Trailer_9x16.mp4",
+    "start": 20,
+    "end": 48,
+    "hook": "a new one\nfor the kids",
+    "out": "cloud_11_trailer.mp4"
+  },
+  {
+    "src": "src/Faith_GIRL_Luc_Bossi.mp4",
+    "start": 30,
+    "end": 58,
+    "hook": "inside the\nrecording session",
+    "layout": "blurfit",
+    "out": "cloud_12_booth.mp4"
+  },
+  {
+    "src": "src/Cloud_Girl_Flying.mp4",
+    "start": 0,
+    "end": 30,
+    "hook": "she can\nactually fly",
+    "layout": "blurfit",
+    "out": "cloud_13_flying.mp4"
+  },
+  {
+    "src": "src/Cloud_Girl_Providence_Singing_Scene.mp4",
+    "start": 20,
+    "end": 50,
+    "hook": "a first look at\nthis scene",
+    "layout": "blurfit",
+    "out": "cloud_14_song.mp4"
+  },
+  {
+    "src": "src/Meet_Providence_Clip_9x16.mp4",
+    "start": 42,
+    "end": 70,
+    "hook": "meet\nProvidence",
+    "layout": "blurfit",
+    "out": "cloud_15_meet.mp4"
+  },
+  {
+    "src": "src/Cloud_Girl_Trailer_9x16.mp4",
+    "start": 50,
+    "end": 78,
+    "hook": "look at\nthat face",
+    "layout": "blurfit",
+    "out": "cloud_16_trailer.mp4"
+  },
+  {
+    "src": "src/Faith_Delaney_Recording_Song_1.mp4",
+    "start": 30,
+    "end": 58,
+    "hook": "the voice\nbehind it",
+    "layout": "blurfit",
+    "out": "cloud_17_song.mp4"
+  },
+  {
+    "src": "src/Faith_recording_1_Luc_Bossi_Shortened.mp4",
+    "start": 0,
+    "end": 28,
+    "hook": "studio day",
+    "layout": "blurfit",
+    "out": "cloud_18_studio.mp4"
+  },
+  {
+    "src": "src/Faith_Delaney_GIRL_Luc_Bossi.mp4",
+    "start": 40,
+    "end": 68,
+    "hook": "she is so\nfocused",
+    "layout": "blurfit",
+    "out": "cloud_19_take.mp4"
+  },
+  {
+    "src": "src/Meet_Providence_Clip_9x16.mp4",
+    "start": 75,
+    "end": 100,
+    "hook": "family movie\nnight pick",
+    "layout": "blurfit",
+    "out": "cloud_20_meet.mp4"
+  },
+  {
+    "src": "src/Faith_Delaney_Recording_Song_2.mp4",
+    "start": 32,
+    "end": 50,
+    "hook": "she was born\nfor this",
+    "out": "cloud_21_born.mp4",
+    "layout": "blurfit"
+  },
+  {
+    "src": "src/Faith_recording_2_Luc_Bossi.mp4",
+    "start": 0,
+    "end": 14.5,
+    "hook": "guess who\nshe plays",
+    "out": "cloud_22_guess.mp4",
+    "layout": "blurfit"
+  }
+]

@@ -137,6 +137,7 @@ def build_post_payload(
     when: str = "now",
     options: "PlatformOptions | None" = None,
     idempotency_key: "str | None" = None,
+    workspace_id: "str | None" = None,
 ) -> dict:
     """Build the body for ``POST /api/v1/posts``."""
     options = options or PlatformOptions()
@@ -153,6 +154,8 @@ def build_post_payload(
     }
     if idempotency_key:
         payload["idempotencyKey"] = idempotency_key
+    if workspace_id:
+        payload["workspaceId"] = workspace_id
 
     if "youtube" in names:
         payload["youtube"] = {

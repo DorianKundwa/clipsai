@@ -1,0 +1,45 @@
+[
+  {
+    "src": "src/random_street_fight_1.mp4",
+    "start": 10.5,
+    "end": 32.0,
+    "hook": "The combat in\nSTRANGER THAN HEAVEN's\nPrologue Demo is so good!",
+    "out": "sega_01_dock.mp4",
+    "crop": "2880:2160:480:0"
+  },
+  {
+    "src": "src/random_street_fight_1.mp4",
+    "start": 33,
+    "end": 56,
+    "hook": "one against\nthe whole dock",
+    "out": "sega_02_crowd.mp4"
+  },
+  {
+    "src": "src/random_street_fight_1.mp4",
+    "start": 56.2,
+    "end": 76.5,
+    "hook": "after the\nstreet fight",
+    "out": "sega_03_after.mp4"
+  },
+  {
+    "src": "src/random_street_fight_1.mp4",
+    "start": 8.5,
+    "end": 27,
+    "hook": "The combat in\nSTRANGER THAN HEAVEN's\nPrologue Demo is so good!",
+    "out": "sega_04_opening.mp4"
+  },
+  {
+    "src": "src/random_street_fight_1.mp4",
+    "start": 35,
+    "end": 55,
+    "hook": "You have to try the brutal\ncombat in STRANGER THAN\nHEAVEN's Prologue Demo!",
+    "out": "sega_05_outnumbered.mp4"
+  },
+  {
+    "src": "src/random_street_fight_1.mp4",
+    "start": 61.5,
+    "end": 76.5,
+    "hook": "STRANGER THAN HEAVEN's\nPrologue Demo has got me\nso hype for the full game.",
+    "out": "sega_06_hype.mp4"
+  }
+]

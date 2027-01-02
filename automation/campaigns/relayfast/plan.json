@@ -1,0 +1,74 @@
+[
+ {
+  "file": "relay_01_switch.mp4",
+  "cover": "relay_01_switch_cover.jpg",
+  "account": "yt_actuallyticks",
+  "confirmed": [
+   "footage",
+   "on_screen",
+   "claims"
+  ],
+  "title": "Claude to GPT: the one line that changes #ad",
+  "caption": "#ad One relay.fast API key works with Claude and GPT. Switch the model line and keep the same prompt. relay.fast/try\n#apikey #coding #aitools"
+ },
+ {
+  "file": "relay_02_cost.mp4",
+  "cover": "relay_02_cost_cover.jpg",
+  "account": "yt_actuallyticks",
+  "confirmed": [
+   "footage",
+   "on_screen",
+   "claims"
+  ],
+  "title": "What do 100 GPT calls cost? #ad",
+  "caption": "#ad What 100 API calls cost, shown with the math. One relay.fast API key, pay as you go. relay.fast/try\n#gpt #apicosts #developer"
+ },
+ {
+  "file": "relay_03_onekey.mp4",
+  "cover": "relay_03_onekey_cover.jpg",
+  "account": "yt_actuallyticks",
+  "confirmed": [
+   "footage",
+   "on_screen",
+   "claims"
+  ],
+  "title": "One API key, four model families #ad",
+  "caption": "#ad One relay.fast API key for Claude, GPT, Gemini and Grok, usable in Claude Code, Codex or Cursor. relay.fast/try\n#llmapi #claudecode #cursor"
+ },
+ {
+  "file": "relay_04_prices.mp4",
+  "cover": "relay_04_prices_cover.jpg",
+  "account": "yt_actuallyticks",
+  "confirmed": [
+   "footage",
+   "on_screen",
+   "claims"
+  ],
+  "title": "Claude to GPT without a new key #ad",
+  "caption": "#ad Switching from Claude to GPT on one relay.fast API key, then what the calls cost. relay.fast/try\n#openai #anthropic #programming"
+ },
+ {
+  "file": "relay_05_setup.mp4",
+  "cover": "relay_05_setup_cover.jpg",
+  "account": "yt_actuallyticks",
+  "confirmed": [
+   "footage",
+   "on_screen",
+   "claims"
+  ],
+  "title": "API costs, then the same prompt on two models #ad",
+  "caption": "#ad What the calls cost, then one relay.fast API key and one prompt on Claude and GPT. relay.fast/try\n#devtools #llm #coding"
+ },
+ {
+  "file": "relay_06_switch.mp4",
+  "cover": "relay_06_switch_cover.jpg",
+  "account": "yt_actuallyticks",
+  "confirmed": [
+   "footage",
+   "on_screen",
+   "claims"
+  ],
+  "title": "One key, then what Claude and GPT calls cost #ad",
+  "caption": "#ad One relay.fast API key for Claude and GPT, then what the calls cost. relay.fast/try\n#apikey #aitools #programming"
+ }
+]

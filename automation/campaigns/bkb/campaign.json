@@ -1,0 +1,40 @@
+{
+  "name": "ASG Clips - BKB Highlights",
+  "cr_campaign_id": "1753e992-020d-4224-81ab-503bc5a72516",
+  "cr_url": "https://contentrewards.com/c/campaigns/1753e992-020d-4224-81ab-503bc5a72516",
+  "brief_url": "https://app.shade.inc/collection/0f974960-c33d-42a5-bcaa-a4dd8177dba6",
+  "pay_per_1k": 1.0,
+  "min_views": 1000,
+  "platforms": [
+    "tiktok",
+    "instagram",
+    "youtube"
+  ],
+  "length_s": [
+    20,
+    60
+  ],
+  "audio": "original",
+  "layout": "blurfit",
+  "required_tags": [
+    "@bkbbareknuckle",
+    "#BKB62",
+    "#BKB",
+    "#BareKnuckleBoxing",
+    "BKB x ASG"
+  ],
+  "needs_ad": false,
+  "banned_words": [
+    "bkfc",
+    "odds",
+    "betting"
+  ],
+  "out_dir": "automation/campaigns/bkb/out",
+  "proof_required": "not checked",
+  "proof_details": "The campaign page says nothing; the PDF brief was not checked again for this.",
+  "budget": {
+    "left": 0,
+    "total": 2000,
+    "checked_utc": "2026-12-20T17:30:00Z"
+  }
+}

@@ -1,0 +1,54 @@
+{
+  "name": "Rescue Drone Simulator: Second Chance",
+  "genre": [
+    "gaming",
+    "general"
+  ],
+  "cr_campaign_id": "bca8247f-c57c-419f-bca6-e5e5f370653c",
+  "cr_url": "https://contentrewards.com/c/campaigns/bca8247f-c57c-419f-bca6-e5e5f370653c",
+  "brief_url": "https://app.notion.com/p/4368e335832381d7b1a4c16c5db1ba2b",
+  "pay_per_1k": 1.0,
+  "min_views": 1000,
+  "layout": "blurfit",
+  "platforms": [
+    "youtube",
+    "tiktok",
+    "instagram"
+  ],
+  "length_s": [
+    15,
+    60
+  ],
+  "audio": "original",
+  "required_tags": [
+    "Rescue Drone Simulator",
+    "@rescuedronesim",
+    "#RescueDroneSimulator"
+  ],
+  "needs_ad": true,
+  "proof_required": "on request",
+  "proof_details": "40% of viewers from US, CA, UK, AU combined.",
+  "budget": {
+    "left": 986.0,
+    "total": 1000.0,
+    "checked_utc": "2026-12-25T03:31:37Z"
+  },
+  "out_dir": "automation/campaigns/rescuedrone/out",
+  "banned_words": [],
+  "notes": "Brief also asks for the Steam link in the account bio where supported; skip this campaign unless dorian sets it (2026-12-25).",
+  "brief": {
+    "read_utc": "2026-12-25T19:26:08Z",
+    "platform_tags": {},
+    "clip": {
+      "footage": "only footage from the campaign folder"
+    },
+    "page": {
+      "bio_link": "Steam page link in the account profile (where links are clickable)"
+    },
+    "after": [
+      "pin a question-and-reply comment",
+      "40% Tier 1 viewers"
+    ]
+  },
+  "joined": true
+}

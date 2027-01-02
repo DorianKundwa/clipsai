@@ -1,0 +1,45 @@
+{
+  "name": "Vi City - HIM SPECIAL and ICYY music videos",
+  "cr_campaign_id": "7d797272-04cd-4b0e-9be7-1f9d05ea20e6",
+  "cr_url": "https://contentrewards.com/c/campaigns/7d797272-04cd-4b0e-9be7-1f9d05ea20e6",
+  "brief_url": "",
+  "pay_per_1k": 1.5,
+  "min_views": 2000,
+  "step_up_reason": "2026-12-26: only two joined music campaigns pay at 1,000 views (Santa Santana, Allen Stone) for four music pages; this one pays at 2000",
+  "platforms": [
+    "tiktok",
+    "instagram",
+    "youtube"
+  ],
+  "length_s": [
+    7,
+    20
+  ],
+  "audio": "original",
+  "layout": "blurfit",
+  "required_tags": [
+    "Vi City"
+  ],
+  "needs_ad": false,
+  "banned_words": [],
+  "out_dir": "automation/campaigns/vicity/out",
+  "proof_required": "no",
+  "proof_details": "Nothing stated on the campaign page or in the brief.",
+  "budget": {
+    "left": 817.0,
+    "total": 1000.0,
+    "checked_utc": "2026-12-26T06:16:50Z"
+  },
+  "genre": [
+    "music"
+  ],
+  "brief": {
+    "read_utc": "2026-12-25T19:26:08Z",
+    "clip": {
+      "footage": "only footage from the campaign folder",
+      "audio": "original song clearly audible",
+      "fresh": "not an identical repeat of another clip"
+    }
+  },
+  "joined": true
+}

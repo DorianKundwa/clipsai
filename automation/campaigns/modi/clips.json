@@ -1,0 +1,244 @@
+[
+  {
+    "src": "src/modi.mp4",
+    "start": 414.5,
+    "end": 455.8,
+    "hook": "His husband's watch\ndoesn't tell the time",
+    "out": "modi_01_whoop.mp4",
+    "crop": "900:1080:590:0",
+    "hook_y": 0.06,
+    "captions": [
+      [
+        414.9,
+        416.0,
+        "Millennials don't wear watches"
+      ],
+      [
+        416.2,
+        418.8,
+        "In the summer we're on the beach"
+      ],
+      [
+        418.9,
+        420.8,
+        "I see Leo wearing a black watch"
+      ],
+      [
+        421.8,
+        424.4,
+        "Leo, what time is it?"
+      ],
+      [
+        426.0,
+        427.6,
+        "It doesn't tell you the time"
+      ],
+      [
+        429.1,
+        430.9,
+        "Your watch doesn't tell the time?"
+      ],
+      [
+        431.1,
+        432.8,
+        "It's not a watch, it's a Whoop"
+      ],
+      [
+        434.5,
+        436.4,
+        "What does your Whoop tell you?"
+      ],
+      [
+        437.8,
+        439.4,
+        "It tells you how you're doing"
+      ],
+      [
+        439.6,
+        441.3,
+        "Like how you're actually doing"
+      ],
+      [
+        442.6,
+        444.1,
+        "I look at my wrist"
+      ],
+      [
+        444.3,
+        445.5,
+        "I see a gold Rolex"
+      ],
+      [
+        445.9,
+        447.2,
+        "I know I'm doing good"
+      ],
+      [
+        452.6,
+        455.2,
+        "And I also know what time it is"
+      ]
+    ]
+  },
+  {
+    "src": "src/modi.mp4",
+    "start": 295.8,
+    "end": 334.0,
+    "hook": "The first time a millennial\nsaid \"no worries\" to him",
+    "out": "modi_02_noworries.mp4",
+    "crop": "900:1080:590:0",
+    "hook_y": 0.06,
+    "captions": [
+      [
+        295.98,
+        296.36,
+        "Any millennials here?"
+      ],
+      [
+        296.36,
+        296.52,
+        "Yeah,"
+      ],
+      [
+        296.52,
+        296.99,
+        "you go."
+      ],
+      [
+        297.46,
+        298.48,
+        "He's a millennial,"
+      ],
+      [
+        298.48,
+        299.76,
+        "but he says you're"
+      ],
+      [
+        299.76,
+        300.47,
+        "welcome."
+      ],
+      [
+        301.0,
+        302.46,
+        "When someone says thank"
+      ],
+      [
+        302.46,
+        302.66,
+        "you,"
+      ],
+      [
+        302.66,
+        303.64,
+        "he says you're welcome."
+      ],
+      [
+        303.64,
+        305.02,
+        "Millennials don't."
+      ],
+      [
+        305.02,
+        305.91,
+        "They say?"
+      ],
+      [
+        306.22,
+        306.99,
+        "No problem."
+      ],
+      [
+        307.16,
+        307.93,
+        "No worries."
+      ],
+      [
+        311.48,
+        312.51,
+        "No worries."
+      ],
+      [
+        313.18,
+        314.44,
+        "The first time I"
+      ],
+      [
+        314.44,
+        315.08,
+        "got hit with a"
+      ],
+      [
+        315.08,
+        316.01,
+        "no worries."
+      ],
+      [
+        316.98,
+        318.1,
+        "I was buying coffee"
+      ],
+      [
+        318.1,
+        319.23,
+        "in Bushwick."
+      ],
+      [
+        319.38,
+        320.52,
+        "I give my card"
+      ],
+      [
+        320.52,
+        321.43,
+        "to the barista."
+      ],
+      [
+        321.54,
+        321.98,
+        "And I said,"
+      ],
+      [
+        321.98,
+        322.46,
+        "thank you."
+      ],
+      [
+        322.46,
+        322.78,
+        "I said,"
+      ],
+      [
+        322.78,
+        323.43,
+        "no worries."
+      ],
+      [
+        326.76,
+        326.96,
+        "I said,"
+      ],
+      [
+        326.96,
+        327.95,
+        "do I look worried?"
+      ],
+      [
+        329.22,
+        330.5,
+        "It's a platinum Amex"
+      ],
+      [
+        330.5,
+        331.12,
+        "for a four -dollar"
+      ],
+      [
+        331.12,
+        331.68,
+        "coffee."
+      ]
+    ]
+  }
+]

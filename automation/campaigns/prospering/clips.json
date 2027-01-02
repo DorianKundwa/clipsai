@@ -1,0 +1,251 @@
+[
+  {
+    "src": "src/r5.mp4",
+    "start": 0,
+    "end": 30,
+    "hook": "The whole lobby\nwanted them gone",
+    "out": "pros_01_lobby.mp4"
+  },
+  {
+    "src": "src/r1.mp4",
+    "start": 0,
+    "end": 21.9,
+    "hook": "he had one shot left",
+    "out": "pros_02_onehit.mp4",
+    "layout": "blurfit",
+    "hook_y": 0.03
+  },
+  {
+    "src": "src/r2.mp4",
+    "start": 0,
+    "end": 20.5,
+    "hook": "watch his face at the end",
+    "out": "pros_03_reaction.mp4",
+    "layout": "blurfit",
+    "hook_y": 0.03
+  },
+  {
+    "src": "src/r7.mp4",
+    "start": 0,
+    "end": 33,
+    "hook": "santa came\nwith a scope",
+    "out": "pros_06_santa.mp4"
+  },
+  {
+    "src": "src/r8.mp4",
+    "start": 0,
+    "end": 32.8,
+    "hook": "sniping from inside the storm",
+    "out": "pros_04_storm.mp4"
+  },
+  {
+    "src": "src/r9.mp4",
+    "start": 0,
+    "end": 21.5,
+    "hook": "8 HP and still pushing",
+    "out": "pros_05_lowhp.mp4"
+  },
+  {
+    "src": "src/r15.mp4",
+    "start": 0,
+    "end": 45,
+    "hook": "one scope, whole city",
+    "out": "pros_07_scope.mp4"
+  },
+  {
+    "src": "src/r16.mp4",
+    "start": 0,
+    "end": 45,
+    "hook": "push him or wait?",
+    "out": "pros_08_tree.mp4"
+  },
+  {
+    "src": "src/r17.mp4",
+    "start": 0,
+    "end": 45,
+    "hook": "building the loadout",
+    "out": "pros_09_loadout.mp4"
+  },
+  {
+    "src": "src/r18.mp4",
+    "start": 0,
+    "end": 40,
+    "hook": "watch this route",
+    "out": "pros_10_drop.mp4"
+  },
+  {
+    "src": "src/r19.mp4",
+    "start": 0,
+    "end": 45,
+    "hook": "the truck getaway",
+    "out": "pros_11_truck.mp4"
+  },
+  {
+    "src": "src/r3.mp4",
+    "start": 0,
+    "end": 20.9,
+    "hook": "no way this\nworked",
+    "out": "pros_12_gg.mp4"
+  },
+  {
+    "src": "src/r6.mp4",
+    "start": 0,
+    "end": 25,
+    "hook": "watch the\nset up",
+    "out": "pros_13_start.mp4"
+  },
+  {
+    "src": "src/r6.mp4",
+    "start": 25,
+    "end": 50,
+    "hook": "how it ends",
+    "out": "pros_14_finish.mp4"
+  },
+  {
+    "src": "src/r20.mp4",
+    "start": 0,
+    "end": 30,
+    "hook": "he really\ntried that",
+    "out": "pros_15_clutch.mp4"
+  },
+  {
+    "src": "src/r4.mp4",
+    "start": 0,
+    "end": 21,
+    "hook": "too\nconfident?",
+    "out": "pros_16_push.mp4"
+  },
+  {
+    "src": "src/r18.mp4",
+    "start": 40,
+    "end": 62,
+    "hook": "did he really\njust do that?",
+    "out": "pros_17_again.mp4"
+  },
+  {
+    "src": "src/r7.mp4",
+    "start": 33,
+    "end": 50,
+    "hook": "way too\nclose",
+    "out": "pros_18_close.mp4"
+  },
+  {
+    "src": "src/r36.mp4",
+    "start": 0,
+    "end": 30,
+    "hook": "sneaky mode\nactivated",
+    "out": "pros_19_tree.mp4"
+  },
+  {
+    "src": "src/r38.mp4",
+    "start": 0,
+    "end": 30,
+    "hook": "one more\nfight",
+    "out": "pros_20_storm.mp4"
+  },
+  {
+    "src": "src/r35.mp4",
+    "start": 0,
+    "end": 30,
+    "hook": "that glow\nthough",
+    "out": "pros_20_car.mp4"
+  },
+  {
+    "src": "src/r37.mp4",
+    "start": 0,
+    "end": 40,
+    "hook": "hiding behind\na tree",
+    "out": "pros_21_tree.mp4"
+  },
+  {
+    "src": "src/r40.mp4",
+    "start": 0,
+    "end": 40,
+    "hook": "he said that\nwas crazy",
+    "out": "pros_22_crazy.mp4"
+  },
+  {
+    "src": "src/r39.mp4",
+    "start": 0,
+    "end": 24,
+    "hook": "HE PICKED THE\nWORST SPOT",
+    "out": "pros_23_drop.mp4",
+    "boxes": [
+      [
+        400,
+        345,
+        30,
+        90,
+        700
+      ],
+      [
+        640,
+        718,
+        560,
+        0,
+        1220
+      ]
+    ],
+    "cap_y": 700
+  },
+  {
+    "src": "src/r39.mp4",
+    "start": 30,
+    "end": 56,
+    "hook": "WAIT TILL HE\nREACHES THE ROOF",
+    "out": "pros_24_roof.mp4",
+    "boxes": [
+      [
+        400,
+        345,
+        30,
+        90,
+        700
+      ],
+      [
+        640,
+        718,
+        560,
+        0,
+        1220
+      ]
+    ],
+    "cap_y": 700
+  },
+  {
+    "src": "src/r36.mp4",
+    "start": 32,
+    "end": 50,
+    "hook": "THIS ONE'S FOR\nTHE DOUBTERS",
+    "out": "pros_25_doubters.mp4",
+    "boxes": [
+      [
+        1080,
+        1920,
+        0,
+        0,
+        1920
+      ]
+    ],
+    "captions": false,
+    "hook_y": 700
+  },
+  {
+    "src": "src/r40.mp4",
+    "start": 40,
+    "end": 57,
+    "hook": "HE SAW HIM\nFIRST",
+    "out": "pros_26_scope.mp4",
+    "boxes": [
+      [
+        1080,
+        1920,
+        0,
+        0,
+        1920
+      ]
+    ],
+    "captions": false,
+    "hook_y": 700
+  }
+]
