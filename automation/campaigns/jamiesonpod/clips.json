@@ -266,5 +266,45 @@
    "Jameson": "Jamieson"
   },
   "cap_y": 1450
+ },
+ {
+  "src": "src/pod1.mp4",
+  "start": 1393.6,
+  "end": 1433.0,
+  "hook": "BUILD A FENCE\nI JUMP IT",
+  "out": "jp_15_fence.mp4",
+  "boxes": [
+   [
+    608,
+    1080,
+    370,
+    0,
+    1920
+   ]
+  ],
+  "fix": {
+   "Jameson": "Jamieson"
+  },
+  "cap_y": 1450
+ },
+ {
+  "src": "src/pod1.mp4",
+  "start": 1589.6,
+  "end": 1611.4,
+  "hook": "READ THE\nCONTRACT",
+  "out": "jp_16_contract.mp4",
+  "boxes": [
+   [
+    608,
+    1080,
+    370,
+    0,
+    1920
+   ]
+  ],
+  "fix": {
+   "Jameson": "Jamieson"
+  },
+  "cap_y": 1450
  }
 ]

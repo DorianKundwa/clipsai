@@ -1117,5 +1117,220 @@
    "rating": "raiding",
    "Dawn": "Don"
   }
+ },
+ {
+  "src": "src/r_ad.mp4",
+  "start": 30,
+  "end": 72,
+  "hook": "WHO SENT YOU\nTO RAID US?",
+  "out": "don_48_grandma.mp4",
+  "boxes": [
+   [
+    360,
+    320,
+    0,
+    200,
+    960
+   ],
+   [
+    360,
+    320,
+    360,
+    200,
+    960
+   ]
+  ],
+  "cap_y": 1400,
+  "fix": {
+   "rated": "raided",
+   "rate": "raid",
+   "Donald": "Don",
+   "rade": "raid",
+   "Parasol": "Parasocial",
+   "Parasols": "Parasocial",
+   "rating": "raiding",
+   "Dawn": "Don",
+   "dawn": "Don",
+   "Donnie": "Don",
+   "donnie": "Don"
+  }
+ },
+ {
+  "src": "src/r_ae.mp4",
+  "start": 46,
+  "end": 86,
+  "hook": "WE'RE BEING\nRAIDED?",
+  "out": "don_49_osrs.mp4",
+  "boxes": [
+   [
+    540,
+    300,
+    1340,
+    60,
+    600
+   ],
+   [
+    884,
+    1080,
+    200,
+    0,
+    1320
+   ]
+  ],
+  "cap_y": 1400,
+  "fix": {
+   "rated": "raided",
+   "rate": "raid",
+   "Donald": "Don",
+   "rade": "raid",
+   "Parasol": "Parasocial",
+   "Parasols": "Parasocial",
+   "rating": "raiding",
+   "Dawn": "Don",
+   "dawn": "Don",
+   "Donnie": "Don",
+   "donnie": "Don"
+  }
+ },
+ {
+  "src": "src/r_p.mp4",
+  "start": 62,
+  "end": 90,
+  "hook": "THEIR FIRST\nYOUTUBE RAID",
+  "out": "don_50_fortnite.mp4",
+  "boxes": [
+   [
+    540,
+    480,
+    200,
+    600,
+    960
+   ],
+   [
+    540,
+    480,
+    1320,
+    600,
+    960
+   ]
+  ],
+  "cap_y": 1400,
+  "fix": {
+   "rated": "raided",
+   "rate": "raid",
+   "Donald": "Don",
+   "rade": "raid",
+   "Parasol": "Parasocial",
+   "Parasols": "Parasocial",
+   "rating": "raiding",
+   "Dawn": "Don",
+   "dawn": "Don",
+   "Donnie": "Don",
+   "donnie": "Don"
+  }
+ },
+ {
+  "src": "src/r_ac.mp4",
+  "start": 22,
+  "end": 58,
+  "hook": "HE CANNOT READ\nTHIS FAST",
+  "out": "don_51_talk.mp4",
+  "boxes": [
+   [
+    608,
+    1080,
+    356,
+    0,
+    1920
+   ]
+  ],
+  "cap_y": 1400,
+  "fix": {
+   "rated": "raided",
+   "rate": "raid",
+   "Donald": "Don",
+   "rade": "raid",
+   "Parasol": "Parasocial",
+   "Parasols": "Parasocial",
+   "rating": "raiding",
+   "Dawn": "Don",
+   "dawn": "Don",
+   "Donnie": "Don",
+   "donnie": "Don"
+  }
+ },
+ {
+  "src": "src/r_af.mp4",
+  "start": 18,
+  "end": 52,
+  "hook": "A BILLION\nPEOPLE",
+  "out": "don_52_tank.mp4",
+  "boxes": [
+   [
+    360,
+    200,
+    1560,
+    620,
+    600
+   ],
+   [
+    884,
+    1080,
+    480,
+    0,
+    1320
+   ]
+  ],
+  "cap_y": 1400,
+  "fix": {
+   "rated": "raided",
+   "rate": "raid",
+   "Donald": "Don",
+   "rade": "raid",
+   "Parasol": "Parasocial",
+   "Parasols": "Parasocial",
+   "rating": "raiding",
+   "Dawn": "Don",
+   "dawn": "Don",
+   "Donnie": "Don",
+   "donnie": "Don"
+  }
+ },
+ {
+  "src": "src/r_ai.mp4",
+  "start": 37,
+  "end": 73,
+  "hook": "WHO'S\nRAIDING?",
+  "out": "don_53_dino.mp4",
+  "boxes": [
+   [
+    495,
+    275,
+    0,
+    20,
+    600
+   ],
+   [
+    884,
+    1080,
+    600,
+    0,
+    1320
+   ]
+  ],
+  "cap_y": 1400,
+  "fix": {
+   "rated": "raided",
+   "rate": "raid",
+   "Donald": "Don",
+   "rade": "raid",
+   "Parasol": "Parasocial",
+   "Parasols": "Parasocial",
+   "rating": "raiding",
+   "Dawn": "Don",
+   "dawn": "Don",
+   "Donnie": "Don",
+   "donnie": "Don"
+  }
  }
 ]

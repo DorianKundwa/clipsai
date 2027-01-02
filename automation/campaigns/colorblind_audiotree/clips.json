@@ -350,5 +350,37 @@
   "hook": "STUCK IN\nMY HEAD",
   "out": "v13_04_head.mp4",
   "captions": false
+ },
+ {
+  "src": "src/audiotree.mp4",
+  "start": 428,
+  "end": 450,
+  "hook": "DON'T SAY\nGOODBYE",
+  "out": "v14_01_goodbye.mp4",
+  "captions": false
+ },
+ {
+  "src": "src/audiotree.mp4",
+  "start": 778,
+  "end": 800,
+  "hook": "I COULD\nSCREAM",
+  "out": "v14_02_scream.mp4",
+  "captions": false
+ },
+ {
+  "src": "src/audiotree.mp4",
+  "start": 282,
+  "end": 306,
+  "hook": "FEEL THIS\nONE",
+  "out": "v14_03_pull.mp4",
+  "captions": false
+ },
+ {
+  "src": "src/audiotree.mp4",
+  "start": 576,
+  "end": 598,
+  "hook": "TURN IT\nUP",
+  "out": "v14_04_loud.mp4",
+  "captions": false
  }
 ]
